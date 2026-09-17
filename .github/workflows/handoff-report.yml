@@ -43,6 +43,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -61,7 +63,12 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.handoff_file }}" ]; then
             HANDOFF_FILE="${{ inputs.handoff_file }}"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            HANDOFF_FILE="$(git diff-tree --no-commit-id --name-only -r HEAD -- 'handoff/*.json' | head -n 1)"
           else
+            HANDOFF_FILE=""
+          fi
+          if [ -z "$HANDOFF_FILE" ]; then
             HANDOFF_FILE="$(find handoff -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)"
           fi
           if [ -z "$HANDOFF_FILE" ] || [ ! -f "$HANDOFF_FILE" ]; then
