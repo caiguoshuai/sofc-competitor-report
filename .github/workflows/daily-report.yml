@@ -1,0 +1,76 @@
+name: SOFC competitor intelligence
+
+on:
+  schedule:
+    # 00:00 UTC = 08:00 China Standard Time (UTC+8)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "How many days to search back"
+        required: false
+        default: "3"
+      send_email:
+        description: "Send the ZIP by Gmail"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sofc-competitor-report
+  cancel-in-progress: false
+
+jobs:
+  build-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.6-luna' }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      REPORT_TO: ${{ secrets.REPORT_TO }}
+      MAX_EMAIL_ATTACHMENT_MB: ${{ vars.MAX_EMAIL_ATTACHMENT_MB || '22' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Resolve run options
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "LOOKBACK_DAYS=${{ inputs.lookback_days }}" >> "$GITHUB_ENV"
+            echo "SEND_EMAIL=${{ inputs.send_email }}" >> "$GITHUB_ENV"
+          else
+            echo "LOOKBACK_DAYS=3" >> "$GITHUB_ENV"
+            echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build report
+        run: python scripts/main.py --lookback-days "$LOOKBACK_DAYS"
+
+      - name: Upload ZIP artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sofc-competitor-report-${{ github.run_number }}
+          path: |
+            dist/*.zip
+            output/**/summary.md
+            output/**/manifest.json
+          if-no-files-found: warn
+          retention-days: 30
