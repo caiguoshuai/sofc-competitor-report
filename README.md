@@ -1,6 +1,8 @@
 # SOFC Competitor Report
 
-每天自动收集 SOFC / SOEC 竞品公开情报，尽量归档原始网页正文和图片，按厂商分类打包为 ZIP，并通过 Gmail 发送附件。同时 ZIP 会保留为 GitHub Actions Artifact，便于邮件发送失败时手工下载。
+每天自动收集 SOFC / SOEC 竞品公开情报，使用 **免费检索 + Playwright Chromium 浏览器归档**，尽量完整保存网页正文、动态加载后的图片和页面原貌，然后按厂商分类打包为 ZIP，并通过 Gmail 发送附件。
+
+**不需要 OpenAI API，也不需要 GPT API 充值。**
 
 ## 当前默认竞品
 
@@ -10,51 +12,115 @@
 - Bosch
 - Elcogen
 
-可直接编辑 `config/competitors.yaml` 增删厂商、域名和检索词。
+可编辑 `config/competitors.yaml` 增删厂商、官网域名、检索词、每家最大文章数和每篇单独保存的图片数。
 
 ## 自动执行时间
 
-GitHub Actions 默认每天 `00:00 UTC` 执行，也就是北京时间 `08:00`。
+GitHub Actions 默认每天 `00:00 UTC` 执行，即北京时间 `08:00`。
 
-也可以进入仓库的 **Actions → SOFC competitor intelligence → Run workflow** 手工运行，并临时指定回溯天数以及是否发送邮件。
+也可以进入：
 
-## 需要配置的 GitHub Secrets
+**Actions → SOFC competitor intelligence → Run workflow**
+
+手工运行，并指定回溯天数和是否发送邮件。
+
+## 检索方式（全部免费）
+
+每家竞品会组合使用：
+
+1. **官网 sitemap / robots.txt**：优先发现官网近期更新和新闻类页面。
+2. **DuckDuckGo HTML 搜索**：补充公开网页搜索结果。
+3. **Google News RSS**：补充媒体新闻和检索遗漏。
+4. 按 URL / 标题去重，并优先归档官网近期页面。
+
+不依赖任何付费大模型 API。
+
+## Playwright 高保真归档
+
+每篇文章由 Chromium 真正打开网页：
+
+1. 等待 JavaScript 执行。
+2. 自动滚动页面，触发懒加载。
+3. 保存浏览器渲染后的 DOM。
+4. 使用 Chrome DevTools Protocol 生成 `page.mhtml`。
+5. 保存整页 `screenshot.jpg`。
+6. 从渲染后的 HTML 提取正文生成 `article.md`。
+7. 抓取 `img`、`srcset`、`picture`、OG/Twitter 主图和 CSS `background-image`。
+8. 保存可离线阅读的 `index.html`。
+
+### 每篇文章目录
+
+```text
+01_xxx/
+├── index.html          # 整理后的离线阅读版
+├── article.md          # 干净正文
+├── rendered.html       # JavaScript 执行后的完整 DOM
+├── page.mhtml          # 浏览器高保真离线快照，优先打开
+├── screenshot.jpg      # 整页视觉兜底
+├── metadata.json       # 原链接、抓取状态、图片列表等
+└── assets/
+    ├── image_001.jpg
+    ├── image_002.webp
+    └── ...
+```
+
+`page.mhtml` 推荐用 Chrome 或 Edge 打开。它通常比单纯保存 HTML 更接近原网页，因为页面资源会被一并封装进去。
+
+`screenshot.jpg` 用来兜底保存网页当时的视觉效果，即使某些 CSS、脚本或资源后续失效，也能看到归档时页面长什么样。
+
+## 完整性说明
+
+目标是：
+
+- 正文：优先完整保存；
+- 正文图片：尽量完整保存；
+- JS / 懒加载页面：由真实浏览器加载后再归档；
+- 页面原貌：MHTML + 整页截图双重兜底。
+
+以下情况仍可能无法 100% 自动保存：
+
+- 登录后才能访问的页面；
+- CAPTCHA / Cloudflare 强验证；
+- 地区或账号限制；
+- DRM 视频；
+- 网站明确阻止自动访问；
+- 页面加载资源本身已失效。
+
+单篇失败不会导致整份日报失败，错误会记录在 `metadata.json` / `FAILED.txt` 中。
+
+## GitHub Secrets
 
 进入：
 
 `Repository → Settings → Secrets and variables → Actions → New repository secret`
 
-至少配置：
+只需要邮件相关配置：
 
 | Secret | 用途 |
 | --- | --- |
-| `OPENAI_API_KEY` | 用 OpenAI Web Search 检索近期竞品信息；未配置时会自动退化为 Google News RSS |
-| `GMAIL_USER` | Gmail 发件邮箱，例如 `name@gmail.com` |
+| `GMAIL_USER` | Gmail 发件邮箱 |
 | `GMAIL_APP_PASSWORD` | Gmail App Password，不是 Gmail 登录密码 |
 | `REPORT_TO` | 收件人邮箱；多个地址可用英文逗号分隔 |
 
-`OPENAI_API_KEY` 不是发送邮件所必需，但建议配置，否则检索质量会明显下降。
-
-## 可选 Variables
-
-进入：
-
-`Repository → Settings → Secrets and variables → Actions → Variables`
-
-可配置：
-
-| Variable | 默认值 | 用途 |
-| --- | --- | --- |
-| `OPENAI_MODEL` | `gpt-5.6-luna` | Web Search 使用的模型 |
-| `MAX_EMAIL_ATTACHMENT_MB` | `22` | 超过该大小时不再尝试 Gmail 附件，避免 Gmail 附件限制导致整次任务失败 |
+**不需要 `OPENAI_API_KEY`。**
 
 ## Gmail App Password
 
-Gmail SMTP 推荐使用 App Password。Google 账号通常需要先启用两步验证，再创建 App Password。不要把 App Password 写进代码或提交到仓库，只放到 GitHub Actions Secret `GMAIL_APP_PASSWORD` 中。
+Gmail SMTP 推荐使用 App Password。Google 账号通常需要先启用两步验证，再创建 App Password。
 
-## 归档结构
+不要把密码写进代码，只放 GitHub Actions Secret。
 
-每次执行会生成类似：
+## 可选 Variables
+
+`Repository → Settings → Secrets and variables → Actions → Variables`
+
+| Variable | 默认值 | 用途 |
+| --- | --- | --- |
+| `MAX_EMAIL_ATTACHMENT_MB` | `22` | ZIP 超过该大小时跳过 Gmail 附件，完整 ZIP 仍保留在 Actions Artifact |
+
+Gmail 邮件附件有大小限制。因为 MHTML、截图和图片会让高保真归档体积变大，所以**GitHub Actions Artifact 是完整归档的最终兜底**，默认保留 30 天。
+
+## 最终目录
 
 ```text
 output/2026-09-17/
@@ -62,13 +128,13 @@ output/2026-09-17/
 ├── manifest.json
 ├── Bloom_Energy/
 │   ├── 01_xxx/
-│   │   ├── index.html       # 可离线阅读的整理版
-│   │   ├── source.html      # 抓取到的原始 HTML
-│   │   ├── article.md       # 提取出的正文
+│   │   ├── index.html
+│   │   ├── article.md
+│   │   ├── rendered.html
+│   │   ├── page.mhtml
+│   │   ├── screenshot.jpg
 │   │   ├── metadata.json
 │   │   └── assets/
-│   │       ├── image_01.jpg
-│   │       └── ...
 │   └── ...
 ├── FuelCell_Energy/
 └── ...
@@ -77,25 +143,15 @@ dist/
 └── SOFC_competitor_intelligence_2026-09-17.zip
 ```
 
-如果某个网站有反爬、Cloudflare、登录墙或 JS 动态加载，程序会保留失败信息，不会因为单篇文章抓取失败而终止整份日报。
-
-## 检索逻辑
-
-1. 如果配置了 `OPENAI_API_KEY`：使用 OpenAI Responses API + Web Search 查找最近几天的重要公开更新，并优先要求官方来源。
-2. 如果没有 API Key 或 Web Search 临时失败：自动退化到 Google News RSS。
-3. 对候选文章去重。
-4. 下载网页 HTML，使用正文提取器保存正文。
-5. 尽可能下载网页主图及正文图片。
-6. 生成 `summary.md` 和 `manifest.json`。
-7. 打包 ZIP。
-8. Gmail SMTP 发送 ZIP；即使发送失败，GitHub Actions Artifact 仍会保留 30 天。
-
 ## 本地运行
+
+Linux/macOS：
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+python -m playwright install chromium
 python scripts/main.py --lookback-days 3
 ```
 
@@ -105,9 +161,18 @@ Windows PowerShell：
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+python -m playwright install chromium
 python scripts/main.py --lookback-days 3
 ```
 
-## 说明
+## 建议第一次测试
 
-这个版本优先解决“自动检索 → 网页/图片落盘 → 分类 → ZIP → 邮件附件”这一整条链路。后续可以继续增强：Playwright 高保真网页归档、历史去重、只发送新增内容、竞品分类标签、中文 AI 摘要、失败重试、Google Drive 备份等。
+先不要配 Gmail，也可以测试完整抓取：
+
+1. 打开 Actions。
+2. 手动 `Run workflow`。
+3. `lookback_days` 先填 `1`。
+4. `send_email` 选择 `false`。
+5. 运行结束后下载 Actions 页面底部的 Artifact ZIP。
+
+先检查 `page.mhtml`、`article.md`、`assets/` 和 `screenshot.jpg` 的效果，再配置 Gmail 发信。
