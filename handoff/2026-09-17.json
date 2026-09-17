@@ -1,6 +1,6 @@
 {
   "date": "2026-09-17",
-  "summary": "本次联调用真实高价值条目测试 ChatGPT→GitHub handoff→分类打包→QQ SMTP 全链路。收录 1 条：Bloom Energy 2026-09-16 发布的 800V DC 原生 SOFC 数据中心供电方案及成本分析。",
+  "summary": "本次为 SOFC 情报 GitHub→QQ SMTP→公司邮箱链路诊断重试。使用真实 Bloom Energy 2026-09-16 的 800V DC 原生 SOFC 数据中心供电方案资料，邮件改用 ASCII 主题和附件名，并向 QQ 发件账号发送一份隐藏控制副本，用于判断邮件是否已由 QQ 实际投递。",
   "items": [
     {
       "category": "02_海外系统厂商与商业化",
