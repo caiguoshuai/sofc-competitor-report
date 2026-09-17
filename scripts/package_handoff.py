@@ -219,7 +219,8 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
     (root / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     build_index(root, data, manifest)
     dist.mkdir(parents=True, exist_ok=True)
-    zip_path = dist / f"SOFC竞品情报_{date_str}.zip"
+    # Keep the outer ZIP filename ASCII for maximum compatibility with corporate mail gateways.
+    zip_path = dist / f"SOFC_competitor_handoff_{date_str}.zip"
     if zip_path.exists():
         zip_path.unlink()
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
@@ -227,6 +228,10 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
             if p.is_file():
                 zf.write(p, arcname=str(Path(root.name) / p.relative_to(root)))
     return zip_path
+
+
+def split_recipients(raw: str) -> list[str]:
+    return [x.strip() for x in re.split(r"[,;]", raw) if x.strip()]
 
 
 def send_mail(zip_path: Path, data: dict[str, Any]) -> None:
@@ -237,9 +242,12 @@ def send_mail(zip_path: Path, data: dict[str, Any]) -> None:
     port = int(os.getenv("SMTP_PORT", "465"))
     user = os.getenv("SMTP_USER", "").strip()
     password = os.getenv("SMTP_PASSWORD", "").replace(" ", "").strip()
-    recipients = os.getenv("REPORT_TO", "").strip()
-    if not user or not password or not recipients:
+    recipients_raw = os.getenv("REPORT_TO", "").strip()
+    if not user or not password or not recipients_raw:
         raise RuntimeError("SMTP_USER / SMTP_PASSWORD / REPORT_TO is incomplete")
+    recipients = split_recipients(recipients_raw)
+    if not recipients:
+        raise RuntimeError("REPORT_TO has no valid recipient")
     max_mb = float(os.getenv("MAX_EMAIL_ATTACHMENT_MB", "20"))
     size_mb = zip_path.stat().st_size / 1024 / 1024
     if size_mb > max_mb:
@@ -248,14 +256,24 @@ def send_mail(zip_path: Path, data: dict[str, Any]) -> None:
     summary = str(data.get("summary") or "今日无重大新增。")
     msg = EmailMessage()
     msg["From"] = user
-    msg["To"] = recipients
-    msg["Subject"] = f"SOFC竞品情报分类归档｜{data['date']}"
+    msg["To"] = ", ".join(recipients)
+    # Use an ASCII subject during delivery diagnostics to reduce encoding variables.
+    msg["Subject"] = f"SOFC competitor handoff {data['date']}"
     msg.set_content(f"本次收录 {count} 条资料。\n\n{summary[:8000]}\n\n完整分类归档见附件。")
     msg.add_attachment(zip_path.read_bytes(), maintype="application", subtype="zip", filename=zip_path.name)
+
+    # Also deliver a blind copy to the QQ sender itself. This gives us a control path:
+    # if QQ receives its own copy but the corporate mailbox does not, the block is downstream.
+    envelope_recipients = list(dict.fromkeys(recipients + [user]))
     with smtplib.SMTP_SSL(host, port, timeout=45) as smtp:
         smtp.login(user, password)
-        smtp.send_message(msg)
-    print(f"[INFO] Email sent via {host}:{port} to {recipients}; attachment={zip_path.name}")
+        refused = smtp.send_message(msg, from_addr=user, to_addrs=envelope_recipients)
+    if refused:
+        raise RuntimeError(f"SMTP refused {len(refused)} recipient(s)")
+    print(
+        f"[INFO] SMTP accepted all recipients via {host}:{port}; "
+        f"to_count={len(recipients)}; control_copy=sender; attachment={zip_path.name}"
+    )
 
 
 def main() -> int:
