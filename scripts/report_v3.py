@@ -759,11 +759,13 @@ def send_mail(zip_path: Path, summary: str, date_str: str) -> bool:
     if os.getenv("SEND_EMAIL", "true").lower() not in {"1", "true", "yes", "y"}:
         print("[INFO] SEND_EMAIL disabled; skipping mail.")
         return False
-    user = os.getenv("GMAIL_USER", "").strip()
-    password = os.getenv("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
+    smtp_host = os.getenv("SMTP_HOST", "smtp.qq.com").strip() or "smtp.qq.com"
+    smtp_port = int(os.getenv("SMTP_PORT", "465"))
+    user = os.getenv("SMTP_USER", "").strip()
+    password = os.getenv("SMTP_PASSWORD", "").replace(" ", "").strip()
     recipients = os.getenv("REPORT_TO", "").strip()
     if not user or not password or not recipients:
-        print("[WARN] Gmail secrets incomplete; skipping email.", file=sys.stderr)
+        print("[WARN] SMTP secrets incomplete; skipping email.", file=sys.stderr)
         return False
     data = zip_path.read_bytes()
     max_mb = float(os.getenv("MAX_EMAIL_ATTACHMENT_MB", "22"))
@@ -775,10 +777,10 @@ def send_mail(zip_path: Path, summary: str, date_str: str) -> bool:
     msg["Subject"] = f"SOFC/SOEC 竞品情报日报 {date_str}"
     msg.set_content(summary[:18000] + ("\n\n（完整摘要见附件）" if len(summary) > 18000 else ""))
     msg.add_attachment(data, maintype="application", subtype="zip", filename=zip_path.name)
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=40) as smtp:
+    with smtplib.SMTP_SSL(smtp_host, smtp_port, timeout=40) as smtp:
         smtp.login(user, password)
         smtp.send_message(msg)
-    print(f"[INFO] Email sent to {recipients}")
+    print(f"[INFO] Email sent via {smtp_host}:{smtp_port} to {recipients}")
     return True
 
 
