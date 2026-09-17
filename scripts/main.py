@@ -184,9 +184,9 @@ def sitemap_urls(session: requests.Session, domain: str, lookback_days: int, max
                     url=loc,
                     published=published,
                     source=domain,
-                    why_relevant="官网 sitemap 中发现的近期/新闻类页面",
+                    why_relevant="官网 sitemap 中发现的近期页面" if recent else "官网 sitemap 新闻类页面（日期未知）",
                     discovery_method="official_sitemap",
-                    priority=10 if recent else 20,
+                    priority=10 if recent else 45,
                 )
             )
 
