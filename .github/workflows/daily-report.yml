@@ -11,7 +11,7 @@ on:
         required: false
         default: "3"
       send_email:
-        description: "Send the ZIP by Gmail"
+        description: "Send the compact ZIP by Gmail"
         required: false
         default: true
         type: boolean
@@ -26,7 +26,7 @@ concurrency:
 jobs:
   build-report:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
 
     env:
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
@@ -61,10 +61,10 @@ jobs:
             echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
           fi
 
-      - name: Build browser-quality archive
-        run: python scripts/main.py --lookback-days "$LOOKBACK_DAYS"
+      - name: Build filtered browser-quality archive
+        run: python scripts/report_v3.py --lookback-days "$LOOKBACK_DAYS"
 
-      - name: Upload full ZIP artifact
+      - name: Upload full and email ZIP artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -73,5 +73,6 @@ jobs:
             dist/*.zip
             output/**/summary.md
             output/**/manifest.json
+            output/**/rejected.json
           if-no-files-found: warn
           retention-days: 30
