@@ -1,0 +1,36 @@
+name: One-time v4 patch
+
+on:
+  push:
+    paths:
+      - '.github/workflows/patch-v4-once.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply v4 patch
+        run: python scripts/patch_v4_once.py
+      - name: Syntax check
+        run: python -m py_compile scripts/report_v3.py
+      - name: Commit patched report
+        shell: bash
+        run: |
+          git config user.name "xiaoxiaocai"
+          git config user.email "112403182+caiguoshuai@users.noreply.github.com"
+          git add scripts/report_v3.py
+          if git diff --cached --quiet; then
+            echo "No changes needed"
+            exit 0
+          fi
+          git commit -m "Filter finance news and deduplicate across competitors"
+          git push origin HEAD:main
