@@ -1,0 +1,93 @@
+name: SOFC handoff archive and mail
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "handoff/*.json"
+  workflow_dispatch:
+    inputs:
+      handoff_file:
+        description: "Optional handoff JSON path, e.g. handoff/2026-09-18.json"
+        required: false
+        default: ""
+      send_email:
+        description: "Send the generated ZIP by SMTP"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sofc-handoff-report
+  cancel-in-progress: false
+
+jobs:
+  package-and-send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.qq.com' }}
+      SMTP_PORT: ${{ vars.SMTP_PORT || '465' }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      REPORT_TO: ${{ secrets.REPORT_TO }}
+      MAX_EMAIL_ATTACHMENT_MB: ${{ vars.MAX_EMAIL_ATTACHMENT_MB || '20' }}
+      RESOURCE_BUDGET_MB: ${{ vars.RESOURCE_BUDGET_MB || '15' }}
+      RESOURCE_PER_FILE_MB: ${{ vars.RESOURCE_PER_FILE_MB || '8' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install runtime dependency
+        run: pip install requests==2.32.5
+
+      - name: Resolve handoff file
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.handoff_file }}" ]; then
+            HANDOFF_FILE="${{ inputs.handoff_file }}"
+          else
+            HANDOFF_FILE="$(find handoff -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)"
+          fi
+          if [ -z "$HANDOFF_FILE" ] || [ ! -f "$HANDOFF_FILE" ]; then
+            echo "No handoff JSON found" >&2
+            exit 1
+          fi
+          echo "HANDOFF_FILE=$HANDOFF_FILE" >> "$GITHUB_ENV"
+          echo "Using $HANDOFF_FILE"
+
+      - name: Resolve mail option
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "SEND_EMAIL=${{ inputs.send_email }}" >> "$GITHUB_ENV"
+          else
+            echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build categorized archive and send mail
+        run: python scripts/package_handoff.py --handoff "$HANDOFF_FILE"
+
+      - name: Upload archive artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sofc-handoff-${{ github.run_number }}
+          path: |
+            dist_handoff/*.zip
+            handoff_output/**/INDEX.html
+            handoff_output/**/manifest.json
+          if-no-files-found: warn
+          retention-days: 30
