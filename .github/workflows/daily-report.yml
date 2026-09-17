@@ -1,9 +1,6 @@
 name: SOFC competitor intelligence
 
 on:
-  schedule:
-    # 00:00 UTC = 08:00 China Standard Time (UTC+8)
-    - cron: "0 0 * * *"
   workflow_dispatch:
     inputs:
       lookback_days:
@@ -55,13 +52,8 @@ jobs:
       - name: Resolve run options
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "LOOKBACK_DAYS=${{ inputs.lookback_days }}" >> "$GITHUB_ENV"
-            echo "SEND_EMAIL=${{ inputs.send_email }}" >> "$GITHUB_ENV"
-          else
-            echo "LOOKBACK_DAYS=3" >> "$GITHUB_ENV"
-            echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
-          fi
+          echo "LOOKBACK_DAYS=${{ inputs.lookback_days }}" >> "$GITHUB_ENV"
+          echo "SEND_EMAIL=${{ inputs.send_email }}" >> "$GITHUB_ENV"
 
       - name: Build filtered browser-quality archive
         run: python scripts/report_v3.py --lookback-days "$LOOKBACK_DAYS"
