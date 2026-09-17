@@ -28,7 +28,7 @@ concurrency:
 jobs:
   package-and-send:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     env:
       SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.qq.com' }}
@@ -50,8 +50,11 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - name: Install runtime dependency
-        run: pip install requests==2.32.5
+      - name: Install runtime dependencies
+        run: pip install requests==2.32.5 playwright==1.55.0
+
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
 
       - name: Resolve handoff file
         shell: bash
@@ -77,8 +80,8 @@ jobs:
             echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
           fi
 
-      - name: Build categorized archive and send mail
-        run: python scripts/package_handoff.py --handoff "$HANDOFF_FILE"
+      - name: Build source-first archive and send mail
+        run: python scripts/package_handoff_sourcefirst.py --handoff "$HANDOFF_FILE"
 
       - name: Upload archive artifact
         if: always()
@@ -89,5 +92,6 @@ jobs:
             dist_handoff/*.zip
             handoff_output/**/INDEX.html
             handoff_output/**/manifest.json
+            handoff_output/**/browser_capture.json
           if-no-files-found: warn
           retention-days: 30
