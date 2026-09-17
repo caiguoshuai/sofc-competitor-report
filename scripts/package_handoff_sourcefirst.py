@@ -1,0 +1,414 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import mimetypes
+import os
+import re
+import shutil
+import smtplib
+import urllib.parse
+import zipfile
+from email.message import EmailMessage
+from pathlib import Path
+from typing import Any
+
+import requests
+from playwright.sync_api import sync_playwright
+
+CATEGORIES = [
+    "01_国内竞品与产线建设",
+    "02_海外系统厂商与商业化",
+    "03_技术平台与供应链合作",
+    "04_论文专利政策与行业趋势",
+]
+USER_AGENT = "Mozilla/5.0 (compatible; SOFC-Competitor-Archive/2.0)"
+MAX_SOURCE_WORDS = 200
+MAX_PAGE_IMAGES = 8
+
+
+def safe_name(value: str, limit: int = 90) -> str:
+    value = re.sub(r'[\\/:*?"<>|]', "_", value or "")
+    value = re.sub(r"\s+", "_", value.strip())
+    value = re.sub(r"_+", "_", value)
+    return (value[:limit] or "item").strip("._")
+
+
+def load_handoff(path: Path) -> dict[str, Any]:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("handoff root must be an object")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data.get("date", ""))):
+        raise ValueError("handoff.date must be YYYY-MM-DD")
+    if not isinstance(data.get("items"), list):
+        raise ValueError("handoff.items must be an array")
+    return data
+
+
+def first_meta(page, names: list[str]) -> str:
+    for name in names:
+        value = page.locator(f'meta[name="{name}"]').first.get_attribute("content") if page.locator(f'meta[name="{name}"]').count() else None
+        if not value and page.locator(f'meta[property="{name}"]').count():
+            value = page.locator(f'meta[property="{name}"]').first.get_attribute("content")
+        if value:
+            return value.strip()
+    return ""
+
+
+def trim_words(text: str, limit: int = MAX_SOURCE_WORDS) -> str:
+    words = re.findall(r"\S+", text or "")
+    if len(words) <= limit:
+        return " ".join(words)
+    return " ".join(words[:limit]) + " …"
+
+
+def extract_page(page, source_url: str) -> dict[str, Any]:
+    page.goto(source_url, wait_until="domcontentloaded", timeout=45000)
+    try:
+        page.wait_for_load_state("networkidle", timeout=12000)
+    except Exception:
+        pass
+    page.wait_for_timeout(1200)
+
+    canonical = ""
+    if page.locator('link[rel="canonical"]').count():
+        canonical = page.locator('link[rel="canonical"]').first.get_attribute("href") or ""
+    lang = page.locator("html").first.get_attribute("lang") or ""
+    title = page.title().strip()
+    author = first_meta(page, ["author", "article:author"])
+    published = first_meta(page, ["article:published_time", "date", "publish-date", "datePublished"])
+    description = first_meta(page, ["description", "og:description"])
+
+    headings = page.locator("article h1, article h2, article h3, main h1, main h2, main h3").all_inner_texts()
+    headings = [re.sub(r"\s+", " ", x).strip() for x in headings if x.strip()][:40]
+
+    body_text = ""
+    for selector in ["article", "main"]:
+        if page.locator(selector).count():
+            body_text = page.locator(selector).first.inner_text(timeout=5000)
+            if len(body_text.strip()) > 200:
+                break
+    if not body_text:
+        body_text = page.locator("body").inner_text(timeout=5000)
+    excerpt = trim_words(re.sub(r"\s+", " ", body_text).strip(), MAX_SOURCE_WORDS)
+
+    images = page.evaluate(
+        """
+        () => {
+          const roots = Array.from(document.querySelectorAll('article, main'));
+          const root = roots[0] || document.body;
+          return Array.from(root.querySelectorAll('img')).map((img) => {
+            const fig = img.closest('figure');
+            const cap = fig ? fig.querySelector('figcaption') : null;
+            return {
+              url: img.currentSrc || img.src || '',
+              alt: img.alt || '',
+              caption: cap ? cap.innerText.trim() : '',
+              width: img.naturalWidth || img.width || 0,
+              height: img.naturalHeight || img.height || 0
+            };
+          }).filter(x => x.url && !x.url.startsWith('data:'));
+        }
+        """
+    )
+    seen = set()
+    clean_images = []
+    for row in images:
+        url = str(row.get("url") or "")
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        if int(row.get("width") or 0) and int(row.get("height") or 0):
+            if int(row.get("width") or 0) < 180 or int(row.get("height") or 0) < 120:
+                continue
+        clean_images.append(row)
+        if len(clean_images) >= MAX_PAGE_IMAGES:
+            break
+
+    return {
+        "requested_url": source_url,
+        "final_url": page.url,
+        "canonical_url": canonical,
+        "title": title,
+        "language": lang,
+        "author": author,
+        "published_meta": published,
+        "description": description,
+        "headings": headings,
+        "source_excerpt": excerpt,
+        "images": clean_images,
+    }
+
+
+def filename_from_url(url: str, fallback: str, content_type: str = "") -> str:
+    name = Path(urllib.parse.unquote(urllib.parse.urlsplit(url).path)).name
+    if not name or "." not in name:
+        ext = mimetypes.guess_extension(content_type.split(";")[0].strip()) if content_type else None
+        name = fallback + (ext or "")
+    return safe_name(name, 120)
+
+
+def download_resource(session: requests.Session, url: str, dest_dir: Path, fallback: str,
+                      budget: dict[str, int], per_file_limit: int) -> dict[str, Any]:
+    result: dict[str, Any] = {"url": url, "saved": False}
+    target = None
+    written = 0
+    if not url:
+        result["error"] = "empty url"
+        return result
+    try:
+        with session.get(url, timeout=30, stream=True, allow_redirects=True) as response:
+            result["status_code"] = response.status_code
+            result["final_url"] = response.url
+            if not response.ok:
+                result["error"] = f"HTTP {response.status_code}"
+                return result
+            ctype = response.headers.get("content-type", "")
+            name = filename_from_url(response.url, fallback, ctype)
+            dest_dir.mkdir(parents=True, exist_ok=True)
+            target = dest_dir / name
+            with target.open("wb") as f:
+                for chunk in response.iter_content(65536):
+                    if not chunk:
+                        continue
+                    if written + len(chunk) > per_file_limit:
+                        raise ValueError("resource exceeds per-file limit")
+                    if budget["used"] + len(chunk) > budget["limit"]:
+                        raise ValueError("resource budget exhausted")
+                    f.write(chunk)
+                    written += len(chunk)
+                    budget["used"] += len(chunk)
+            result.update({"saved": True, "file": target.name, "bytes": written, "content_type": ctype})
+            return result
+    except Exception as exc:
+        if target and target.exists():
+            try:
+                budget["used"] -= target.stat().st_size
+                target.unlink()
+            except Exception:
+                pass
+        result["error"] = f"{type(exc).__name__}: {exc}"
+        return result
+
+
+def build_source_html(item: dict[str, Any], capture: dict[str, Any], image_rows: list[dict[str, Any]]) -> str:
+    original_title = str(item.get("original_title") or capture.get("title") or item.get("title") or "Source information")
+    published = str(item.get("published") or capture.get("published_meta") or "")
+    author = str(item.get("author_or_org") or capture.get("author") or item.get("source") or "")
+    final_url = str(capture.get("final_url") or item.get("source_url") or "")
+    language = str(item.get("original_language") or capture.get("language") or "")
+    headings = capture.get("headings") or []
+    excerpt = str(capture.get("source_excerpt") or "")
+    description = str(capture.get("description") or "")
+
+    heading_html = "".join(f"<li>{html.escape(str(x))}</li>" for x in headings) or "<li>未提取到章节标题</li>"
+    image_html = []
+    for row in image_rows:
+        caption = html.escape(str(row.get("caption") or row.get("alt") or ""))
+        src_url = html.escape(str(row.get("url") or ""), quote=True)
+        if row.get("saved") and row.get("file"):
+            local = html.escape("images/" + str(row["file"]), quote=True)
+            image_html.append(f'<figure><img src="{local}" style="max-width:100%;height:auto"><figcaption>{caption}</figcaption><div><a href="{src_url}">原图 URL</a></div></figure>')
+        else:
+            image_html.append(f'<p>图片：<a href="{src_url}">{src_url}</a>{(" — " + caption) if caption else ""}</p>')
+
+    return f'''<!doctype html>
+<html lang="{html.escape(language or 'en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(original_title)}</title>
+<style>body{{max-width:980px;margin:32px auto;padding:0 22px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7;color:#222}}h1,h2{{line-height:1.35}}.meta{{background:#f6f6f6;padding:14px 16px;border-radius:8px}}.note{{border-left:4px solid #aaa;padding:10px 14px;background:#fafafa}}figure{{margin:24px 0}}figcaption{{color:#666;margin-top:6px}}a{{word-break:break-all}}</style></head><body>
+<h1>{html.escape(original_title)}</h1>
+<div class="meta">Published: {html.escape(published)}<br>Author / organization: {html.escape(author)}<br>Language: {html.escape(language)}<br>Original URL: <a href="{html.escape(final_url, quote=True)}">{html.escape(final_url)}</a></div>
+<p class="note">本页以原始来源信息为主：保留原始标题、元数据、章节结构、关键原文短摘录、原始图片/图注与官方链接。中文分析单独见 analysis_zh.html。</p>
+<h2>Original description</h2><p>{html.escape(description)}</p>
+<h2>Original section structure</h2><ol>{heading_html}</ol>
+<h2>Original text excerpt</h2><p>{html.escape(excerpt)}</p>
+<h2>Original images</h2>{''.join(image_html) if image_html else '<p>未发现可归档图片。</p>'}
+</body></html>'''
+
+
+def fallback_analysis_html(item: dict[str, Any]) -> str:
+    raw = str(item.get("analysis_zh_html") or item.get("offline_html") or "").strip()
+    if raw:
+        return raw
+    text = str(item.get("why_relevant") or "暂无中文分析。")
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>中文分析</title></head><body><h1>中文分析</h1><p>{html.escape(text)}</p></body></html>'
+
+
+def build_index(root: Path, data: dict[str, Any], manifest: list[dict[str, Any]]) -> None:
+    summary = html.escape(str(data.get("summary") or ""))
+    grouped: dict[str, list[dict[str, Any]]] = {c: [] for c in CATEGORIES}
+    for row in manifest:
+        grouped.setdefault(row["category"], []).append(row)
+    parts = [f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOFC竞品情报 {data['date']}</title><style>body{{max-width:1100px;margin:32px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.65;color:#222}}.summary{{background:#f5f5f5;padding:16px 18px;border-radius:8px}}.item{{margin:12px 0 18px;padding-bottom:12px;border-bottom:1px solid #eee}}.meta{{color:#666;font-size:14px}}</style></head><body><h1>SOFC竞品情报｜{data['date']}</h1><div class="summary">{summary or '今日无重大新增。'}</div><p>主入口为 source_info.html（原始来源信息优先），analysis_zh.html 为中文辅助分析。</p>''']
+    for category in CATEGORIES:
+        rows = grouped.get(category, [])
+        parts.append(f"<h2>{html.escape(category)}（{len(rows)}）</h2>")
+        if not rows:
+            parts.append("<p>无新增。</p>")
+        for row in rows:
+            title = html.escape(row["original_title"] or row["title"])
+            parts.append(f'<div class="item"><a href="{html.escape(row["source_info_file"], quote=True)}"><strong>{title}</strong></a> ｜ <a href="{html.escape(row["analysis_file"], quote=True)}">中文分析</a><div class="meta">{html.escape(row.get("company", ""))}｜{html.escape(row.get("published", "") or "未知")}｜{html.escape(row.get("source", ""))}</div></div>')
+    parts.append("</body></html>")
+    (root / "INDEX.html").write_text("\n".join(parts), encoding="utf-8")
+
+
+def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
+    root = output_root / f"SOFC竞品情报_{data['date']}"
+    if root.exists():
+        shutil.rmtree(root)
+    root.mkdir(parents=True)
+    for category in CATEGORIES:
+        (root / category).mkdir(parents=True, exist_ok=True)
+
+    budget = {"used": 0, "limit": int(os.getenv("RESOURCE_BUDGET_MB", "15")) * 1024 * 1024}
+    per_file_limit = int(os.getenv("RESOURCE_PER_FILE_MB", "8")) * 1024 * 1024
+    session = requests.Session()
+    session.headers.update({"User-Agent": USER_AGENT})
+    manifest: list[dict[str, Any]] = []
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(headless=True, args=["--disable-dev-shm-usage", "--no-sandbox"])
+        context = browser.new_context(user_agent=USER_AGENT, locale="en-US")
+        try:
+            for index, item in enumerate(data.get("items", []), start=1):
+                if not isinstance(item, dict):
+                    continue
+                category = str(item.get("category") or CATEGORIES[1])
+                if category not in CATEGORIES:
+                    category = CATEGORIES[1]
+                company = str(item.get("company") or "Unknown")
+                title = str(item.get("title") or f"资料_{index}")
+                original_title = str(item.get("original_title") or title)
+                item_dir = root / category / f"{index:02d}_{safe_name(company, 35)}_{safe_name(original_title, 70)}"
+                item_dir.mkdir(parents=True, exist_ok=True)
+
+                source_url = str(item.get("source_url") or "").strip()
+                capture: dict[str, Any] = {"error": "source_url missing"}
+                if source_url:
+                    page = context.new_page()
+                    try:
+                        capture = extract_page(page, source_url)
+                    except Exception as exc:
+                        capture = {"requested_url": source_url, "error": f"{type(exc).__name__}: {exc}"}
+                    finally:
+                        page.close()
+
+                image_rows = []
+                for n, row in enumerate(capture.get("images") or [], start=1):
+                    d = download_resource(session, str(row.get("url") or ""), item_dir / "images", f"image_{n:03d}", budget, per_file_limit)
+                    d.update({"alt": row.get("alt", ""), "caption": row.get("caption", ""), "width": row.get("width", 0), "height": row.get("height", 0)})
+                    image_rows.append(d)
+
+                document_rows = []
+                for n, doc in enumerate(item.get("documents") or [], start=1):
+                    if isinstance(doc, str):
+                        url, extra = doc, {}
+                    elif isinstance(doc, dict):
+                        url, extra = str(doc.get("url") or ""), doc
+                    else:
+                        continue
+                    fallback = safe_name(str(extra.get("filename") or f"document_{n:03d}"), 90)
+                    row = download_resource(session, url, item_dir / "documents", fallback, budget, per_file_limit)
+                    if extra.get("description"):
+                        row["description"] = extra["description"]
+                    document_rows.append(row)
+
+                source_info = item_dir / "source_info.html"
+                source_info.write_text(build_source_html(item, capture, image_rows), encoding="utf-8")
+                analysis_file = item_dir / "analysis_zh.html"
+                analysis_file.write_text(fallback_analysis_html(item), encoding="utf-8")
+                (item_dir / "browser_capture.json").write_text(json.dumps(capture, ensure_ascii=False, indent=2), encoding="utf-8")
+
+                metadata = {
+                    "category": category,
+                    "company": company,
+                    "title": title,
+                    "original_title": original_title,
+                    "original_language": str(item.get("original_language") or capture.get("language") or ""),
+                    "published": str(item.get("published") or capture.get("published_meta") or ""),
+                    "author_or_org": str(item.get("author_or_org") or capture.get("author") or item.get("source") or ""),
+                    "source": str(item.get("source") or ""),
+                    "source_url": source_url,
+                    "final_url": str(capture.get("final_url") or source_url),
+                    "why_relevant": str(item.get("why_relevant") or ""),
+                    "archive_status": str(item.get("archive_status") or ("source captured" if not capture.get("error") else "source capture incomplete")),
+                    "images": image_rows,
+                    "documents": document_rows,
+                }
+                (item_dir / "metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+                source_map = item.get("source_map") if isinstance(item.get("source_map"), dict) else {}
+                source_map = {**source_map, "browser_capture": capture, "resource_downloads": {"images": image_rows, "documents": document_rows}}
+                (item_dir / "source_map.json").write_text(json.dumps(source_map, ensure_ascii=False, indent=2), encoding="utf-8")
+                manifest.append({
+                    **metadata,
+                    "source_info_file": str(source_info.relative_to(root)).replace("\\", "/"),
+                    "analysis_file": str(analysis_file.relative_to(root)).replace("\\", "/"),
+                })
+        finally:
+            context.close()
+            browser.close()
+
+    (root / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    build_index(root, data, manifest)
+    dist.mkdir(parents=True, exist_ok=True)
+    zip_path = dist / f"SOFC_competitor_handoff_{data['date']}.zip"
+    if zip_path.exists():
+        zip_path.unlink()
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+        for p in sorted(root.rglob("*")):
+            if p.is_file():
+                zf.write(p, arcname=str(Path(root.name) / p.relative_to(root)))
+    return zip_path
+
+
+def split_recipients(raw: str) -> list[str]:
+    return [x.strip() for x in re.split(r"[,;]", raw) if x.strip()]
+
+
+def send_mail(zip_path: Path, data: dict[str, Any]) -> None:
+    if os.getenv("SEND_EMAIL", "true").lower() not in {"1", "true", "yes", "y"}:
+        print("[INFO] SEND_EMAIL disabled; skipping mail.")
+        return
+    host = os.getenv("SMTP_HOST", "smtp.qq.com").strip() or "smtp.qq.com"
+    port = int(os.getenv("SMTP_PORT", "465"))
+    user = os.getenv("SMTP_USER", "").strip()
+    password = os.getenv("SMTP_PASSWORD", "").replace(" ", "").strip()
+    recipients = split_recipients(os.getenv("REPORT_TO", "").strip())
+    if not user or not password or not recipients:
+        raise RuntimeError("SMTP_USER / SMTP_PASSWORD / REPORT_TO is incomplete")
+    max_mb = float(os.getenv("MAX_EMAIL_ATTACHMENT_MB", "20"))
+    size_mb = zip_path.stat().st_size / 1024 / 1024
+    if size_mb > max_mb:
+        raise RuntimeError(f"ZIP {size_mb:.1f} MB exceeds mail limit {max_mb:.1f} MB")
+    msg = EmailMessage()
+    msg["From"] = user
+    msg["To"] = ", ".join(recipients)
+    msg["Subject"] = f"SOFC competitor source-first archive {data['date']}"
+    msg.set_content(f"本次收录 {len(data.get('items') or [])} 条资料。\n\n主归档页：source_info.html（原始来源信息优先）\n中文分析：analysis_zh.html\n\n{str(data.get('summary') or '')[:6000]}")
+    msg.add_attachment(zip_path.read_bytes(), maintype="application", subtype="zip", filename=zip_path.name)
+    envelope = list(dict.fromkeys(recipients + [user]))
+    with smtplib.SMTP_SSL(host, port, timeout=45) as smtp:
+        smtp.login(user, password)
+        refused = smtp.send_message(msg, from_addr=user, to_addrs=envelope)
+    if refused:
+        raise RuntimeError(f"SMTP refused {len(refused)} recipient(s)")
+    print(f"[INFO] SMTP accepted all recipients via {host}:{port}; to_count={len(recipients)}; control_copy=sender; attachment={zip_path.name}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--handoff", required=True)
+    parser.add_argument("--output-root", default="handoff_output")
+    parser.add_argument("--dist", default="dist_handoff")
+    args = parser.parse_args()
+    data = load_handoff(Path(args.handoff))
+    zip_path = package(data, Path(args.output_root), Path(args.dist))
+    print(f"[INFO] Built {zip_path} ({zip_path.stat().st_size / 1024 / 1024:.1f} MB)")
+    send_mail(zip_path, data)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
