@@ -1,6 +1,6 @@
 lookback_days: 3
 max_articles_per_competitor: 8
-max_images_per_article: 8
+max_images_per_article: 40
 
 competitors:
   - name: Bloom Energy

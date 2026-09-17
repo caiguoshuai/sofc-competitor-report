@@ -26,11 +26,9 @@ concurrency:
 jobs:
   build-report:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
 
     env:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.6-luna' }}
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       REPORT_TO: ${{ secrets.REPORT_TO }}
@@ -46,8 +44,11 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - name: Install dependencies
+      - name: Install Python dependencies
         run: pip install -r requirements.txt
+
+      - name: Install Chromium for Playwright
+        run: python -m playwright install --with-deps chromium
 
       - name: Resolve run options
         shell: bash
@@ -60,10 +61,10 @@ jobs:
             echo "SEND_EMAIL=true" >> "$GITHUB_ENV"
           fi
 
-      - name: Build report
+      - name: Build browser-quality archive
         run: python scripts/main.py --lookback-days "$LOOKBACK_DAYS"
 
-      - name: Upload ZIP artifact
+      - name: Upload full ZIP artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
