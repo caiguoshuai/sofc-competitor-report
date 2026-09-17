@@ -1,0 +1,25 @@
+{
+  "date": "2026-09-17",
+  "summary": "本次联调用真实高价值条目测试 ChatGPT→GitHub handoff→分类打包→QQ SMTP 全链路。收录 1 条：Bloom Energy 2026-09-16 发布的 800V DC 原生 SOFC 数据中心供电方案及成本分析。",
+  "items": [
+    {
+      "category": "02_海外系统厂商与商业化",
+      "company": "Bloom Energy",
+      "title": "Bloom Energy 发布 800V DC 原生燃料电池 AI 数据中心供电方案与成本分析",
+      "published": "2026-09-16",
+      "source": "Bloom Energy Newsroom",
+      "source_url": "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/",
+      "why_relevant": "直接涉及 SOFC 在下一代 AI 数据中心 800V DC 供电架构中的商业化定位、系统架构与成本模型，是当前数据中心供电方向的重要竞品材料。",
+      "archive_status": "高保真离线归档成功（联调测试）",
+      "offline_html": "<!doctype html>\n<html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Bloom Energy 800V DC 原生 SOFC 数据中心供电方案</title>\n<style>body{max-width:920px;margin:36px auto;padding:0 22px;font-family:Arial,\"Microsoft YaHei\",sans-serif;line-height:1.8;color:#222}h1,h2{line-height:1.35}.meta{color:#666;border-bottom:1px solid #ddd;padding-bottom:16px;margin-bottom:22px}.note{background:#f5f5f5;padding:12px 16px;border-radius:8px}</style>\n</head><body>\n<h1>Bloom Energy 发布 800V DC 原生燃料电池 AI 数据中心供电方案与成本分析</h1>\n<div class=\"meta\">发布日期：2026-09-16<br>来源：Bloom Energy Newsroom<br>原文：https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/</div>\n<p class=\"note\">以下为基于官方新闻稿逐段核对后的中文详细转述，用于离线研究归档，并非逐字复制原文。</p>\n<h2>核心结论</h2>\n<p>Bloom Energy 将其固体氧化物燃料电池直接输出直流电的特性，与下一代 AI 机柜向 800V DC 供电演进联系起来。公司认为，传统电网、燃机和往复式发动机主要输出交流电，而高密度 GPU 最终消耗直流电，因此中间的变压、整流和配电环节会增加设备、空间、能耗和建设周期。Bloom 的 SOFC 可在现场连续产生直流电，从而减少从发电端到计算负载之间的转换层级。</p>\n<h2>1 GW 数据中心成本模型</h2>\n<p>Bloom 公布的模型以 1 GW 级 AI 数据中心为对象。按其分析，800V DC 原生方案可使非计算类资本开支减少约 36 亿美元，降幅约 27%；五年总拥有成本减少约 55 亿美元，降幅约 9%。这些数字来自 Bloom 自身的总拥有成本模型，实际项目结果仍取决于站点设计、电价和设备成本等条件。</p>\n<h2>为什么强调 800V DC</h2>\n<p>随着 AI 机柜功率密度快速提高，低压直流架构越来越难承担超高功率传输。Bloom 引用了 NVIDIA 下一代 Rubin Ultra 与 Kyber 机架相关路线，强调 2027 年及后续平台向 800V DC 演进的趋势。Bloom 将这一变化视为现场直流发电的机会，因为其 SOFC 可避免先产生交流电、再在数据中心内部多级转换为直流电。</p>\n<h2>设备与供应链影响</h2>\n<p>该方案主张减少变压器、开关设备以及相关铜材需求，同时降低电气设备供应周期对项目进度的影响。对于目前受电网接入排期和大型电气设备交付周期制约的数据中心项目，这一点与 Bloom 现有的“现场供电、缩短部署周期”商业策略高度一致。</p>\n<h2>市场判断</h2>\n<p>Bloom 管理层将 AI 视为推动现场发电和直流配电规模化的重要需求来源。公司引用其 2026 年中期数据中心电力调研，称受访数据中心行业人士预计，到 2030 年采用直流架构的新部署占比可达到约 58%。这反映 Bloom 正试图把 SOFC 从传统分布式发电设备进一步定位为 AI 基础设施电气架构的一部分。</p>\n<h2>企业与联系方式</h2>\n<p>Bloom Energy 总部位于硅谷，在美国制造燃料电池系统，服务对象覆盖数据中心、半导体制造、公用事业以及其他商业和工业场景。该新闻稿列出的媒体联系人为 Katja Gagen，投资者联系人为 Michael Tierney。</p>\n</body></html>",
+      "source_map": {
+        "primary_source": "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/",
+        "supporting_source": "https://www.bloomenergy.com/the-new-rules-of-ai-power-report/",
+        "checked_date": "2026-09-17",
+        "verification_notes": "实际读取 Bloom Energy 官方新闻稿及专题报告介绍页；日期、800V DC、1 GW 成本模型、NVIDIA 架构时间线、58% 新部署预期等关键数字均来自官方页面。"
+      },
+      "images": [],
+      "documents": []
+    }
+  ]
+}
