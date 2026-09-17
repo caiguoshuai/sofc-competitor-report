@@ -11,7 +11,7 @@ on:
         required: false
         default: "3"
       send_email:
-        description: "Send the compact ZIP by Gmail"
+        description: "Send the compact ZIP by SMTP"
         required: false
         default: true
         type: boolean
@@ -29,8 +29,10 @@ jobs:
     timeout-minutes: 75
 
     env:
-      GMAIL_USER: ${{ secrets.GMAIL_USER }}
-      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.qq.com' }}
+      SMTP_PORT: ${{ vars.SMTP_PORT || '465' }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
       REPORT_TO: ${{ secrets.REPORT_TO }}
       MAX_EMAIL_ATTACHMENT_MB: ${{ vars.MAX_EMAIL_ATTACHMENT_MB || '22' }}
 
