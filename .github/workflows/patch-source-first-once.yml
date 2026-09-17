@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Apply patch
-        run: python scripts/patch_source_first_once.py
+        run: python scripts/patch_source_first_v2.py
 
       - name: Commit patch
         shell: bash
