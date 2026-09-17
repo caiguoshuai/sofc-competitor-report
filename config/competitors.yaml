@@ -1,0 +1,45 @@
+lookback_days: 3
+max_articles_per_competitor: 8
+max_images_per_article: 8
+
+competitors:
+  - name: Bloom Energy
+    domains:
+      - bloomenergy.com
+    queries:
+      - 'Bloom Energy SOFC'
+      - 'Bloom Energy solid oxide fuel cell'
+      - 'Bloom Energy electrolyzer SOEC'
+
+  - name: FuelCell Energy
+    domains:
+      - fuelcellenergy.com
+    queries:
+      - 'FuelCell Energy SOFC'
+      - 'FuelCell Energy solid oxide'
+      - 'FuelCell Energy electrolyzer'
+
+  - name: Ceres
+    domains:
+      - ceres.tech
+    queries:
+      - 'Ceres Power SOFC'
+      - 'Ceres solid oxide fuel cell'
+      - 'Ceres SOEC'
+
+  - name: Bosch
+    domains:
+      - bosch.com
+      - bosch-presse.de
+    queries:
+      - 'Bosch SOFC'
+      - 'Bosch solid oxide fuel cell'
+      - 'Bosch fuel cell power module'
+
+  - name: Elcogen
+    domains:
+      - elcogen.com
+    queries:
+      - 'Elcogen SOFC'
+      - 'Elcogen solid oxide fuel cell'
+      - 'Elcogen SOEC'
