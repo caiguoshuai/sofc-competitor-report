@@ -55,7 +55,7 @@ FINANCIAL_TITLE_TERMS = (
     "s&p 500", "s&p500", "trading", "trades up", "trades down", "still a buy",
     "stronger buy", "buy rating", "sell rating", "analyst rating", "market cap",
     "earnings call", "earnings estimate", "investor alert", "why are ", "ticks up",
-    "ticks down", "gains %", "falls %",
+    "ticks down", "gains %", "falls %", " finance",
 )
 TECH_TITLE_TERMS = (
     "sofc", "soec", "solid oxide", "fuel cell", "electrolyzer", "electrolyser",
@@ -169,6 +169,22 @@ def similar_title(a: str, b: str) -> bool:
         return False
     score = len(aa & bb) / len(aa | bb)
     return score >= 0.48 or (len(aa & bb) >= 6 and score >= 0.38)
+
+
+def same_event(a: str, b: str) -> bool:
+    if similar_title(a, b):
+        return True
+    aa, bb = token_set(a), token_set(b)
+    shared = aa & bb
+    numeric_shared = {t for t in shared if any(ch.isdigit() for ch in t)}
+    if numeric_shared and len(shared) >= 2:
+        return True
+    # Named project markers are strong enough when paired with one common token.
+    low_a, low_b = a.lower(), b.lower()
+    for phrase in ("project phoenix", "dc-native", "dc native"):
+        if phrase in low_a and phrase in low_b and len(shared) >= 1:
+            return True
+    return False
 
 
 def dedupe_candidates(candidates: list[Candidate], limit: int) -> list[Candidate]:
@@ -465,7 +481,7 @@ def external_title_ok(candidate: Candidate, title: str) -> tuple[bool, str]:
     probe = f" {title} ".lower()
     tech_hits = [term for term in TECH_TITLE_TERMS if term in probe]
     finance_hits = [term for term in FINANCIAL_TITLE_TERMS if term in probe]
-    if finance_hits and not tech_hits:
+    if finance_hits:
         return False, f"财经/股票类标题：{finance_hits[0].strip()}"
     if not tech_hits:
         return False, "外部新闻标题未命中技术/项目关键词"
@@ -627,7 +643,8 @@ def archive_selected(browser: Browser, validated: dict[str, Any], competitor: di
             meta["has_screenshot"] = True
         except Exception as exc:
             meta["screenshot_error"] = str(exc)
-        text = trafilatura.extract(rendered, url=page.url, include_links=True, include_tables=True, output_format="markdown") or validated["body"]
+        extracted = trafilatura.extract(rendered, url=page.url, include_links=True, include_tables=True, output_format="markdown")
+        text = extracted if extracted and len(extracted.strip()) >= 300 else validated["body"]
         (article_dir / "article.md").write_text(text, encoding="utf-8")
         rows = article_image_urls(page)
         rows.sort(key=lambda x: (0 if x.get("kind") in {"img", "picture", "meta"} else 1, -(int(x.get("width") or 0) * int(x.get("height") or 0))))
@@ -812,7 +829,7 @@ def main() -> int:
                         rejected.append({"competitor": competitor["name"], "title": cand.title, "url": cand.url, "reason": reason})
                         print(f"[SKIP] {cand.title} :: {reason}")
                         continue
-                    if any(similar_title(checked["title"], x["title"]) for x in valid):
+                    if any(same_event(checked["title"], x["title"]) for x in valid):
                         rejected.append({"competitor": competitor["name"], "title": checked["title"], "url": checked["final_url"], "reason": "同一事件重复报道"})
                         print(f"[SKIP] {checked['title']} :: duplicate story")
                         continue
@@ -821,7 +838,7 @@ def main() -> int:
                     for entry in global_items:
                         old_meta = entry["meta"]
                         same_url = normalize_url(old_meta.get("final_url") or old_meta.get("url") or "") == checked_url
-                        same_story = similar_title(checked["title"], old_meta.get("title", ""))
+                        same_story = same_event(checked["title"], old_meta.get("title", ""))
                         if same_url or same_story:
                             duplicate = entry
                             break
