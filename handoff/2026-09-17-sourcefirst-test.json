@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-17",
+  "summary": "Source-first 浏览器归档联调：GitHub Actions 直接打开 Bloom Energy 官方页面，自动提取原始标题、元数据、章节结构、关键英文原文短摘录、原始图片与图注；中文分析单独存放。",
+  "items": [
+    {
+      "category": "02_海外系统厂商与商业化",
+      "company": "Bloom Energy",
+      "title": "Bloom Energy 800V DC 原生 SOFC 数据中心供电方案",
+      "original_title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers",
+      "original_language": "en",
+      "published": "2026-09-16",
+      "author_or_org": "Bloom Energy",
+      "source": "Bloom Energy Newsroom",
+      "source_url": "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/",
+      "why_relevant": "直接涉及 Bloom SOFC 在下一代 AI 数据中心 800V DC 供电架构中的系统级定位与商业化成本模型。",
+      "archive_status": "source-first browser test",
+      "analysis_zh_html": "<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>中文分析</title></head><body><h1>中文分析</h1><p>此页仅作为辅助分析。主归档请阅读 source_info.html；其中的信息由 GitHub Actions 本次运行直接从 Bloom Energy 官方页面提取。</p><p>关注点包括 800V DC、SOFC 现场直流发电、1 GW AI 数据中心成本模型，以及减少变压器、开关设备和铜材需求的系统级价值主张。</p></body></html>",
+      "source_map": {
+        "primary_source": "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/",
+        "checked_by": "GitHub Actions Playwright browser during package run",
+        "mode": "source-first"
+      },
+      "images": [],
+      "documents": []
+    }
+  ]
+}
