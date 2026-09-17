@@ -50,6 +50,20 @@ SOFT_404_PATTERNS = (
     "page not found", "404 not found", "404 error", "we couldn't find",
     "we could not find", "the page you are looking for", "oops! page",
 )
+FINANCIAL_TITLE_TERMS = (
+    " stock", "stocks", "shares", "share price", "price target", "nyse", "nasdaq",
+    "s&p 500", "s&p500", "trading", "trades up", "trades down", "still a buy",
+    "stronger buy", "buy rating", "sell rating", "analyst rating", "market cap",
+    "earnings call", "earnings estimate", "investor alert", "why are ", "ticks up",
+    "ticks down", "gains %", "falls %",
+)
+TECH_TITLE_TERMS = (
+    "sofc", "soec", "solid oxide", "fuel cell", "electrolyzer", "electrolyser",
+    "hydrogen", "data center", "data centre", "power system", "power module",
+    "deployment", "deploy", "project", "order", "contract", "partnership",
+    "partner", "collaboration", "manufacturing", "factory", "plant", "technology",
+    "microgrid", "dc-native", "800v",
+)
 
 
 @dataclass
@@ -445,6 +459,19 @@ def excluded_url(url: str, competitor: dict[str, Any]) -> str:
     return ""
 
 
+def external_title_ok(candidate: Candidate, title: str) -> tuple[bool, str]:
+    if candidate.discovery_method != "google_news_rss":
+        return True, ""
+    probe = f" {title} ".lower()
+    tech_hits = [term for term in TECH_TITLE_TERMS if term in probe]
+    finance_hits = [term for term in FINANCIAL_TITLE_TERMS if term in probe]
+    if finance_hits and not tech_hits:
+        return False, f"财经/股票类标题：{finance_hits[0].strip()}"
+    if not tech_hits:
+        return False, "外部新闻标题未命中技术/项目关键词"
+    return True, ""
+
+
 def relevance_ok(candidate: Candidate, competitor: dict[str, Any], title: str, body: str) -> tuple[bool, str]:
     blob = f"{title}\n{candidate.title}\n{body[:22000]}".lower()
     for token in competitor.get("exclude_keywords", []):
@@ -491,6 +518,9 @@ def preflight(browser: Browser, candidate: Candidate, competitor: dict[str, Any]
             body = page.locator("body").inner_text(timeout=5000)
         if is_soft_404(title, body):
             return None, "soft 404 / Page not found"
+        ok, reason = external_title_ok(candidate, title)
+        if not ok:
+            return None, reason
         ok, reason = relevance_ok(candidate, competitor, title, body)
         if not ok:
             return None, reason
@@ -566,6 +596,7 @@ def archive_selected(browser: Browser, validated: dict[str, Any], competitor: di
         "status": "archived", "title": validated["title"], "final_url": validated["final_url"],
         "published": validated["published"], "saved_images": [], "has_mhtml": False,
         "has_screenshot": False, "error": "",
+        "related_competitors": [competitor["name"]],
     })
     article_dir.mkdir(parents=True, exist_ok=True)
     context: BrowserContext = browser.new_context(user_agent=USER_AGENT, viewport={"width": 1440, "height": 1000}, ignore_https_errors=True)
@@ -659,6 +690,9 @@ def write_summary(report_dir: Path, metas: list[dict[str, Any]], rejected: list[
             lines.append(f"- {m.get('title','')}")
             lines.append(f"  - 日期：{m.get('published') or '未知'}")
             lines.append(f"  - 来源：{m.get('source') or ''}")
+            related = m.get("related_competitors") or [m.get("competitor", "Unknown")]
+            if len(related) > 1:
+                lines.append(f"  - 相关竞品：{', '.join(related)}")
             lines.append(f"  - 原文：{m.get('final_url') or m.get('url')}")
             lines.append(f"  - 正文图片：{len(m.get('saved_images') or [])} 张；MHTML：{'是' if m.get('has_mhtml') else '否'}；截图：{'是' if m.get('has_screenshot') else '否'}")
         lines.append("")
@@ -753,6 +787,7 @@ def main() -> int:
     session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.8,zh-CN;q=0.6"})
     metas: list[dict[str, Any]] = []
     rejected: list[dict[str, str]] = []
+    global_items: list[dict[str, Any]] = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=["--disable-dev-shm-usage", "--no-sandbox", "--disable-blink-features=AutomationControlled"])
         try:
@@ -781,6 +816,31 @@ def main() -> int:
                         rejected.append({"competitor": competitor["name"], "title": checked["title"], "url": checked["final_url"], "reason": "同一事件重复报道"})
                         print(f"[SKIP] {checked['title']} :: duplicate story")
                         continue
+                    duplicate = None
+                    checked_url = normalize_url(checked["final_url"])
+                    for entry in global_items:
+                        old_meta = entry["meta"]
+                        same_url = normalize_url(old_meta.get("final_url") or old_meta.get("url") or "") == checked_url
+                        same_story = similar_title(checked["title"], old_meta.get("title", ""))
+                        if same_url or same_story:
+                            duplicate = entry
+                            break
+                    if duplicate:
+                        old_meta = duplicate["meta"]
+                        related = list(old_meta.get("related_competitors") or [old_meta.get("competitor", "Unknown")])
+                        if competitor["name"] not in related:
+                            related.append(competitor["name"])
+                            old_meta["related_competitors"] = related
+                            duplicate["metadata_path"].write_text(
+                                json.dumps(old_meta, ensure_ascii=False, indent=2), encoding="utf-8"
+                            )
+                        rejected.append({
+                            "competitor": competitor["name"], "title": checked["title"],
+                            "url": checked["final_url"],
+                            "reason": f"跨竞品重复，已关联至：{old_meta.get('competitor', 'Unknown')}",
+                        })
+                        print(f"[SKIP] {checked['title']} :: global duplicate -> {old_meta.get('competitor')}")
+                        continue
                     valid.append(checked)
                     if len(valid) >= max_articles:
                         break
@@ -791,6 +851,7 @@ def main() -> int:
                     meta = archive_selected(browser, checked, competitor, folder, max_images)
                     if meta.get("status") == "archived":
                         metas.append(meta)
+                        global_items.append({"meta": meta, "metadata_path": folder / "metadata.json"})
                     else:
                         rejected.append({"competitor": competitor["name"], "title": checked["title"], "url": checked["final_url"], "reason": meta.get("error", "archive failed")})
                     time.sleep(0.2)
