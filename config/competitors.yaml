@@ -1,13 +1,24 @@
 lookback_days: 3
-max_articles_per_competitor: 8
-max_images_per_article: 40
+max_articles_per_competitor: 5
+candidate_pool_per_competitor: 28
+max_images_per_article: 12
+email_images_per_article: 6
+email_raw_budget_mb: 18
 
 competitors:
   - name: Bloom Energy
     domains:
       - bloomenergy.com
+    core_keywords:
+      - sofc
+      - solid oxide
+      - fuel cell
+      - electrolyzer
+      - electrolyser
+      - soec
     relevance_keywords:
       - sofc
+      - soec
       - solid oxide
       - fuel cell
       - electrolyzer
@@ -20,19 +31,26 @@ competitors:
       - wikipedia
       - careers
       - jobs
+    exclude_url_keywords:
+      - /careers/
+      - /category/
     source_pages:
       - label: Bloom Resources
         url: https://www.bloomenergy.com/resources/
         max_links: 10
-        require_keywords: true
+        type: news
+        allow_unknown_date: false
       - label: Bloom Newsroom
         url: https://www.bloomenergy.com/newsroom/
         max_links: 12
-        require_keywords: true
+        type: news
+        allow_unknown_date: false
       - label: Bloom Events
         url: https://www.bloomenergy.com/events/
         max_links: 8
-        require_keywords: true
+        type: event
+        future_days: 120
+        allow_unknown_date: false
     queries:
       - 'Bloom Energy SOFC'
       - 'Bloom Energy solid oxide fuel cell'
@@ -42,26 +60,48 @@ competitors:
   - name: FuelCell Energy
     domains:
       - fuelcellenergy.com
+    core_keywords:
+      - sofc
+      - solid oxide
+      - fuel cell
+      - electrolyzer
+      - electrolyser
+      - soec
     relevance_keywords:
       - fuel cell
       - sofc
+      - soec
       - solid oxide
       - electrolyzer
       - electrolyser
       - hydrogen
       - carbon capture
+      - data center
+      - data centre
     exclude_keywords:
       - careers
       - jobs
       - brand identity
+    exclude_url_keywords:
+      - /careers/
+      - /partners/
     queries:
       - 'FuelCell Energy SOFC'
       - 'FuelCell Energy solid oxide'
       - 'FuelCell Energy electrolyzer'
+      - 'FuelCell Energy data center power'
 
   - name: Ceres
     domains:
       - ceres.tech
+    core_keywords:
+      - sofc
+      - soec
+      - solid oxide
+      - fuel cell
+      - electrolyser
+      - electrolyzer
+      - steelcell
     relevance_keywords:
       - sofc
       - soec
@@ -77,22 +117,36 @@ competitors:
       - page not found
       - careers
       - jobs
+    exclude_url_keywords:
+      - /careers/
+      - /products/
+      - /applications/
     source_pages:
       - label: Ceres Newsroom
         url: https://www.ceres.tech/newsroom/
-        max_links: 12
-        require_keywords: true
+        max_links: 14
+        type: news
+        allow_unknown_date: false
     queries:
       - 'Ceres Power SOFC'
       - 'Ceres solid oxide fuel cell'
       - 'Ceres SOEC'
+      - 'Ceres data centre fuel cell'
 
   - name: Bosch
     domains:
       - bosch.com
       - bosch-presse.de
+    core_keywords:
+      - sofc
+      - solid oxide
+      - fuel cell
+      - electrolyzer
+      - electrolyser
+      - soec
     relevance_keywords:
       - sofc
+      - soec
       - solid oxide
       - fuel cell
       - hydrogen
@@ -104,14 +158,28 @@ competitors:
       - supply chain
       - business partners
       - industry 4.0
+      - cost engineer
+    exclude_url_keywords:
+      - jobs.bosch.com
+      - /careers/
+      - /history/
+      - /supplier/
     queries:
       - 'Bosch SOFC'
       - 'Bosch solid oxide fuel cell'
       - 'Bosch fuel cell power module'
+      - 'Bosch SOEC electrolyzer'
 
   - name: Elcogen
     domains:
       - elcogen.com
+    core_keywords:
+      - sofc
+      - soec
+      - solid oxide
+      - fuel cell
+      - electrolyzer
+      - electrolyser
     relevance_keywords:
       - sofc
       - soec
@@ -123,6 +191,9 @@ competitors:
     exclude_keywords:
       - careers
       - jobs
+    exclude_url_keywords:
+      - /careers/
+      - /insights/
     queries:
       - 'Elcogen SOFC'
       - 'Elcogen solid oxide fuel cell'
@@ -131,8 +202,14 @@ competitors:
   - name: Doosan
     domains:
       - doosan.com
+    core_keywords:
+      - sofc
+      - solid oxide
+      - fuel cell
+      - soec
     relevance_keywords:
       - sofc
+      - soec
       - solid oxide
       - fuel cell
       - hydrogen
@@ -140,19 +217,31 @@ competitors:
     exclude_keywords:
       - careers
       - jobs
+      - doosan drive
+    exclude_url_keywords:
+      - /careers/
     source_pages:
       - label: Doosan Press Release
         url: https://www.doosan.com/en/media-center/press-release/
-        max_links: 12
-        require_keywords: true
+        max_links: 14
+        type: news
+        allow_unknown_date: false
     queries:
       - 'Doosan SOFC'
       - 'Doosan solid oxide fuel cell'
+      - 'Doosan fuel cell order'
       - 'Doosan fuel cell hydrogen'
 
   - name: Industry Events - IEEE Nashville
     domains:
       - ewh.ieee.org
+    core_keywords:
+      - sofc
+      - soec
+      - solid oxide
+      - fuel cell
+      - electrolyzer
+      - electrolyser
     relevance_keywords:
       - sofc
       - soec
@@ -166,7 +255,9 @@ competitors:
     source_pages:
       - label: IEEE Nashville Events
         url: https://ewh.ieee.org/r3/nashville/events/
-        max_links: 8
-        require_keywords: true
+        max_links: 10
+        type: event
+        future_days: 120
+        allow_unknown_date: false
         allow_external: true
     queries: []
