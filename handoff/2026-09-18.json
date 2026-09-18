@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-18",
+  "summary": "今日收录2条高价值新增：Ceres/Centrica发布面向英国数据中心与工业负荷的SOFC time-to-power白皮书；MODEC旗下Eld Energy的120kW海上SOFC发电单元取得DNV基本设计认可（AiP），显示SOFC向FPSO海上主电源场景推进。",
+  "items": [
+    {
+      "category": "04_论文专利政策与行业趋势",
+      "company": "Ceres Power / Centrica",
+      "title": "Ceres 与 Centrica 发布 SOFC ‘time-to-power’ 白皮书：以少于12个月部署切入数据中心与工业现场供电",
+      "original_title": "Time-to-power becoming a major challenge to UK growth as grid connections take up to a decade, new industry report highlights",
+      "original_language": "en",
+      "published": "2026-09-17",
+      "author_or_org": "Ceres Power Holdings plc / Centrica plc",
+      "source": "Ceres Newsroom + joint Ceres/Centrica whitepaper",
+      "source_url": "https://www.ceres.tech/newsroom/news-and-insights/time-to-power-becoming-a-major-challenge-to-uk-growth-as-grid-connections-take-up-to-a-decade-new-industry-report-highlights/",
+      "why_relevant": "Ceres最新SOFC商业化基准材料，直接针对AI数据中心、先进制造、医院等受电网接入限制的连续高负荷场景。官方强调SOFC可在少于12个月内部署，并将其定位为behind-the-meter主供电基础设施。",
+      "archive_status": "已核对Ceres官方新闻页；公开白皮书URL交由GitHub Actions下载归档。",
+      "analysis_zh_html": "<h1>Ceres/Centrica SOFC time-to-power</h1><p>核心商业叙事是用现场SOFC缩短大型数据中心和工业项目的time-to-power，绕开可能长达数年的电网接入等待。官方新闻稿明确称SOFC可在少于12个月内部署。该路线与Bloom围绕AI数据中心快速现场供电的商业定位直接形成对照，值得持续跟踪Ceres Endura与Centrica实际项目的MW规模、交付周期、可用率和经济性。</p>",
+      "source_map": {
+        "checked_date": "2026-09-18",
+        "primary_source": "https://www.ceres.tech/newsroom/news-and-insights/time-to-power-becoming-a-major-challenge-to-uk-growth-as-grid-connections-take-up-to-a-decade-new-industry-report-highlights/",
+        "verification_notes": "已在本次补跑中打开并核对Ceres官方新闻页，发布日期2026-09-17；未复制整篇网页正文。"
+      },
+      "images": [],
+      "documents": [
+        {
+          "url": "https://www.ceres.tech/media/22riirye/whitepaper-solid_oxide_fuel_cells-enabling_growth_in_a_power-constrained_world.pdf",
+          "filename": "Ceres_Centrica_Solid_Oxide_Fuel_Cells_Enabling_Growth_September_2026.pdf",
+          "description": "Ceres与Centrica联合公开SOFC白皮书。"
+        }
+      ]
+    },
+    {
+      "category": "02_海外系统厂商与商业化",
+      "company": "Eld Energy / MODEC / DNV",
+      "title": "Eld Energy 120kW 海上 SOFC 发电单元取得 DNV 基本设计认可，推进 FPSO 应用",
+      "original_title": "Eld Energy、DNVから洋上SOFC発電ユニットの基本設計承認（AiP）を取得",
+      "original_language": "ja",
+      "published": "2026-09-17",
+      "author_or_org": "三井海洋開発株式会社（MODEC）",
+      "source": "MODEC 2026年官方新闻",
+      "source_url": "https://www.modec.com/jp/news/2026/20260917_pr_SOFC-DNV.html",
+      "why_relevant": "这是SOFC进入海上油气生产设施主电源/分布式电源场景的重要工程认证节点。Eld Power Module 120kW面向FPSO，DNV依据Technology Qualification流程给予Approval in Principle，说明该技术已进入面向海上安全与可靠性要求的系统性风险评估阶段。",
+      "archive_status": "已核对MODEC官方新闻页；页面同时提供官方PDF版本，交由GitHub Actions按公开URL/页面链接归档。",
+      "analysis_zh_html": "<h1>Eld Energy海上SOFC AiP</h1><p>MODEC宣布，其与Eld Energy共同开发的FPSO用SOFC发电单元Eld Power Module 120kW已由Eld Energy取得DNV基本设计认可（AiP）。此次认可依据DNV Technology Qualification流程，对新技术在海上环境安全、可靠导入方面进行体系化、风险导向的评价。该进展表明SOFC商业场景正从数据中心和陆上分布式发电进一步扩展至对可靠性、空间、效率要求较高的海上能源设施，值得跟踪后续详细设计、型式认可、示范安装和规模化功率模块路线。</p>",
+      "source_map": {
+        "checked_date": "2026-09-18",
+        "primary_source": "https://www.modec.com/jp/news/2026/20260917_pr_SOFC-DNV.html",
+        "verification_notes": "已在本次补跑中打开并核对MODEC官方页面；确认发布日期2026-09-17、Eld Power Module 120kW、FPSO用途以及DNV AiP/TQ流程信息。"
+      },
+      "images": [],
+      "documents": []
+    }
+  ]
+}
