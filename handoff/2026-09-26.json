@@ -1,1 +1,23 @@
-{"date":"2026-09-26","summary":"今日重点摘要待更新","items":[]}
+{
+  "date": "2026-09-26",
+  "summary": "补录潍柴云栖大会 SOFC 算力中心供电信息。",
+  "items": [
+    {
+      "category": "01_国内竞品与产线建设",
+      "company": "潍柴动力",
+      "title": "潍柴云栖大会展示 SOFC 算力中心供电方案",
+      "original_title": "潍柴亮相2026云栖大会，与全球科技巨头共探算力新生态",
+      "original_language": "zh",
+      "published": "2026-09-23",
+      "author_or_org": "潍柴动力",
+      "source": "潍柴动力官网",
+      "source_url": "https://m.weichaipower.com/media_center/mt_news/202609/t20260923_126674.html",
+      "why_relevant": "正文披露 SOFC 发电效率突破60%、热电联产效率超85%，并明确适配算力中心。",
+      "archive_status": "待归档",
+      "analysis_zh_html": "<p>重要的国内 SOFC 数据中心应用基准。</p>",
+      "source_map": [],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
