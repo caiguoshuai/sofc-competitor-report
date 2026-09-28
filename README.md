@@ -1,178 +1,170 @@
-# SOFC Competitor Report
+# SOFC / SOEC 竞品情报归档
 
-每天自动收集 SOFC / SOEC 竞品公开情报，使用 **免费检索 + Playwright Chromium 浏览器归档**，尽量完整保存网页正文、动态加载后的图片和页面原貌，然后按厂商分类打包为 ZIP，并通过 Gmail 发送附件。
+用于持续沉淀 SOFC / SOEC 竞品、产业链与行业动态。当前流程将**情报发现与 AI 分析**和**网页高保真归档**分开：ChatGPT 负责监测、筛选和生成结构化 handoff，GitHub Actions 负责抓取原网页、保存证据、生成阅读页、打包 ZIP，并按需通过 Gmail 发送。
 
-**不需要 OpenAI API，也不需要 GPT API 充值。**
-
-## 当前默认竞品
-
-- Bloom Energy
-- FuelCell Energy
-- Ceres
-- Bosch
-- Elcogen
-
-可编辑 `config/competitors.yaml` 增删厂商、官网域名、检索词、每家最大文章数和每篇单独保存的图片数。
-
-## 自动执行时间
-
-GitHub Actions 默认每天 `00:00 UTC` 执行，即北京时间 `08:00`。
-
-也可以进入：
-
-**Actions → SOFC competitor intelligence → Run workflow**
-
-手工运行，并指定回溯天数和是否发送邮件。
-
-## 检索方式（全部免费）
-
-每家竞品会组合使用：
-
-1. **官网 sitemap / robots.txt**：优先发现官网近期更新和新闻类页面。
-2. **DuckDuckGo HTML 搜索**：补充公开网页搜索结果。
-3. **Google News RSS**：补充媒体新闻和检索遗漏。
-4. 按 URL / 标题去重，并优先归档官网近期页面。
-
-不依赖任何付费大模型 API。
-
-## Playwright 高保真归档
-
-每篇文章由 Chromium 真正打开网页：
-
-1. 等待 JavaScript 执行。
-2. 自动滚动页面，触发懒加载。
-3. 保存浏览器渲染后的 DOM。
-4. 使用 Chrome DevTools Protocol 生成 `page.mhtml`。
-5. 保存整页 `screenshot.jpg`。
-6. 从渲染后的 HTML 提取正文生成 `article.md`。
-7. 抓取 `img`、`srcset`、`picture`、OG/Twitter 主图和 CSS `background-image`。
-8. 保存可离线阅读的 `index.html`。
-
-### 每篇文章目录
+## 技术路线
 
 ```text
-01_xxx/
-├── index.html          # 整理后的离线阅读版
-├── article.md          # 干净正文
-├── rendered.html       # JavaScript 执行后的完整 DOM
-├── page.mhtml          # 浏览器高保真离线快照，优先打开
-├── screenshot.jpg      # 整页视觉兜底
-├── metadata.json       # 原链接、抓取状态、图片列表等
-└── assets/
-    ├── image_001.jpg
-    ├── image_002.webp
-    └── ...
+ChatGPT 定时情报监测
+        ↓
+筛选 / 去重 / AI 结构化分析
+        ↓
+handoff/YYYY-MM-DD.json
+        ↓
+GitHub Actions
+        ↓
+scripts/package_handoff_sourcefirst.py
+        ↓
+原网页 + 图片 + MHTML + 截图归档
+        ↓
+分层 HTML 情报库
+        ↓
+ZIP + Actions Artifact + 可选 Gmail
 ```
 
-`page.mhtml` 推荐用 Chrome 或 Edge 打开。它通常比单纯保存 HTML 更接近原网页，因为页面资源会被一并封装进去。
+仓库侧**不调用 OpenAI API，也不需要配置 OpenAI API Key**。AI 分析在 handoff 生成阶段完成，归档脚本只负责确定性抓取、整理和渲染。
 
-`screenshot.jpg` 用来兜底保存网页当时的视觉效果，即使某些 CSS、脚本或资源后续失效，也能看到归档时页面长什么样。
+## 情报分类
 
-## 完整性说明
+当前归档统一使用 5 个一级分类：
 
-目标是：
+1. `01_国内竞品与产业链`
+2. `02_海外SOFC系统厂商`
+3. `03_SOEC与电解制氢`
+4. `04_供应链材料与核心部件`
+5. `05_论文专利政策趋势`
 
-- 正文：优先完整保存；
-- 正文图片：尽量完整保存；
-- JS / 懒加载页面：由真实浏览器加载后再归档；
-- 页面原貌：MHTML + 整页截图双重兜底。
+旧 handoff 中的历史分类会在打包时兼容映射到新目录。
 
-以下情况仍可能无法 100% 自动保存：
+## handoff 数据
 
-- 登录后才能访问的页面；
-- CAPTCHA / Cloudflare 强验证；
-- 地区或账号限制；
-- DRM 视频；
-- 网站明确阻止自动访问；
-- 页面加载资源本身已失效。
+每日筛选后的情报写入：
 
-单篇失败不会导致整份日报失败，错误会记录在 `metadata.json` / `FAILED.txt` 中。
+```text
+handoff/YYYY-MM-DD.json
+```
 
-## GitHub Secrets
+每条情报包含公司、标题、发布日期、来源、原始 URL、相关性说明等字段。高价值条目还包含结构化 `ai_analysis`：
 
-进入：
+```json
+{
+  "one_line": "一句话结论",
+  "key_facts": [
+    {"label": "项目规模", "value": "2.4 GW"}
+  ],
+  "what_happened": "发生了什么",
+  "why_it_matters": "为什么值得关注",
+  "industry_significance": "对行业可能意味着什么",
+  "competitive_context": "竞品及历史背景",
+  "follow_up": [
+    "后续需要持续核对的事项"
+  ]
+}
+```
 
-`Repository → Settings → Secrets and variables → Actions → New repository secret`
+其中事实字段应来自已核对的公开来源；分析部分允许进行行业解释，但应明确区分事实、判断和证据不足的部分。handoff 只保存结构化信息和必要摘要，不复制完整受版权保护的网页正文。
 
-只需要邮件相关配置：
+## 高保真网页归档
+
+GitHub Actions 使用 Playwright Chromium 打开原始来源页面并归档。当前逻辑会：
+
+1. 等待 JavaScript 页面渲染并自动滚动，触发懒加载。
+2. 从常见新闻/CMS 正文容器中选择最完整的可见正文。
+3. 兼容 `data-src`、`data-original`、`data-lazy-src` 等懒加载图片。
+4. 保存浏览器渲染后的 HTML。
+5. 使用 Chrome DevTools Protocol 保存 MHTML。
+6. 保存整页截图。
+7. 下载正文相关图片。
+8. 根据抓取结果生成 `article.md`。
+9. 将 AI 分析、原始正文和图片整合到文章 `index.html`。
+10. 生成独立的 `source_info.html` 作为来源与证据核验页。
+
+抓取失败不会伪造正文；应以保存的来源信息、抓取状态和原始证据为准。
+
+## 归档目录
+
+最终 ZIP 采用“分类 → 企业 → 文章”的分层结构：
+
+```text
+SOFC竞品情报_YYYY-MM-DD/
+├── INDEX.html
+├── manifest.json
+├── 01_国内竞品与产业链/
+│   └── 企业名称/
+│       ├── index.html
+│       └── 文章/
+│           └── 文章标题/
+│               ├── index.html
+│               ├── article.md
+│               ├── analysis.html
+│               ├── source_info.html
+│               ├── metadata.json
+│               ├── browser_capture.json
+│               └── original/
+│                   ├── page.html
+│                   ├── page.mhtml
+│                   ├── screenshot.png
+│                   └── images/
+├── 02_海外SOFC系统厂商/
+├── 03_SOEC与电解制氢/
+├── 04_供应链材料与核心部件/
+└── 05_论文专利政策趋势/
+```
+
+### 页面用途
+
+- **根目录 `INDEX.html`**：整期情报总入口，按分类、企业和文章组织。
+- **企业 `index.html`**：查看该企业本期归档文章。
+- **文章 `index.html`**：主要阅读页，包含 AI 分析、核心事实、原始正文和图片。
+- **`source_info.html`**：证据核验页，查看来源、关键原文摘录和原始归档入口。
+- **`original/`**：原始证据层，保存 HTML、MHTML、整页截图及下载图片。
+- **`metadata.json` / `browser_capture.json`**：供程序核验抓取状态和结构化元数据。
+
+日常阅读优先打开文章 `index.html`；需要核实事实时再进入 `source_info.html` 或 `original/`。
+
+## GitHub Actions
+
+工作流位于：
+
+```text
+.github/workflows/handoff-report.yml
+```
+
+当 `main` 分支的 `handoff/*.json` 更新时，会自动执行归档流程。也可以在 Actions 页面手动运行，并指定 handoff 文件以及是否发送邮件。
+
+仅修改 README、脚本或其他非 handoff 文件，不会因为 `handoff/*.json` 的 push 触发条件而自动发送日报邮件。
+
+## 邮件与 Secrets
+
+需要发送邮件时，在：
+
+`Repository → Settings → Secrets and variables → Actions`
+
+配置：
 
 | Secret | 用途 |
 | --- | --- |
 | `GMAIL_USER` | Gmail 发件邮箱 |
-| `GMAIL_APP_PASSWORD` | Gmail App Password，不是 Gmail 登录密码 |
-| `REPORT_TO` | 收件人邮箱；多个地址可用英文逗号分隔 |
+| `GMAIL_APP_PASSWORD` | Gmail App Password |
+| `REPORT_TO` | 收件人邮箱，多个地址可用英文逗号分隔 |
 
-**不需要 `OPENAI_API_KEY`。**
+是否发送邮件由工作流运行参数控制。完整归档同时保留在 GitHub Actions Artifact 中，便于下载和检查。
 
-## Gmail App Password
+## 手动测试
 
-Gmail SMTP 推荐使用 App Password。Google 账号通常需要先启用两步验证，再创建 App Password。
+需要验证归档逻辑而不发送邮件时：
 
-不要把密码写进代码，只放 GitHub Actions Secret。
+1. 进入仓库 **Actions**。
+2. 打开 handoff 报告工作流并选择 **Run workflow**。
+3. 指定需要测试的 `handoff/YYYY-MM-DD.json`。
+4. 将 `send_email` 设为 `false`。
+5. 运行完成后下载 Artifact。
+6. 优先检查文章 `index.html`，再核对 `article.md`、`source_info.html`、`original/page.mhtml`、截图和图片目录。
 
-## 可选 Variables
+## 设计原则
 
-`Repository → Settings → Secrets and variables → Actions → Variables`
-
-| Variable | 默认值 | 用途 |
-| --- | --- | --- |
-| `MAX_EMAIL_ATTACHMENT_MB` | `22` | ZIP 超过该大小时跳过 Gmail 附件，完整 ZIP 仍保留在 Actions Artifact |
-
-Gmail 邮件附件有大小限制。因为 MHTML、截图和图片会让高保真归档体积变大，所以**GitHub Actions Artifact 是完整归档的最终兜底**，默认保留 30 天。
-
-## 最终目录
-
-```text
-output/2026-09-17/
-├── summary.md
-├── manifest.json
-├── Bloom_Energy/
-│   ├── 01_xxx/
-│   │   ├── index.html
-│   │   ├── article.md
-│   │   ├── rendered.html
-│   │   ├── page.mhtml
-│   │   ├── screenshot.jpg
-│   │   ├── metadata.json
-│   │   └── assets/
-│   └── ...
-├── FuelCell_Energy/
-└── ...
-
-dist/
-└── SOFC_competitor_intelligence_2026-09-17.zip
-```
-
-## 本地运行
-
-Linux/macOS：
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m playwright install chromium
-python scripts/main.py --lookback-days 3
-```
-
-Windows PowerShell：
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python -m playwright install chromium
-python scripts/main.py --lookback-days 3
-```
-
-## 建议第一次测试
-
-先不要配 Gmail，也可以测试完整抓取：
-
-1. 打开 Actions。
-2. 手动 `Run workflow`。
-3. `lookback_days` 先填 `1`。
-4. `send_email` 选择 `false`。
-5. 运行结束后下载 Actions 页面底部的 Artifact ZIP。
-
-先检查 `page.mhtml`、`article.md`、`assets/` 和 `screenshot.jpg` 的效果，再配置 Gmail 发信。
+- **来源优先**：重要事实必须能够回到原始来源核验。
+- **AI 与证据分离**：AI 负责解释和组织，不替代原始证据。
+- **可离线阅读**：核心正文、图片和分析进入 ZIP，可作为长期竞品知识库保存。
+- **允许空日报**：没有高价值新增时不为了数量强行收录低价值新闻。
+- **持续可追踪**：除当天事件外，重点记录值得继续验证的项目节点、订单、产能、成本、效率和供应链变化。
