@@ -233,38 +233,36 @@ def download_resource(session: requests.Session, url: str, dest_dir: Path, fallb
         return result
 
 
+def render_paragraphs(value: Any) -> str:
+    text = str(value or "").strip()
+    if not text:
+        return '<p class="muted">暂无。</p>'
+    return "".join(f"<p>{html.escape(p.strip())}</p>" for p in re.split(r"\n\s*\n", text) if p.strip())
+
+
 def build_source_html(item: dict[str, Any], capture: dict[str, Any], image_rows: list[dict[str, Any]]) -> str:
     original_title = str(item.get("original_title") or capture.get("title") or item.get("title") or "Source information")
     published = str(item.get("published") or capture.get("published_meta") or "")
     author = str(item.get("author_or_org") or capture.get("author") or item.get("source") or "")
     final_url = str(capture.get("final_url") or item.get("source_url") or "")
     language = str(item.get("original_language") or capture.get("language") or "")
-    headings = capture.get("headings") or []
-    excerpt = str(capture.get("source_excerpt") or "")
     description = str(capture.get("description") or "")
-
-    heading_html = "".join(f"<li>{html.escape(str(x))}</li>" for x in headings) or "<li>未提取到章节标题</li>"
+    excerpt = str(capture.get("source_excerpt") or "")
     image_html = []
     for row in image_rows:
         caption = html.escape(str(row.get("caption") or row.get("alt") or ""))
         src_url = html.escape(str(row.get("url") or ""), quote=True)
         if row.get("saved") and row.get("file"):
             local = html.escape("original/images/" + str(row["file"]), quote=True)
-            image_html.append(f'<figure><img src="{local}" style="max-width:100%;height:auto"><figcaption>{caption}</figcaption><div><a href="{src_url}">原图 URL</a></div></figure>')
-        else:
-            image_html.append(f'<p>图片：<a href="{src_url}">{src_url}</a>{(" — " + caption) if caption else ""}</p>')
-
-    return f'''<!doctype html>
-<html lang="{html.escape(language or 'en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(original_title)}</title>
-<style>body{{max-width:980px;margin:32px auto;padding:0 22px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7;color:#222}}h1,h2{{line-height:1.35}}.meta{{background:#f6f6f6;padding:14px 16px;border-radius:8px}}.note{{border-left:4px solid #aaa;padding:10px 14px;background:#fafafa}}figure{{margin:24px 0}}figcaption{{color:#666;margin-top:6px}}a{{word-break:break-all}}</style></head><body>
-<h1>{html.escape(original_title)}</h1>
-<div class="meta">Published: {html.escape(published)}<br>Author / organization: {html.escape(author)}<br>Language: {html.escape(language)}<br>Original URL: <a href="{html.escape(final_url, quote=True)}">{html.escape(final_url)}</a></div>
-<p class="note">本页以原始来源信息为主：保留原始标题、元数据、章节结构、关键原文短摘录、原始图片/图注与官方链接。中文分析单独见 analysis_zh.html。</p>
-<h2>Original description</h2><p>{html.escape(description)}</p>
-<h2>Original section structure</h2><ol>{heading_html}</ol>
-<h2>Original text excerpt</h2><p>{html.escape(excerpt)}</p>
-<h2>Original images</h2>{''.join(image_html) if image_html else '<p>未发现可归档图片。</p>'}
+            image_html.append(f'<figure><img src="{local}"><figcaption>{caption}</figcaption><a class="small" href="{src_url}">查看原图 URL</a></figure>')
+    return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>原始来源｜{html.escape(original_title)}</title>
+<style>body{{max-width:900px;margin:42px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.75;color:#202124}}h1{{font-size:28px;line-height:1.35}}h2{{margin-top:34px}}.card{{background:#f7f8fa;border:1px solid #e6e8eb;border-radius:12px;padding:18px 20px}}.grid{{display:grid;grid-template-columns:110px 1fr;gap:8px 18px}}.label,.muted{{color:#6b7280}}a{{color:#1558d6;word-break:break-all}}figure{{margin:28px 0}}img{{max-width:100%;height:auto;border-radius:8px}}figcaption,.small{{font-size:14px;color:#6b7280}}</style></head><body>
+<p><a href="index.html">← 返回情报阅读页</a></p><h1>原始来源</h1>
+<div class="card grid"><div class="label">标题</div><div>{html.escape(original_title)}</div><div class="label">来源</div><div>{html.escape(author)}</div><div class="label">发布日期</div><div>{html.escape(published)}</div><div class="label">语言</div><div>{html.escape(language)}</div><div class="label">原始网址</div><div><a href="{html.escape(final_url, quote=True)}">{html.escape(final_url)}</a></div></div>
+<h2>来源描述</h2>{render_paragraphs(description)}
+<h2>关键原文摘录</h2>{render_paragraphs(excerpt)}
+<h2>原始页面存档</h2><div class="card"><a href="original/page.html">HTML 快照</a> · <a href="original/page.mhtml">MHTML</a> · <a href="original/screenshot.png">整页截图</a> · <a href="browser_capture.json">抓取记录</a></div>
+<h2>提取图片</h2>{''.join(image_html) if image_html else '<p class="muted">未发现可归档图片。</p>'}
 </body></html>'''
 
 
@@ -285,21 +283,49 @@ def build_article_markdown(item: dict[str, Any], capture: dict[str, Any]) -> str
     return f"# {title}\n\n来源：{source}\n\nURL：{url}\n\n日期：{published}\n\n## 正文\n\n{body or '未能自动提取正文，请查看 source_info.html 或原始来源。'}\n"
 
 
-def build_article_index(item: dict[str, Any], capture: dict[str, Any]) -> str:
-    title = html.escape(str(item.get("original_title") or item.get("title") or "资料"))
+def build_article_index(item: dict[str, Any], capture: dict[str, Any], image_rows: list[dict[str, Any]]) -> str:
+    raw_title = str(item.get("original_title") or item.get("title") or "资料")
+    title = html.escape(raw_title)
     company = html.escape(str(item.get("company") or ""))
+    category = html.escape(str(item.get("category") or ""))
     published = html.escape(str(item.get("published") or capture.get("published_meta") or ""))
     source_url = html.escape(str(capture.get("final_url") or item.get("source_url") or ""), quote=True)
+    ai = item.get("ai_analysis") if isinstance(item.get("ai_analysis"), dict) else {}
+    one_line = str(ai.get("one_line") or item.get("why_relevant") or "").strip()
+    key_facts = ai.get("key_facts") if isinstance(ai.get("key_facts"), list) else []
+    facts_html = []
+    for fact in key_facts:
+        if isinstance(fact, dict):
+            facts_html.append(f'<div class="fact"><span>{html.escape(str(fact.get("label") or "信息"))}</span><strong>{html.escape(str(fact.get("value") or ""))}</strong></div>')
+        elif fact:
+            facts_html.append(f'<div class="fact"><strong>{html.escape(str(fact))}</strong></div>')
+    sections = [
+        ("发生了什么", ai.get("what_happened")),
+        ("为什么值得关注", ai.get("why_it_matters")),
+        ("对 SOFC / SOEC 行业的意义", ai.get("industry_significance")),
+        ("竞品与历史背景", ai.get("competitive_context")),
+    ]
+    analysis_html = "".join(f'<section><h2>{name}</h2>{render_paragraphs(value)}</section>' for name, value in sections if str(value or "").strip())
+    follow = ai.get("follow_up") if isinstance(ai.get("follow_up"), list) else []
+    follow_html = "".join(f"<li>{html.escape(str(x))}</li>" for x in follow if str(x).strip())
+    body = str(capture.get("article_text") or "").strip()
+    body_html = render_paragraphs(body)
+    imgs = []
+    for row in image_rows:
+        if row.get("saved") and row.get("file"):
+            cap = html.escape(str(row.get("caption") or row.get("alt") or ""))
+            imgs.append(f'<figure><img src="original/images/{html.escape(str(row["file"]), quote=True)}"><figcaption>{cap}</figcaption></figure>')
+    legacy_note = "" if ai else '<p class="legacy">这是旧版 handoff：本页使用 why_relevant 作为摘要；新生成情报会展示完整结构化 AI 分析。</p>'
     return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
-<style>body{{max-width:900px;margin:36px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7;color:#222}}.meta{{color:#666}}li{{margin:10px 0}}</style></head><body>
-<h1>{title}</h1><p class="meta">{company}｜{published}</p>
-<h2>资料入口</h2><ul>
-<li><a href="source_info.html">原始来源信息（兼容入口）</a></li>
-<li><a href="article.md">提取正文（Markdown）</a></li>
-<li><a href="analysis.html">中文分析</a></li>
-<li><a href="metadata.json">结构化元数据</a></li>
-</ul>
-<p><a href="{source_url}">打开原始网页</a></p></body></html>"""
+<style>body{{max-width:920px;margin:42px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.78;color:#202124}}h1{{font-size:30px;line-height:1.35;margin-bottom:10px}}h2{{font-size:21px;margin-top:38px}}.meta{{color:#6b7280;margin-bottom:28px}}.lead{{font-size:19px;background:#f5f7fa;border-left:4px solid #3f66d4;padding:18px 20px;border-radius:6px}}.facts{{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}}.fact{{border:1px solid #e3e6eb;border-radius:10px;padding:14px 16px}}.fact span{{display:block;color:#6b7280;font-size:13px;margin-bottom:4px}}.nav{{background:#f7f8fa;border-radius:10px;padding:14px 18px;margin:32px 0}}.legacy{{color:#8a5b00;background:#fff8e6;padding:10px 14px;border-radius:8px}}.article{{border-top:1px solid #e5e7eb;margin-top:42px;padding-top:8px}}figure{{margin:28px 0}}img{{max-width:100%;height:auto;border-radius:8px}}figcaption{{color:#6b7280;font-size:14px}}a{{color:#1558d6}}</style></head><body>
+<h1>{title}</h1><div class="meta">{company} · {category} · {published} · <a href="{source_url}">原始网页 ↗</a></div>
+<h2>一句话结论</h2><div class="lead">{html.escape(one_line) if one_line else "暂无摘要。"}</div>{legacy_note}
+{('<h2>核心信息</h2><div class="facts">' + ''.join(facts_html) + '</div>') if facts_html else ''}
+{analysis_html}
+{('<section><h2>后续值得追踪</h2><ul>' + follow_html + '</ul></section>') if follow_html else ''}
+<div class="article"><h2>原始正文</h2>{body_html}{''.join(imgs)}</div>
+<div class="nav"><strong>证据与存档：</strong> <a href="source_info.html">原始来源信息</a> · <a href="original/page.html">网页快照</a> · <a href="original/page.mhtml">MHTML</a> · <a href="original/screenshot.png">整页截图</a> · <a href="article.md">Markdown 正文</a> · <a href="metadata.json">Metadata</a></div>
+</body></html>"""
 
 
 def build_company_indexes(root: Path, manifest: list[dict[str, Any]]) -> None:
@@ -423,7 +449,7 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
                 (item_dir / "analysis_zh.html").write_text(analysis_html, encoding="utf-8")
                 (item_dir / "article.md").write_text(build_article_markdown(item, capture), encoding="utf-8")
                 article_index = item_dir / "index.html"
-                article_index.write_text(build_article_index(item, capture), encoding="utf-8")
+                article_index.write_text(build_article_index(item, capture, image_rows), encoding="utf-8")
                 (item_dir / "browser_capture.json").write_text(json.dumps(capture, ensure_ascii=False, indent=2), encoding="utf-8")
 
                 metadata = {
@@ -438,6 +464,7 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
                     "source_url": source_url,
                     "final_url": str(capture.get("final_url") or source_url),
                     "why_relevant": str(item.get("why_relevant") or ""),
+                    "ai_analysis": item.get("ai_analysis") if isinstance(item.get("ai_analysis"), dict) else {},
                     "archive_status": str(item.get("archive_status") or ("source captured" if not capture.get("error") else "source capture incomplete")),
                     "images": image_rows,
                     "documents": document_rows,
@@ -493,7 +520,7 @@ def send_mail(zip_path: Path, data: dict[str, Any]) -> None:
     msg["From"] = user
     msg["To"] = ", ".join(recipients)
     msg["Subject"] = f"SOFC competitor source-first archive {data['date']}"
-    msg.set_content(f"本次收录 {len(data.get('items') or [])} 条资料。\n\n主归档页：source_info.html（原始来源信息优先）\n中文分析：analysis_zh.html\n\n{str(data.get('summary') or '')[:6000]}")
+    msg.set_content(f"本次收录 {len(data.get('items') or [])} 条资料。\n\n主阅读页：index.html（AI 分析 + 原始正文）\n证据核验页：source_info.html\n\n{str(data.get('summary') or '')[:6000]}")
     msg.add_attachment(zip_path.read_bytes(), maintype="application", subtype="zip", filename=zip_path.name)
     envelope = list(dict.fromkeys(recipients + [user]))
     with smtplib.SMTP_SSL(host, port, timeout=45) as smtp:
