@@ -373,6 +373,20 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
                     page = context.new_page()
                     try:
                         capture = extract_page(page, source_url)
+                        original_dir = item_dir / "original"
+                        original_dir.mkdir(parents=True, exist_ok=True)
+                        (original_dir / "page.html").write_text(page.content(), encoding="utf-8")
+                        try:
+                            page.screenshot(path=str(original_dir / "screenshot.png"), full_page=True)
+                        except Exception as exc:
+                            capture["screenshot_error"] = f"{type(exc).__name__}: {exc}"
+                        try:
+                            cdp = context.new_cdp_session(page)
+                            snapshot = cdp.send("Page.captureSnapshot", {"format": "mhtml"})
+                            (original_dir / "page.mhtml").write_text(str(snapshot.get("data") or ""), encoding="utf-8")
+                            cdp.detach()
+                        except Exception as exc:
+                            capture["mhtml_error"] = f"{type(exc).__name__}: {exc}"
                     except Exception as exc:
                         capture = {"requested_url": source_url, "error": f"{type(exc).__name__}: {exc}"}
                     finally:
