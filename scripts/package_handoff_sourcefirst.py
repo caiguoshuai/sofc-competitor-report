@@ -247,7 +247,7 @@ def build_source_html(item: dict[str, Any], capture: dict[str, Any], image_rows:
         caption = html.escape(str(row.get("caption") or row.get("alt") or ""))
         src_url = html.escape(str(row.get("url") or ""), quote=True)
         if row.get("saved") and row.get("file"):
-            local = html.escape("images/" + str(row["file"]), quote=True)
+            local = html.escape("original/images/" + str(row["file"]), quote=True)
             image_html.append(f'<figure><img src="{local}" style="max-width:100%;height:auto"><figcaption>{caption}</figcaption><div><a href="{src_url}">原图 URL</a></div></figure>')
         else:
             image_html.append(f'<p>图片：<a href="{src_url}">{src_url}</a>{(" — " + caption) if caption else ""}</p>')
