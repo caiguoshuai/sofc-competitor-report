@@ -137,7 +137,9 @@ def extract_page(page, source_url: str) -> dict[str, Any]:
           const cap = fig ? fig.querySelector('figcaption') : null;
           const lazy = img.dataset.src || img.getAttribute('data-original') ||
                        img.getAttribute('data-lazy-src') || img.getAttribute('data-url') || '';
-          const raw = img.currentSrc || img.getAttribute('src') || lazy || '';
+          // Prefer the explicit lazy-load source: many enterprise CMS pages keep a
+          // placeholder in src/currentSrc until the image scrolls into view.
+          const raw = lazy || img.currentSrc || img.getAttribute('src') || '';
           let url = raw;
           try { url = raw ? new URL(raw, document.baseURI).href : ''; } catch (_) {}
           return {
