@@ -19,10 +19,29 @@ import requests
 from playwright.sync_api import sync_playwright
 
 CATEGORIES = [
-    "01_国内竞品与产线建设",
-    "02_海外系统厂商与商业化",
-    "03_技术平台与供应链合作",
-    "04_论文专利政策与行业趋势",
+    "01_国内竞品与产业链",
+    "02_海外SOFC系统厂商",
+    "03_SOEC与电解制氢",
+    "04_供应链材料与核心部件",
+    "05_论文专利政策趋势",
+]
+
+CATEGORY_ALIASES = {
+    "01_国内竞品与产线建设": "01_国内竞品与产业链",
+    "02_海外系统厂商与商业化": "02_海外SOFC系统厂商",
+    "03_技术平台与供应链合作": "04_供应链材料与核心部件",
+    "04_论文专利政策与行业趋势": "05_论文专利政策趋势",
+}
+
+CONTENT_SELECTORS = [
+    ".TRS_Editor",
+    ".article-content",
+    ".article_content",
+    ".news_content",
+    ".news-content",
+    ".content",
+    "article",
+    "main",
 ]
 USER_AGENT = "Mozilla/5.0 (compatible; SOFC-Competitor-Archive/2.0)"
 MAX_SOURCE_WORDS = 200
@@ -70,7 +89,7 @@ def extract_page(page, source_url: str) -> dict[str, Any]:
         page.wait_for_load_state("networkidle", timeout=12000)
     except Exception:
         pass
-    page.wait_for_timeout(1200)
+    page.wait_for_timeout(1500)
 
     canonical = ""
     if page.locator('link[rel="canonical"]').count():
@@ -81,37 +100,54 @@ def extract_page(page, source_url: str) -> dict[str, Any]:
     published = first_meta(page, ["article:published_time", "date", "publish-date", "datePublished"])
     description = first_meta(page, ["description", "og:description"])
 
-    headings = page.locator("article h1, article h2, article h3, main h1, main h2, main h3").all_inner_texts()
-    headings = [re.sub(r"\s+", " ", x).strip() for x in headings if x.strip()][:40]
+    # Enterprise/government sites often use CMS-specific divs rather than semantic
+    # article/main elements. Score every matching candidate and keep the richest
+    # visible text block instead of trusting the first selector blindly.
+    candidates: list[dict[str, Any]] = []
+    for selector in CONTENT_SELECTORS:
+        locator = page.locator(selector)
+        for i in range(min(locator.count(), 8)):
+            try:
+                text = locator.nth(i).inner_text(timeout=4000).strip()
+            except Exception:
+                continue
+            normalized = re.sub(r"\\s+", " ", text).strip()
+            if len(normalized) >= 120:
+                candidates.append({"selector": selector, "index": i, "text": text, "length": len(normalized)})
 
-    body_text = ""
-    for selector in ["article", "main"]:
-        if page.locator(selector).count():
-            body_text = page.locator(selector).first.inner_text(timeout=5000)
-            if len(body_text.strip()) > 200:
-                break
-    if not body_text:
+    if candidates:
+        best = max(candidates, key=lambda row: row["length"])
+        body_text = str(best["text"])
+        content_selector = str(best["selector"])
+        content_index = int(best["index"])
+    else:
         body_text = page.locator("body").inner_text(timeout=5000)
-    excerpt = trim_words(re.sub(r"\s+", " ", body_text).strip(), MAX_SOURCE_WORDS)
+        content_selector = "body"
+        content_index = 0
 
-    images = page.evaluate(
-        """
-        () => {
-          const roots = Array.from(document.querySelectorAll('article, main'));
-          const root = roots[0] || document.body;
-          return Array.from(root.querySelectorAll('img')).map((img) => {
-            const fig = img.closest('figure');
-            const cap = fig ? fig.querySelector('figcaption') : null;
-            return {
-              url: img.currentSrc || img.src || '',
-              alt: img.alt || '',
-              caption: cap ? cap.innerText.trim() : '',
-              width: img.naturalWidth || img.width || 0,
-              height: img.naturalHeight || img.height || 0
-            };
-          }).filter(x => x.url && !x.url.startsWith('data:'));
-        }
-        """
+    content_root = page.locator(content_selector).nth(content_index)
+    headings = content_root.locator("h1, h2, h3").all_inner_texts()
+    headings = [re.sub(r"\\s+", " ", x).strip() for x in headings if x.strip()][:40]
+    clean_body = re.sub(r"\\n{3,}", "\\n\\n", body_text).strip()
+    excerpt = trim_words(re.sub(r"\\s+", " ", clean_body), MAX_SOURCE_WORDS)
+
+    images = content_root.locator("img").evaluate_all(
+        """(imgs) => imgs.map((img) => {
+          const fig = img.closest('figure');
+          const cap = fig ? fig.querySelector('figcaption') : null;
+          const lazy = img.dataset.src || img.getAttribute('data-original') ||
+                       img.getAttribute('data-lazy-src') || img.getAttribute('data-url') || '';
+          const raw = img.currentSrc || img.getAttribute('src') || lazy || '';
+          let url = raw;
+          try { url = raw ? new URL(raw, document.baseURI).href : ''; } catch (_) {}
+          return {
+            url,
+            alt: img.alt || '',
+            caption: cap ? cap.innerText.trim() : '',
+            width: img.naturalWidth || img.width || 0,
+            height: img.naturalHeight || img.height || 0
+          };
+        }).filter(x => x.url && !x.url.startsWith('data:'))"""
     )
     seen = set()
     clean_images = []
@@ -138,6 +174,8 @@ def extract_page(page, source_url: str) -> dict[str, Any]:
         "description": description,
         "headings": headings,
         "source_excerpt": excerpt,
+        "article_text": clean_body,
+        "content_selector": content_selector,
         "images": clean_images,
     }
 
@@ -236,20 +274,63 @@ def fallback_analysis_html(item: dict[str, Any]) -> str:
     return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>中文分析</title></head><body><h1>中文分析</h1><p>{html.escape(text)}</p></body></html>'
 
 
+def build_article_markdown(item: dict[str, Any], capture: dict[str, Any]) -> str:
+    title = str(item.get("original_title") or item.get("title") or capture.get("title") or "未命名资料")
+    source = str(item.get("source") or item.get("author_or_org") or capture.get("author") or "")
+    url = str(capture.get("final_url") or item.get("source_url") or "")
+    published = str(item.get("published") or capture.get("published_meta") or "")
+    body = str(capture.get("article_text") or "").strip()
+    return f"# {title}\n\n来源：{source}\n\nURL：{url}\n\n日期：{published}\n\n## 正文\n\n{body or '未能自动提取正文，请查看 source_info.html 或原始来源。'}\n"
+
+
+def build_article_index(item: dict[str, Any], capture: dict[str, Any]) -> str:
+    title = html.escape(str(item.get("original_title") or item.get("title") or "资料"))
+    company = html.escape(str(item.get("company") or ""))
+    published = html.escape(str(item.get("published") or capture.get("published_meta") or ""))
+    source_url = html.escape(str(capture.get("final_url") or item.get("source_url") or ""), quote=True)
+    return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
+<style>body{{max-width:900px;margin:36px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7;color:#222}}.meta{{color:#666}}li{{margin:10px 0}}</style></head><body>
+<h1>{title}</h1><p class="meta">{company}｜{published}</p>
+<h2>资料入口</h2><ul>
+<li><a href="source_info.html">原始来源信息（兼容入口）</a></li>
+<li><a href="article.md">提取正文（Markdown）</a></li>
+<li><a href="analysis.html">中文分析</a></li>
+<li><a href="metadata.json">结构化元数据</a></li>
+</ul>
+<p><a href="{source_url}">打开原始网页</a></p></body></html>"""
+
+
+def build_company_indexes(root: Path, manifest: list[dict[str, Any]]) -> None:
+    companies: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for row in manifest:
+        companies.setdefault((row["category"], row["company"]), []).append(row)
+    for (category, company), rows in companies.items():
+        company_dir = root / category / safe_name(company)
+        parts = [f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(company)}</title><style>body{{max-width:960px;margin:36px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7}}li{{margin:12px 0}}</style></head><body><h1>{html.escape(company)}</h1><h2>收录资料</h2><ul>']
+        for row in sorted(rows, key=lambda x: x.get("published", ""), reverse=True):
+            rel = Path(row["article_index_file"]).relative_to(Path(category) / safe_name(company))
+            parts.append(f'<li>{html.escape(row.get("published") or "未知日期")}｜<a href="{html.escape(str(rel).replace(chr(92), "/"), quote=True)}">{html.escape(row["original_title"] or row["title"])}</a></li>')
+        parts.append("</ul></body></html>")
+        (company_dir / "index.html").write_text("\n".join(parts), encoding="utf-8")
+
+
 def build_index(root: Path, data: dict[str, Any], manifest: list[dict[str, Any]]) -> None:
     summary = html.escape(str(data.get("summary") or ""))
-    grouped: dict[str, list[dict[str, Any]]] = {c: [] for c in CATEGORIES}
+    grouped: dict[str, dict[str, list[dict[str, Any]]]] = {c: {} for c in CATEGORIES}
     for row in manifest:
-        grouped.setdefault(row["category"], []).append(row)
-    parts = [f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOFC竞品情报 {data['date']}</title><style>body{{max-width:1100px;margin:32px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.65;color:#222}}.summary{{background:#f5f5f5;padding:16px 18px;border-radius:8px}}.item{{margin:12px 0 18px;padding-bottom:12px;border-bottom:1px solid #eee}}.meta{{color:#666;font-size:14px}}</style></head><body><h1>SOFC竞品情报｜{data['date']}</h1><div class="summary">{summary or '今日无重大新增。'}</div><p>主入口为 source_info.html（原始来源信息优先），analysis_zh.html 为中文辅助分析。</p>''']
+        grouped.setdefault(row["category"], {}).setdefault(row["company"], []).append(row)
+    parts = [f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOFC竞品情报 {data["date"]}</title><style>body{{max-width:1050px;margin:36px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7;color:#222}}.summary{{background:#f5f5f5;padding:16px 18px;border-radius:8px}}li{{margin:10px 0}}</style></head><body><h1>SOFC竞品情报｜{data["date"]}</h1><div class="summary">{summary or "今日无重大新增。"}</div><p>按“分类 → 公司 → 文章”组织，可离线浏览。</p>']
     for category in CATEGORIES:
-        rows = grouped.get(category, [])
-        parts.append(f"<h2>{html.escape(category)}（{len(rows)}）</h2>")
-        if not rows:
+        companies = grouped.get(category, {})
+        parts.append(f"<h2>{html.escape(category)}</h2>")
+        if not companies:
             parts.append("<p>无新增。</p>")
-        for row in rows:
-            title = html.escape(row["original_title"] or row["title"])
-            parts.append(f'<div class="item"><a href="{html.escape(row["source_info_file"], quote=True)}"><strong>{title}</strong></a> ｜ <a href="{html.escape(row["analysis_file"], quote=True)}">中文分析</a><div class="meta">{html.escape(row.get("company", ""))}｜{html.escape(row.get("published", "") or "未知")}｜{html.escape(row.get("source", ""))}</div></div>')
+            continue
+        parts.append("<ul>")
+        for company, rows in sorted(companies.items()):
+            href = f"{category}/{safe_name(company)}/index.html"
+            parts.append(f'<li><a href="{html.escape(href, quote=True)}"><strong>{html.escape(company)}</strong></a>（{len(rows)} 篇）</li>')
+        parts.append("</ul>")
     parts.append("</body></html>")
     (root / "INDEX.html").write_text("\n".join(parts), encoding="utf-8")
 
@@ -275,13 +356,15 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
             for index, item in enumerate(data.get("items", []), start=1):
                 if not isinstance(item, dict):
                     continue
-                category = str(item.get("category") or CATEGORIES[1])
+                raw_category = str(item.get("category") or CATEGORIES[1])
+                category = CATEGORY_ALIASES.get(raw_category, raw_category)
                 if category not in CATEGORIES:
                     category = CATEGORIES[1]
                 company = str(item.get("company") or "Unknown")
                 title = str(item.get("title") or f"资料_{index}")
                 original_title = str(item.get("original_title") or title)
-                item_dir = root / category / f"{index:02d}_{safe_name(company, 35)}_{safe_name(original_title, 70)}"
+                company_dir = root / category / safe_name(company)
+                item_dir = company_dir / "文章" / safe_name(original_title)
                 item_dir.mkdir(parents=True, exist_ok=True)
 
                 source_url = str(item.get("source_url") or "").strip()
@@ -297,7 +380,7 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
 
                 image_rows = []
                 for n, row in enumerate(capture.get("images") or [], start=1):
-                    d = download_resource(session, str(row.get("url") or ""), item_dir / "images", f"image_{n:03d}", budget, per_file_limit)
+                    d = download_resource(session, str(row.get("url") or ""), item_dir / "original" / "images", f"image_{n:03d}", budget, per_file_limit)
                     d.update({"alt": row.get("alt", ""), "caption": row.get("caption", ""), "width": row.get("width", 0), "height": row.get("height", 0)})
                     image_rows.append(d)
 
@@ -317,8 +400,14 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
 
                 source_info = item_dir / "source_info.html"
                 source_info.write_text(build_source_html(item, capture, image_rows), encoding="utf-8")
-                analysis_file = item_dir / "analysis_zh.html"
-                analysis_file.write_text(fallback_analysis_html(item), encoding="utf-8")
+                analysis_html = fallback_analysis_html(item)
+                analysis_file = item_dir / "analysis.html"
+                analysis_file.write_text(analysis_html, encoding="utf-8")
+                # Keep the legacy filename during migration.
+                (item_dir / "analysis_zh.html").write_text(analysis_html, encoding="utf-8")
+                (item_dir / "article.md").write_text(build_article_markdown(item, capture), encoding="utf-8")
+                article_index = item_dir / "index.html"
+                article_index.write_text(build_article_index(item, capture), encoding="utf-8")
                 (item_dir / "browser_capture.json").write_text(json.dumps(capture, ensure_ascii=False, indent=2), encoding="utf-8")
 
                 metadata = {
@@ -345,12 +434,14 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
                     **metadata,
                     "source_info_file": str(source_info.relative_to(root)).replace("\\", "/"),
                     "analysis_file": str(analysis_file.relative_to(root)).replace("\\", "/"),
+                    "article_index_file": str(article_index.relative_to(root)).replace("\\", "/"),
                 })
         finally:
             context.close()
             browser.close()
 
     (root / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    build_company_indexes(root, manifest)
     build_index(root, data, manifest)
     dist.mkdir(parents=True, exist_ok=True)
     zip_path = dist / f"SOFC_competitor_handoff_{data['date']}.zip"
