@@ -3,7 +3,7 @@
   "summary": "今日重点：Bloom Energy 的 Project Jupiter 2.4GW 项目出现执行风险更新；同时补录潍柴云栖大会 SOFC 算力中心供电信息。",
   "items": [
     {
-      "category": "01_国内竞品与产线建设",
+      "category": "01_国内竞品与产业链",
       "company": "潍柴动力",
       "title": "潍柴云栖大会展示 SOFC 算力中心供电方案",
       "original_title": "潍柴亮相2026云栖大会，与全球科技巨头共探算力新生态",
@@ -14,13 +14,52 @@
       "source_url": "https://m.weichaipower.com/media_center/mt_news/202609/t20260923_126674.html",
       "why_relevant": "正文披露 SOFC 发电效率突破60%、热电联产效率超85%，并明确适配算力中心。",
       "archive_status": "待归档",
-      "analysis_zh_html": "<p>重要的国内 SOFC 数据中心应用基准。</p>",
+      "analysis_zh_html": "",
       "source_map": [],
       "images": [],
-      "documents": []
+      "documents": [],
+      "ai_analysis": {
+        "one_line": "潍柴已将 SOFC 明确纳入算力中心电力保障方案，并披露发电效率突破60%、热电联产效率超85%，是国内 SOFC 面向 AI 算力基础设施商业化定位的重要公开信号。",
+        "key_facts": [
+          {
+            "label": "应用场景",
+            "value": "算力中心低碳供电"
+          },
+          {
+            "label": "发电效率",
+            "value": "突破60%"
+          },
+          {
+            "label": "热电联产效率",
+            "value": "超过85%"
+          },
+          {
+            "label": "技术特征",
+            "value": "金属支撑、低温运行、抗热冲击、低噪音、模块化"
+          },
+          {
+            "label": "生态合作",
+            "value": "潍柴以阿里云战略合作伙伴身份参展，并与阿里云、宁德时代等启动算电协同联合研发合作"
+          },
+          {
+            "label": "公开时间",
+            "value": "2026-09-23"
+          }
+        ],
+        "what_happened": "潍柴在2026云栖大会展示高端数据中心全场景电力保障方案。除M55系列柴油发电机组外，SOFC固体氧化物燃料电池发电系统同步亮相，并被明确描述为适配算力中心低碳转型需求的模块化供电设备。官方同时披露了超过60%的发电效率和超过85%的热电联产效率。",
+        "why_it_matters": "这条信息的价值不只是一次展会亮相，而是潍柴首次以较清晰的算力中心场景叙事，把SOFC与传统数据中心备用/保障电源方案放在同一套产品展示中。对国内竞品监测而言，它提供了可持续跟踪的公开技术指标和明确目标市场，也说明潍柴正在把SOFC从技术展示进一步向高价值数据中心应用场景靠拢。",
+        "industry_significance": "AI算力中心对高可靠、快速部署和高功率密度供电需求增长，使数据中心成为SOFC商业化的重要潜在场景。潍柴公开强调模块化、低噪音、高效率和抗热冲击等特征，与这一场景的需求较契合。不过本次公开信息没有披露SOFC系统单机/模块功率、订单规模、客户部署数量、成本或实际运行数据，因此目前更适合作为“产品与市场定位信号”，不能据此判断其已进入大规模商业部署。",
+        "competitive_context": "海外Bloom Energy已将数据中心现场燃料电池供电作为核心商业化场景。潍柴此次公开信息说明国内厂商也在明确争取算力中心供电市场，但现有来源不足以直接比较双方系统规模、成本、寿命和交付能力。后续若潍柴披露MW级示范项目、真实客户或批量产能，将显著提高可比性。",
+        "follow_up": [
+          "追踪潍柴SOFC系统的单模块/单机功率、系统效率测试条件及寿命数据",
+          "追踪与阿里云等合作是否落地为具体SOFC算力中心示范项目",
+          "追踪SOFC产能、设备供应商、项目招标和验收信息",
+          "追踪实际客户部署规模、天然气/氢气燃料方案及单位千瓦成本"
+        ]
+      }
     },
     {
-      "category": "02_海外系统厂商与商业化",
+      "category": "02_海外SOFC系统厂商",
       "company": "Bloom Energy",
       "title": "Project Jupiter 2.4GW Bloom 燃料电池合同获再次确认",
       "original_title": "Oracle Wins 2.4GW Project Jupiter Contract for Major Expansion",
@@ -31,10 +70,50 @@
       "source_url": "https://fuelcellsworks.com/2026/09/25/clean-energy/bloom-energy-says-oracle-remains-committed-to-2-4gw-project-jupiter-deal-after-force-majeure-report",
       "why_relevant": "超大规模 AI 数据中心燃料电池供电项目的订单执行风险更新。报道转述 Bloom 表示 Oracle 仍承诺其2.4GW合同。",
       "archive_status": "待归档并核对报道中的 Bloom 官方表态。",
-      "analysis_zh_html": "<p>该事件不是新订单，而是既有超大订单的执行风险更新，后续重点跟踪项目时间表和交付节奏。</p>",
+      "analysis_zh_html": "",
       "source_map": [],
       "images": [],
-      "documents": []
+      "documents": [],
+      "ai_analysis": {
+        "one_line": "Oracle与Bloom均重申Project Jupiter的2.4GW燃料电池合作未取消，但Oracle已就项目延误风险发出不可抗力通知，天然气管道与许可问题已成为这一超大规模SOFC数据中心项目的关键执行风险。",
+        "key_facts": [
+          {
+            "label": "Bloom合同容量",
+            "value": "2.4 GW燃料电池容量"
+          },
+          {
+            "label": "项目",
+            "value": "Project Jupiter，新墨西哥州AI数据中心园区"
+          },
+          {
+            "label": "事件性质",
+            "value": "Oracle向项目开发方发出force majeure通知，并非宣布取消Bloom合同"
+          },
+          {
+            "label": "Oracle表态",
+            "value": "项目仍按计划推进，并称继续致力于新墨西哥项目"
+          },
+          {
+            "label": "Blue Owl表态",
+            "value": "通知不改变该多年项目的财务承诺"
+          },
+          {
+            "label": "关键风险",
+            "value": "为园区供气的天然气管道因许可问题延后，报道指计划投运推迟至2027-02-01"
+          }
+        ],
+        "what_happened": "媒体报道Oracle向Project Jupiter开发方、Blue Owl旗下STACK Infrastructure发出不可抗力通知，意在项目若无法按2028年计划投运时保护其合同和付款权利。事件引发市场对项目延期以及Bloom Energy供货节奏的担忧。随后Bloom表示其与Oracle沟通后，Oracle仍承诺Project Jupiter以及与Bloom签订的2.4GW燃料电池容量合同；Oracle也公开表示项目仍在计划时间表内，Blue Owl称该通知不改变项目的财务承诺。",
+        "why_it_matters": "Project Jupiter的规模使其成为观察SOFC能否支撑超大规模AI数据中心现场供电的重要商业化样本。此次事件说明，即使燃料电池本体具备较快部署优势，GW级项目仍受到上游天然气基础设施、许可、融资和园区整体建设进度制约。因此需要把“Bloom订单是否存在”与“订单何时交付并形成收入”分开监测。",
+        "industry_significance": "事件暴露出数据中心采用天然气SOFC时一个容易被忽略的系统级约束：绕开电网排队并不意味着完全摆脱基础设施瓶颈，燃料供应和环境许可仍可能成为关键路径。另一方面，目前公开表态仍支持2.4GW合作继续，因此现阶段更准确的判断是执行时间风险上升，而不是商业模式或合同已经失效。",
+        "competitive_context": "Bloom在大型AI数据中心现场供电上的领先优势来自已签订的GW级项目和快速部署能力，但Project Jupiter也提供了一个重要风险基准：未来评估潍柴等其他SOFC厂商的数据中心方案时，不能只比较电堆效率和模块功率，还应比较燃料接入、许可周期、交付节奏、客户合同约束以及项目融资结构。",
+        "follow_up": [
+          "持续核对Oracle、Bloom Energy和Blue Owl关于2.4GW合同及项目时间表的一手更新",
+          "追踪Energy Transfer相关天然气管道的许可与2027-02-01目标投运日期是否再次变化",
+          "追踪Project Jupiter燃料电池系统所需环境/空气质量许可进展",
+          "关注Bloom后续财报和电话会对Project Jupiter交付节奏、收入确认和设备调配的说明",
+          "区分2.4GW合同承诺、实际设备交付、现场安装和商业运行四个进度节点"
+        ]
+      }
     }
   ]
 }
