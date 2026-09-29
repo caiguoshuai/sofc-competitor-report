@@ -1,0 +1,59 @@
+{
+  "date": "2026-09-29",
+  "summary": "Syntholene地热耦合SOEC冰岛示范设施进入独立技术审查，重点验证制氢电耗、系统效率、稳定性、容量因子与衰减。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Syntholene Energy Corp.",
+      "title": "Syntholene地热耦合SOEC示范项目进入独立技术审查",
+      "original_title": "Syntholene Engages Imperial College of London Expert for Independent Technical Review of Operating Data from Iceland Demonstration Facility",
+      "original_language": "en",
+      "published": "2026-09-28",
+      "author_or_org": "Syntholene Energy Corp.",
+      "source": "Newsfile / Syntholene Energy Corp.",
+      "source_url": "https://www.newsfilecorp.com/release/316094/Syntholene-Engages-Imperial-College-of-London-Expert-for-Independent-Technical-Review-of-Operating-Data-from-Iceland-Demonstration-Facility",
+      "why_relevant": "地热耦合SOEC示范进入第三方技术审查，覆盖制氢电耗、系统效率、稳定性、容量因子和衰减。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Syntholene正把冰岛地热耦合SOEC示范从内部测试推进到独立技术验证，为商业项目规划提供量化依据。",
+        "key_facts": [
+          {
+            "label": "地点",
+            "value": "Húsavík, Iceland"
+          },
+          {
+            "label": "阶段",
+            "value": "Phase One已完成，Phase Two高功率运行已启动"
+          },
+          {
+            "label": "审查指标",
+            "value": "每千克氢电耗、含BOP系统效率、稳定性、容量因子、波动性和衰减"
+          },
+          {
+            "label": "报告时间",
+            "value": "预计2026年底前"
+          }
+        ],
+        "what_happened": "公司委托Imperial Consultants对冰岛地热耦合SOEC示范设施运行数据进行独立技术审查。",
+        "why_it_matters": "第三方审查直接覆盖SOEC商业化关键系统指标，可为后续判断技术经济性提供基准。",
+        "industry_significance": "目前尚未披露独立验证后的效率或成本优势数值，因此只能判断商业化验证进程推进，不能认定已经形成性能领先。",
+        "competitive_context": "审查技术专家Nigel Brandon长期从事固体氧化物技术研究与商业化；具体竞品优劣仍需等待量化报告。",
+        "follow_up": [
+          "跟踪年底独立报告",
+          "记录每千克氢电耗和系统效率",
+          "跟踪堆及换热系统衰减",
+          "跟踪商业项目或订单"
+        ]
+      },
+      "analysis_zh_html": "<p>项目进入独立技术审查阶段，后续重点关注制氢电耗、系统效率、稳定性与衰减的量化结果。</p>",
+      "source_map": [
+        {
+          "url": "https://www.newsfilecorp.com/release/316094/Syntholene-Engages-Imperial-College-of-London-Expert-for-Independent-Technical-Review-of-Operating-Data-from-Iceland-Demonstration-Facility",
+          "note": "2026-09-28公司新闻稿，已核对项目阶段与审查范围。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
