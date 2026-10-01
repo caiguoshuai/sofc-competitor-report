@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-01",
+  "summary": "Reverion完成1.75亿美元B轮融资，计划在德国建设新生产基地，将可逆固体氧化物电站年产能提升十倍至250MW，并明确面向数据中心现场供电市场。",
+  "items": [{
+    "category": "02_海外SOFC系统厂商",
+    "company": "Reverion GmbH",
+    "title": "Reverion获1.75亿美元B轮融资并规划250MW年产能新工厂",
+    "original_title": "Reverion Raises $175M Series B to Scale Production of its Dispatchable, Carbon-Negative Power Plants Tenfold",
+    "original_language": "en",
+    "published": "2026-09-29",
+    "author_or_org": "Reverion",
+    "source": "Reverion official website",
+    "source_url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "why_relevant": "大额融资直接用于SOFC/SOEC可逆电站十倍扩产，新工厂目标年产能250MW，并将数据中心现场供电列为重点增长场景。",
+    "archive_status": "待GitHub Actions归档",
+    "ai_analysis": {
+      "one_line": "Reverion以1.75亿美元B轮融资推进可逆固体氧化物电站规模化制造，新德国工厂目标年产能250MW，标志其从预系列客户运行向工业化扩产迈进。",
+      "key_facts": [
+        {"label":"融资规模","value":"1.75亿美元B轮"},
+        {"label":"扩产目标","value":"新德国生产基地，年制造能力250MW，较现有能力提升十倍"},
+        {"label":"运行效率","value":"公司称首批预系列设备在客户实际运行中测得74.2%电效率"},
+        {"label":"技术路线","value":"可逆固体氧化物技术：发电模式使用气体燃料发电，反向电解模式可将富余电力转化为可储存气体"},
+        {"label":"重点应用","value":"公司明确将快速增长的数据中心现场可靠电力需求作为目标市场之一"},
+        {"label":"投资方","value":"Kembara领投；Allianz、KfW Capital、Aurum Impact、Carbon Equity等新投资者参与"}
+      ],
+      "what_happened": "Reverion宣布完成1.75亿美元B轮融资，资金主要用于扩大其可逆固体氧化物电站技术的生产规模，并建设新的德国生产基地。公司称该基地将把制造能力提升十倍至250MW/年，并创造最多800个岗位。",
+      "why_it_matters": "这不是单纯研发融资，而是明确对应工业化产能建设。对于SOFC竞品监测，250MW/年的规划产能、客户实际运行效率数据以及数据中心应用定位，都是判断Reverion商业化速度和潜在设备需求的重要硬指标。",
+      "industry_significance": "若新产能按计划落地，Reverion将显著扩大欧洲可逆SOFC/SOEC系统的可供货规模，并把固体氧化物路线进一步推向数据中心现场供电与可调度分布式电源市场。但250MW为规划制造能力，公司披露的74.2%效率亦为其自身公布数据，不能据此直接认定已形成大规模商业出货或行业普遍可复制的效率水平。",
+      "competitive_context": "Reverion此前已与Doosan Fuel Cell建立大规模SOFC堆供应关系；Ceres在2026年8月称该协议是Doosan当时最大的海外合同，也是Ceres衍生SOFC技术最大的出口订单。本次扩产为后续堆需求和供应链放量提供了更明确的下游产能背景。",
+      "follow_up": ["跟踪新德国工厂选址、建设进度、投产时间及250MW产能爬坡节奏","跟踪1.75亿美元资金中用于产线、设备和研发的实际分配","跟踪Doosan Fuel Cell向Reverion供应SOFC堆的交付量和节奏","跟踪数据中心客户、订单规模及实际部署功率","跟踪74.2%电效率的测试边界、燃料类型及第三方验证情况"]
+    },
+    "analysis_zh_html": "<p>Reverion完成1.75亿美元B轮融资，并计划建设年产能250MW的新生产基地，核心观察点从技术验证进一步转向工业化产能、堆供应和数据中心订单兑现。</p>",
+    "source_map": [
+      {"url":"https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/","note":"Reverion官方融资公告；核对融资规模、250MW规划产能、十倍扩产、74.2%公司披露效率、投资方及数据中心定位。页面日期显示为2026-09-28，正文日期行为2026-09-29，均无时分，按日期精度规则保留边界候选。"},
+      {"url":"https://www.ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-and-reverion-sign-large-scale-supply-agreement/","note":"Ceres官方历史资料；核对Doosan-Reverion SOFC堆供应关系及其订单背景。"}
+    ],
+    "images": [],
+    "documents": []
+  }]
+}
