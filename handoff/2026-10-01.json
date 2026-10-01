@@ -1,40 +1,208 @@
 {
   "date": "2026-10-01",
-  "summary": "Reverion完成1.75亿美元B轮融资，计划在德国建设新生产基地，将可逆固体氧化物电站年产能提升十倍至250MW，并明确面向数据中心现场供电市场。",
-  "items": [{
-    "category": "02_海外SOFC系统厂商",
-    "company": "Reverion GmbH",
-    "title": "Reverion获1.75亿美元B轮融资并规划250MW年产能新工厂",
-    "original_title": "Reverion Raises $175M Series B to Scale Production of its Dispatchable, Carbon-Negative Power Plants Tenfold",
-    "original_language": "en",
-    "published": "2026-09-29",
-    "author_or_org": "Reverion",
-    "source": "Reverion official website",
-    "source_url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
-    "why_relevant": "大额融资直接用于SOFC/SOEC可逆电站十倍扩产，新工厂目标年产能250MW，并将数据中心现场供电列为重点增长场景。",
-    "archive_status": "待GitHub Actions归档",
-    "ai_analysis": {
-      "one_line": "Reverion以1.75亿美元B轮融资推进可逆固体氧化物电站规模化制造，新德国工厂目标年产能250MW，标志其从预系列客户运行向工业化扩产迈进。",
-      "key_facts": [
-        {"label":"融资规模","value":"1.75亿美元B轮"},
-        {"label":"扩产目标","value":"新德国生产基地，年制造能力250MW，较现有能力提升十倍"},
-        {"label":"运行效率","value":"公司称首批预系列设备在客户实际运行中测得74.2%电效率"},
-        {"label":"技术路线","value":"可逆固体氧化物技术：发电模式使用气体燃料发电，反向电解模式可将富余电力转化为可储存气体"},
-        {"label":"重点应用","value":"公司明确将快速增长的数据中心现场可靠电力需求作为目标市场之一"},
-        {"label":"投资方","value":"Kembara领投；Allianz、KfW Capital、Aurum Impact、Carbon Equity等新投资者参与"}
+  "summary": "核心窗口新增1条美国康涅狄格州约10MW燃料电池配套数据中心规划；另补充2条此前未入库的重要基准：Reverion完成1.75亿美元B轮并规划250MW/年产能、HnPower完成3kW直接氨SOFC百小时连续运行。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Reverion GmbH",
+      "title": "Reverion完成1.75亿美元B轮融资，拟建250MW年产能可逆SOFC工厂",
+      "original_title": "Reverion Raises $175M Series B to Scale Production of its Dispatchable, Carbon-Negative Power Plants Tenfold",
+      "original_language": "en",
+      "published": "2026-09-28",
+      "author_or_org": "Reverion GmbH",
+      "source": "Reverion official newsroom",
+      "source_url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+      "why_relevant": "融资规模、250MW年产能和数据中心定位显示可逆SOFC正在从预系列产品向工业化扩产推进，并直接关联Doosan/Ceres堆供应链。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Reverion以1.75亿美元融资把可逆SOFC从7台商业运行设备推进至250MW/年工业化产能，并明确把数据中心现场基荷供电视为增长市场。",
+        "key_facts": [
+          {
+            "label": "融资规模",
+            "value": "1.75亿美元B轮"
+          },
+          {
+            "label": "领投与新投资者",
+            "value": "Kembara领投；Allianz、KfW Capital、Aurum Impact、Carbon Equity新加入"
+          },
+          {
+            "label": "规划产能",
+            "value": "德国新工厂年产能250MW，较现有水平扩大10倍"
+          },
+          {
+            "label": "实测电效率",
+            "value": "公司称预系列设备在客户现场测得74.2%电效率"
+          },
+          {
+            "label": "商业运行",
+            "value": "7座电站已在客户现场常规运行，单机输出升级至500kW"
+          },
+          {
+            "label": "项目管线",
+            "value": "公司称潜在收入超过20亿美元"
+          },
+          {
+            "label": "就业计划",
+            "value": "新址最多新增800个岗位"
+          }
+        ],
+        "what_happened": "Reverion宣布完成由Kembara领投的1.75亿美元B轮融资，资金主要用于德国第二生产基地和兆瓦级产品放大。其集装箱式系统以固体氧化物技术把沼气、天然气或氢转为电力，也可反向运行进入电解模式；使用沼气并捕集生物源二氧化碳时，公司称可实现负碳运行。",
+        "why_it_matters": "这是欧洲SOFC硬件领域少见的大额成长轮融资，并给出了明确的250MW/年制造目标、在运数量和商业管线。相比单纯研发公告，它更直接反映资本、供应链和量产准备度。",
+        "industry_significance": "若扩产按计划落地，Reverion将成为数据中心现场供电与沼气分布式发电市场的新型SOFC系统竞争者。74.2%为公司披露的客户现场测量值，但尚需第三方测试边界、燃料低位热值口径、辅机能耗和长期衰减数据才能与Bloom等系统横向比较。",
+        "competitive_context": "Reverion此前披露其批量采用Doosan Fuel Cell提供的SOFC堆；该堆基于Ceres技术合作、约620°C运行。由此，本轮扩产不仅影响Reverion，也可能放大Doosan/Ceres在欧洲系统端的出货。",
+        "follow_up": [
+          "确认新工厂选址、投产时间和爬坡节奏",
+          "跟踪首批国际项目的客户、规模和交付时间",
+          "核验74.2%效率的第三方测试口径及辅机边界",
+          "跟踪Doosan堆采购量、交付进度与耐久数据",
+          "确认数据中心项目是否形成正式订单"
+        ]
+      },
+      "analysis_zh_html": "<p>Reverion完成1.75亿美元B轮融资，计划把可逆SOFC产能扩大至250MW/年，并将数据中心现场基荷供电列为重点市场。公司披露7座电站在运、单机500kW及74.2%实测电效率，但横向比较仍需第三方口径与长期衰减数据。</p>",
+      "source_map": [
+        {
+          "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+          "note": "Reverion官方融资稿；页面元数据显示2026-09-28，正文电头为2026-09-29，记录融资、产能、效率、在运数量和管线。"
+        },
+        {
+          "url": "https://reverion.com/en/reverion-and-doosan-fuel-cell-partnership-for-large-scale-fuel-cell-supply/",
+          "note": "Reverion官方供应合作稿；核对Doosan堆、Ceres技术合作及约620°C运行背景。"
+        }
       ],
-      "what_happened": "Reverion宣布完成1.75亿美元B轮融资，资金主要用于扩大其可逆固体氧化物电站技术的生产规模，并建设新的德国生产基地。公司称该基地将把制造能力提升十倍至250MW/年，并创造最多800个岗位。",
-      "why_it_matters": "这不是单纯研发融资，而是明确对应工业化产能建设。对于SOFC竞品监测，250MW/年的规划产能、客户实际运行效率数据以及数据中心应用定位，都是判断Reverion商业化速度和潜在设备需求的重要硬指标。",
-      "industry_significance": "若新产能按计划落地，Reverion将显著扩大欧洲可逆SOFC/SOEC系统的可供货规模，并把固体氧化物路线进一步推向数据中心现场供电与可调度分布式电源市场。但250MW为规划制造能力，公司披露的74.2%效率亦为其自身公布数据，不能据此直接认定已形成大规模商业出货或行业普遍可复制的效率水平。",
-      "competitive_context": "Reverion此前已与Doosan Fuel Cell建立大规模SOFC堆供应关系；Ceres在2026年8月称该协议是Doosan当时最大的海外合同，也是Ceres衍生SOFC技术最大的出口订单。本次扩产为后续堆需求和供应链放量提供了更明确的下游产能背景。",
-      "follow_up": ["跟踪新德国工厂选址、建设进度、投产时间及250MW产能爬坡节奏","跟踪1.75亿美元资金中用于产线、设备和研发的实际分配","跟踪Doosan Fuel Cell向Reverion供应SOFC堆的交付量和节奏","跟踪数据中心客户、订单规模及实际部署功率","跟踪74.2%电效率的测试边界、燃料类型及第三方验证情况"]
+      "images": [],
+      "documents": []
     },
-    "analysis_zh_html": "<p>Reverion完成1.75亿美元B轮融资，并计划建设年产能250MW的新生产基地，核心观察点从技术验证进一步转向工业化产能、堆供应和数据中心订单兑现。</p>",
-    "source_map": [
-      {"url":"https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/","note":"Reverion官方融资公告；核对融资规模、250MW规划产能、十倍扩产、74.2%公司披露效率、投资方及数据中心定位。页面日期显示为2026-09-28，正文日期行为2026-09-29，均无时分，按日期精度规则保留边界候选。"},
-      {"url":"https://www.ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-and-reverion-sign-large-scale-supply-agreement/","note":"Ceres官方历史资料；核对Doosan-Reverion SOFC堆供应关系及其订单背景。"}
-    ],
-    "images": [],
-    "documents": []
-  }]
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "HnPower / Korea Institute of Machinery and Materials (KIMM)",
+      "title": "HnPower 3kW直接氨SOFC完成100小时以上连续运行",
+      "original_title": "에이치앤파워, 직접암모니아 연료전지 3kW급 100시간 연속 운전 성공",
+      "original_language": "ko",
+      "published": "2026-09-28",
+      "author_or_org": "Gas News Korea / HnPower / KIMM",
+      "source": "Gas News Korea",
+      "source_url": "https://www.gasnews.com/news/articleView.html?idxno=126957",
+      "why_relevant": "该测试给出直接氨SOFC从启动、额定运行到百小时耐久的系统级数据，是船舶和氨基础设施分布式电源路线的重要工程进展。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "HnPower与KIMM在3kW系统上验证了氨单一燃料启动与100小时连续发电，但商业化仍需更长寿命、效率和氨逃逸等数据。",
+        "key_facts": [
+          {
+            "label": "系统规模",
+            "value": "3kW级SOFC"
+          },
+          {
+            "label": "耐久测试",
+            "value": "连续运行100小时以上，平均输出3.18kW，报道称输出衰减几乎未出现"
+          },
+          {
+            "label": "无辅助燃料工况",
+            "value": "仅利用堆尾气供热、无需燃烧器燃料时确认3.1kW输出"
+          },
+          {
+            "label": "启动装置",
+            "value": "KIMM电加热式氨分解装置约19分钟达到85%转化率，最高超过99%"
+          },
+          {
+            "label": "研发项目",
+            "value": "HnPower与KIMM产业支持型基础项目（ACE）"
+          },
+          {
+            "label": "知识产权",
+            "value": "HnPower已申请NG-氨混合SOFC技术专利"
+          }
+        ],
+        "what_happened": "双方把氨直接送入HnPower 3kW SOFC系统，利用SOFC内部热量分解氨并发电；电加热氨分解装置用于启动，系统在无回火情况下以氨达到额定输出，并在7月完成超过100小时的耐久运行。",
+        "why_it_matters": "直接氨路线可减少外置制氢/重整设备，适合已有氨储运条件的船舶和工业场站。披露的启动时间、转化率、平均输出和短期衰减信息，比单次点火或峰值功率更接近系统工程验证。",
+        "industry_significance": "该结果证明3kW级系统的百小时连续运行可行，但100小时仍远短于商业固定式或船用电源所需寿命；报道也未给出电效率、燃料利用率、氨逃逸、NOx/N2O及启停循环数据，因此不能据此认定已达到商业化。",
+        "competitive_context": "HnPower同时布局天然气—氨混合SOFC，允许在氨基础设施不足阶段沿用天然气平台，再逐步切换氨燃料。这种过渡方案可能降低早期导入门槛，但系统复杂度和排放控制仍需验证。",
+        "follow_up": [
+          "跟踪项目年底综合成果与更长时长耐久试验",
+          "获取电效率、氨利用率、氨逃逸和NOx/N2O数据",
+          "确认所用电堆供应商及材料体系",
+          "跟踪船舶或氨场站示范项目",
+          "核对NG-氨混合SOFC和启动装置专利公开文本"
+        ]
+      },
+      "analysis_zh_html": "<p>HnPower与KIMM完成3kW直接氨SOFC百小时连续运行，平均输出3.18kW，并披露启动分解装置转化率。该进展适合船舶与氨场站，但尚不能替代长寿命、效率及排放验证。</p>",
+      "source_map": [
+        {
+          "url": "https://www.gasnews.com/news/articleView.html?idxno=126957",
+          "note": "韩国Gas News 2026-09-28报道；核对3kW、100小时、3.18kW平均输出、启动装置转化率、专利和后续计划。"
+        },
+        {
+          "url": "https://www.e2news.com/news/articleView.html?idxno=334618",
+          "note": "韩国E2 News 2026-09-28交叉核对；确认HnPower与KIMM合作及输出衰减描述。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "ReNew Developers / Gray Wolf Data Centers",
+      "title": "康涅狄格州Colchester提出约10MW燃料电池配套数据中心方案",
+      "original_title": "Colchester developer explores data center plan backed by 10-megawatt fuel cell facility",
+      "original_language": "en",
+      "published": "2026-09-30",
+      "author_or_org": "Joseph Villanova / CT Insider",
+      "source": "CT Insider",
+      "source_url": "https://www.ctinsider.com/news/article/colchester-ct-data-center-old-amston-road-22454214.php",
+      "why_relevant": "约10MW离网燃料电池配套两座中小型AI数据中心，体现“自带电源”模式从超大规模项目向地方型项目扩散。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "ReNew拟以两套4.99MW燃料电池为两座地方型数据中心供电，项目尚处规划和分区调整阶段，技术供应商未披露。",
+        "key_facts": [
+          {
+            "label": "地点",
+            "value": "42 Old Amston Road, Colchester, Connecticut"
+          },
+          {
+            "label": "用地",
+            "value": "17.15英亩"
+          },
+          {
+            "label": "数据中心",
+            "value": "两座；已披露其中一座约20,000平方英尺"
+          },
+          {
+            "label": "燃料电池规模",
+            "value": "每座建筑配套4.99MW，合计约9.98MW"
+          },
+          {
+            "label": "项目状态",
+            "value": "2026-09-16向规划与分区委员会讨论，尚未提交正式分区和场地计划申请"
+          },
+          {
+            "label": "既有审批",
+            "value": "2022年获批4.99MW；2023年修改方案为约23MW的两套设施"
+          },
+          {
+            "label": "配套设计",
+            "value": "规划碳捕集设备、闭式液冷和利用余热/余电的水培设施"
+          }
+        ],
+        "what_happened": "ReNew Developers与Gray Wolf Data Centers讨论在Colchester建设两座面向本地AI负载的数据中心，以两套4.99MW燃料电池作为现场电源并配置备用发电机。开发方称项目不依赖当地电网，目前仍需先取得分区调整，再完成工程设计并申请场地批准。",
+        "why_it_matters": "项目规模虽小于超算园区，但把燃料电池、碳捕集、余热利用和闭式冷却组合到地方型数据中心，展示了模块化现场电源在受限电网之外的另一种商业场景。",
+        "industry_significance": "若获得许可并明确设备供应商，约10MW项目可成为美国‘bring-your-own-power’模式向中小型AI节点扩散的案例。当前尚无正式申请、采购合同或燃料电池技术路线披露，因此不能视为确定订单。",
+        "competitive_context": "当地此前已批准4.99MW及约23MW燃料电池方案，但本次主方案收缩为两套4.99MW。供应商和电池类型未公开，暂不能归因于Bloom、FuelCell Energy或其他厂商。",
+        "follow_up": [
+          "跟踪正式分区调整与场地计划申请",
+          "确认燃料电池供应商、技术路线和燃料来源",
+          "核对碳捕集率90%以上的设计依据和处置渠道",
+          "跟踪Gray Wolf Data Centers是否签署购电或设备合同",
+          "比较本次约10MW方案与既有约23MW审批的最终关系"
+        ]
+      },
+      "analysis_zh_html": "<p>Colchester拟以两套4.99MW燃料电池为两座地方型AI数据中心离网供电，并结合碳捕集、闭式液冷和余热利用。项目尚处前期规划，未披露技术供应商，不能视为确定订单。</p>",
+      "source_map": [
+        {
+          "url": "https://www.ctinsider.com/news/article/colchester-ct-data-center-old-amston-road-22454214.php",
+          "note": "CT Insider 2026-09-30现场报道，引用镇规划与分区委员会讨论及既有Connecticut Siting Council审批信息。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
 }
