@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-02",
+  "summary": "核心窗口新增1条重要竞争技术情报：Enerflex获得约450MW北美数据中心表后天然气发电设备合同；另补充1条近90天SOFC商业化基准：NEW ENERDAY 2026年8月丙烷SOFC发电机及附件交付额超过58万欧元。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Enerflex Ltd.",
+      "title": "Enerflex获约450MW北美数据中心表后天然气发电设备合同",
+      "original_title": "Enerflex Ltd. Announces Contract Award for Large-Scale Data Center Development",
+      "original_language": "en",
+      "published": "2026-10-01",
+      "author_or_org": "Enerflex Ltd.",
+      "source": "Enerflex official investor release",
+      "source_url": "https://investors.enerflex.com/news-releases/news-release-details/enerflex-ltd-announces-contract-award-large-scale-data-center/",
+      "why_relevant": "约450MW表后天然气发电合同直接反映数据中心现场供电市场的替代技术竞争规模，对SOFC的交付速度、成本和供应能力形成重要比较基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Enerflex拿下约450MW北美数据中心表后天然气发电设备合同，显示燃气发电设备正在以数百兆瓦订单规模争夺SOFC重点瞄准的数据中心现场供电市场。",
+        "key_facts": [
+          {
+            "label": "合同规模",
+            "value": "约450MW"
+          },
+          {
+            "label": "应用场景",
+            "value": "北美数据中心表后天然气发电"
+          },
+          {
+            "label": "工作范围",
+            "value": "设计、工程、制造和组装发电机组"
+          },
+          {
+            "label": "交付时间",
+            "value": "计划2027年开始，2028年完成"
+          },
+          {
+            "label": "制造地点",
+            "value": "Enerflex北美制造业务"
+          },
+          {
+            "label": "2026年相关投入",
+            "value": "公司2026年资本开支指引中约1500万美元用于Engineered Systems业务及电力等邻近市场能力建设"
+          },
+          {
+            "label": "客户披露",
+            "value": "北美数据中心开发商，名称未公开"
+          }
+        ],
+        "what_happened": "Enerflex于2026年10月1日宣布获得一项重大Engineered Systems项目，将为一家未具名北美数据中心开发商提供约450MW表后天然气发电设备，工作包括设计、工程、制造和组装。项目将在其北美制造体系内执行，计划于2027年至2028年交付。",
+        "why_it_matters": "该合同给出了明确的数百兆瓦规模和交付周期，表明数据中心开发商仍在大规模采购燃气现场发电方案以绕开电网接入瓶颈。对于SOFC监测，这是一项直接的替代技术订单信号，而非泛泛的市场预测。",
+        "industry_significance": "Enerflex方案与SOFC同属表后现场供电竞争集合。天然气发电设备在成熟供应链、工程经验和短期扩产方面可能具备优势；SOFC则需在效率、占地、噪声和排放等维度证明差异化。公告未披露设备型号、热效率、排放、价格及是否配置碳捕集，因此不能据此完成全生命周期成本比较。",
+        "competitive_context": "Enerflex此前已披露其数据中心及其他分布式发电机会管线超过7GW。本次约450MW合同把机会管线的一部分转化为确定项目，规模已接近大型SOFC框架订单的量级，说明数据中心表后电源市场的竞争重点正在转向制造和交付能力。",
+        "follow_up": [
+          "确认数据中心开发商身份及项目地点",
+          "跟踪具体发电设备型号、单机功率与供应商",
+          "获取合同金额、付款条件及是否包含安装和长期服务",
+          "比较项目效率、排放、占地、噪声和交付周期与SOFC方案",
+          "跟踪2027至2028年制造扩建和实际交付进度"
+        ]
+      },
+      "analysis_zh_html": "<p>Enerflex获得约450MW北美数据中心表后天然气发电设备合同，计划2027年至2028年交付。该订单是SOFC在数据中心现场供电市场需要面对的直接替代技术基准，但公告未披露设备型号、效率、排放和合同金额。</p>",
+      "source_map": [
+        {
+          "url": "https://investors.enerflex.com/news-releases/news-release-details/enerflex-ltd-announces-contract-award-large-scale-data-center/",
+          "note": "Enerflex官方公告；核对约450MW、北美数据中心、表后天然气发电、工作范围、制造区域、交付周期和2026年相关资本投入。"
+        },
+        {
+          "url": "https://www.enerflex.com/",
+          "note": "Enerflex官网首页同步刊载公告摘要，交叉核对标题、发布日期和约450MW合同。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "NEW ENERDAY GmbH",
+      "title": "NEW ENERDAY丙烷SOFC月度交付额超58万欧元，披露产能翻倍与工程化指标",
+      "original_title": "NEW ENERDAY Sets New Shipment Record in August 2026",
+      "original_language": "en",
+      "published": "2026-09-01",
+      "author_or_org": "NEW ENERDAY GmbH",
+      "source": "NEW ENERDAY official news",
+      "source_url": "https://new-enerday.com/news/new-enerday-sets-new-record-in-sofc-propane-fuel-cell-generators/",
+      "why_relevant": "该公司以真实交付金额、产能翻倍、启动时间和维护周期指标展示小功率丙烷SOFC在离网关键基础设施中的商业化进展。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "NEW ENERDAY在2026年8月交付超过58万欧元的丙烷SOFC设备，并称新一代REMOTE产品使制造能力提升100%，显示小功率离网SOFC已形成重复客户交付。",
+        "key_facts": [
+          {
+            "label": "月度交付额",
+            "value": "2026年8月超过58万欧元，约68万美元"
+          },
+          {
+            "label": "产品",
+            "value": "REMOTE丙烷SOFC发电机及附件"
+          },
+          {
+            "label": "客户与场景",
+            "value": "未具名的重复采购客户；安防和风电激光雷达离网供电"
+          },
+          {
+            "label": "新型号",
+            "value": "REMOTE 250与REMOTE 500"
+          },
+          {
+            "label": "制造能力",
+            "value": "公司称通过激光焊接、面向制造设计和自动化测试提升100%"
+          },
+          {
+            "label": "启动改进",
+            "value": "公司称高温燃料电池升温时间缩短40%"
+          },
+          {
+            "label": "维护周期",
+            "value": "最长10,000运行小时"
+          },
+          {
+            "label": "安全标准",
+            "value": "IEC EN 62282-3-100"
+          }
+        ],
+        "what_happened": "NEW ENERDAY披露其2026年8月REMOTE丙烷SOFC发电机及附件交付额创纪录，超过58万欧元，设备发往安防和风电激光雷达领域的重复采购客户。公司此前于7月发布REMOTE 250和REMOTE 500，称通过制造工艺与自动化测试改造实现产能翻倍。",
+        "why_it_matters": "这组资料同时提供交付金额和产品工程指标，比单纯新品宣传更能说明小功率SOFC在离网关键基础设施中的商业化程度。重复采购、长维护周期和寒冷环境适应性是替代柴油机、热电发电机或频繁更换电池的关键条件。",
+        "industry_significance": "该案例表明SOFC商业化并不只依赖兆瓦级数据中心，小功率、燃料易获得的离网场景也可形成稳定订单。由于公司未披露出货台数、毛利率、效率和长期故障率，58万欧元只能视为月度交付规模信号，不能外推为持续年化收入。",
+        "competitive_context": "NEW ENERDAY采用丙烷燃料，主要覆盖安防、风电激光雷达及其他离网关键基础设施，与Bloom、Doosan等大功率系统厂商形成不同细分市场。其制造能力翻倍和10,000小时维护间隔为国内小功率SOFC产品提供了可跟踪的工程化基准。",
+        "follow_up": [
+          "跟踪REMOTE 250和REMOTE 500的年度出货台数与收入",
+          "获取额定功率、净效率、燃料消耗和启停寿命的完整数据表",
+          "核验10,000小时维护周期对应的部件更换范围",
+          "跟踪重复客户所属区域及新增应用场景",
+          "确认产能翻倍后的实际年产规模与利用率"
+        ]
+      },
+      "analysis_zh_html": "<p>NEW ENERDAY披露2026年8月丙烷SOFC设备及附件交付额超过58万欧元，并称REMOTE 250/500制造能力提升100%、升温时间缩短40%、维护周期最长10,000小时。该案例代表小功率离网SOFC的重复客户商业化，但缺少出货台数和效率数据。</p>",
+      "source_map": [
+        {
+          "url": "https://new-enerday.com/news/new-enerday-sets-new-record-in-sofc-propane-fuel-cell-generators/",
+          "note": "NEW ENERDAY官方交付公告；核对交付月份、金额、产品、客户类型和应用场景。"
+        },
+        {
+          "url": "https://new-enerday.com/news/new-remote-250-and-remote-500-propane-fuel-cells/",
+          "note": "NEW ENERDAY官方产品公告；核对新型号、制造能力、启动时间、维护周期和安全标准。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
