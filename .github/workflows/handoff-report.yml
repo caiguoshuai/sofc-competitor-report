@@ -36,7 +36,7 @@ jobs:
       SMTP_USER: ${{ secrets.SMTP_USER }}
       SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
       REPORT_TO: ${{ secrets.REPORT_TO }}
-      MAX_EMAIL_ATTACHMENT_MB: ${{ vars.MAX_EMAIL_ATTACHMENT_MB || '20' }}
+      MAX_EMAIL_ATTACHMENT_MB: '30'
       RESOURCE_BUDGET_MB: ${{ vars.RESOURCE_BUDGET_MB || '15' }}
       RESOURCE_PER_FILE_MB: ${{ vars.RESOURCE_PER_FILE_MB || '8' }}
 
