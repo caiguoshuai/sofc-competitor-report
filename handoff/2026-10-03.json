@@ -1,80 +1,80 @@
 {
-  "date": "2026-10-03",
-  "summary": "核心窗口未发现高价值SOFC/SOEC新增；补充1条近90天重大竞争路线基准：JERA、Dell Technologies与RHAELM拟在日本千叶建设最大400MW的表后AI数据中心基础设施，依托JERA既有燃气发电和LNG供应链，计划2028年前后启动运营。",
-  "items": [
-    {
-      "category": "05_论文专利政策趋势",
-      "company": "JERA / Dell Technologies / RHAELM",
-      "title": "JERA牵头千叶最大400MW表后AI数据中心，燃气发电与LNG链路形成SOFC替代基准",
-      "original_title": "JERA, Dell Technologies and RHAELM Sign MoU to Accelerate National-Scale AI Infrastructure Development in Japan",
-      "original_language": "en",
-      "published": "2026-10-01",
-      "author_or_org": "JERA Co., Inc.",
-      "source": "JERA official press release",
-      "source_url": "https://www.jera.co.jp/en/news/information/20261001_2535",
-      "why_relevant": "最大400MW、超过150亿美元的表后AI基础设施项目明确以既有燃气发电和LNG供应链缩短送电周期，是SOFC争夺数据中心现场供电市场的重要替代技术与规模基准。",
-      "archive_status": "待GitHub Actions归档",
-      "ai_analysis": {
-        "one_line": "JERA、Dell与RHAELM拟以千叶火电站既有燃气发电能力支撑最大400MW表后AI数据中心，显示传统发电资产正以更大单体规模和复制化模型争夺SOFC关注的数据中心快速供电市场。",
-        "key_facts": [
-          {
-            "label": "合作方",
-            "value": "JERA、Dell Technologies、RHAELM；Apollo拟作为RHAELM的战略投资与融资伙伴"
-          },
-          {
-            "label": "项目地点",
-            "value": "日本千叶县JERA千叶火力发电站"
-          },
-          {
-            "label": "供电规模",
-            "value": "最高400MW"
-          },
-          {
-            "label": "投资规模",
-            "value": "全部阶段预计超过150亿美元（约2.3万亿日元）"
-          },
-          {
-            "label": "供电模式",
-            "value": "由JERA在运发电资产提供表后电力"
-          },
-          {
-            "label": "能源路线",
-            "value": "官方明确强调可靠燃气发电与韧性LNG价值链"
-          },
-          {
-            "label": "计划节点",
-            "value": "目标2028年前后开始运营"
-          },
-          {
-            "label": "后续扩张",
-            "value": "拟在其他JERA站点复制，2030年代支持日本数GW级AI基础设施容量"
-          }
-        ],
-        "what_happened": "JERA、Dell Technologies与RHAELM于2026年10月1日签署谅解备忘录，拟建立可在日本全国复制的AI基础设施标准化框架。首个千叶项目将利用JERA千叶火力发电站邻接土地和在运发电资产，以最高400MW表后供电支持AI计算基础设施；RHAELM负责项目开发和交付，Dell提供预集成的机架级AI基础设施。",
-        "why_it_matters": "该项目同时给出功率、投资、站址、供电路径和计划投运节点，表明数据中心“先有电、后扩算力”的竞争正在从单台设备采购升级为发电资产、燃料链、融资和算力系统一体化。对SOFC监测而言，JERA模式以既有大型电站和LNG链路解决并网等待，是必须正面对比的确定性替代方案。",
-        "industry_significance": "项目若按计划推进，将强化大型数据中心通过邻接既有发电资产获得表后电力的路径。SOFC的潜在优势仍可能体现在模块化、占地、局地污染物、噪声和分期部署，但本公告未披露千叶项目机组配置、效率、排放、供电成本或备用架构，不能据此判断SOFC与燃气发电的全生命周期优劣。",
-        "competitive_context": "与Enerflex约450MW北美数据中心表后天然气发电设备合同相比，JERA项目规模同属数百兆瓦级，但更强调既有火电站、LNG全链条、数据中心开发与标准化AI设备的联合复制。两项信号共同说明，Bloom Energy、Ceres及其合作伙伴所瞄准的数据中心现场供电市场，正在面临成熟燃气基础设施和大型资本方案的加速进入。",
-        "follow_up": [
-          "跟踪项目最终投资决定、土地与监管审批及Apollo正式融资承诺",
-          "确认实际发电机组、燃料路径、热效率、排放控制和备用电源架构",
-          "核验400MW分期建设计划、首批容量和2028年前后投运进度",
-          "获取电价或长期供电合同期限、可用率与容量保障条款",
-          "跟踪其他JERA站点复制项目及其数GW目标是否转化为正式项目"
-        ]
-      },
-      "analysis_zh_html": "<p>JERA、Dell与RHAELM拟在千叶火力发电站建设最高400MW的表后AI数据中心基础设施，全部阶段投资预计超过150亿美元，目标2028年前后开始运营。该模式依托既有燃气发电和LNG链路，是SOFC数据中心现场供电需要对比的数百兆瓦级替代路线；公告尚未披露机组、效率、排放和供电成本。</p>",
-      "source_map": [
+    "date": "2026-10-03",
+    "summary": "核心窗口未发现高价值SOFC/SOEC新增；补充1条近90天重大竞争路线基准：JERA、Dell Technologies与RHAELM拟在日本千叶建设最大400MW的表后AI数据中心基础设施，依托JERA既有燃气发电和LNG供应链，计划2028年前后启动运营。",
+    "items": [
         {
-          "url": "https://www.jera.co.jp/en/news/information/20261001_2535",
-          "note": "JERA英文官方公告；核对合作方、千叶站址、最高400MW、超过150亿美元投资、表后供电、燃气发电与LNG链路、2028年前后运营及2030年代数GW扩张目标。"
-        },
-        {
-          "url": "https://rhaelm.com/news/jera-dell-rhaelm-mou-japan",
-          "note": "RHAELM官方公告；交叉核对谅解备忘录、Apollo拟参与融资、标准化AI基础设施框架和千叶项目规模。"
+            "category": "05_论文专利政策趋势",
+            "company": "JERA / Dell Technologies / RHAELM",
+            "title": "JERA牵头千叶最大400MW表后AI数据中心，燃气发电与LNG链路形成SOFC替代基准",
+            "original_title": "JERA, Dell Technologies and RHAELM Sign MoU to Accelerate National-Scale AI Infrastructure Development in Japan",
+            "original_language": "en",
+            "published": "2026-10-01",
+            "author_or_org": "JERA Co., Inc.",
+            "source": "JERA official press release",
+            "source_url": "https://www.jera.co.jp/en/news/information/20261001_2535",
+            "why_relevant": "最大400MW、超过150亿美元的表后AI基础设施项目明确以既有燃气发电和LNG供应链缩短送电周期，是SOFC争夺数据中心现场供电市场的重要替代技术与规模基准。",
+            "archive_status": "待GitHub Actions归档",
+            "ai_analysis": {
+                "one_line": "JERA、Dell与RHAELM拟以千叶火电站既有燃气发电能力支撑最大400MW表后AI数据中心，显示传统发电资产正以更大单体规模和复制化模型争夺SOFC关注的数据中心快速供电市场。",
+                "key_facts": [
+                    {
+                        "label": "合作方",
+                        "value": "JERA、Dell Technologies、RHAELM；Apollo拟作为RHAELM的战略投资与融资伙伴"
+                    },
+                    {
+                        "label": "项目地点",
+                        "value": "日本千叶县JERA千叶火力发电站"
+                    },
+                    {
+                        "label": "供电规模",
+                        "value": "最高400MW"
+                    },
+                    {
+                        "label": "投资规模",
+                        "value": "全部阶段预计超过150亿美元（约2.3万亿日元）"
+                    },
+                    {
+                        "label": "供电模式",
+                        "value": "由JERA在运发电资产提供表后电力"
+                    },
+                    {
+                        "label": "能源路线",
+                        "value": "官方明确强调可靠燃气发电与韧性LNG价值链"
+                    },
+                    {
+                        "label": "计划节点",
+                        "value": "目标2028年前后开始运营"
+                    },
+                    {
+                        "label": "后续扩张",
+                        "value": "拟在其他JERA站点复制，2030年代支持日本数GW级AI基础设施容量"
+                    }
+                ],
+                "what_happened": "JERA、Dell Technologies与RHAELM于2026年10月1日签署谅解备忘录，拟建立可在日本全国复制的AI基础设施标准化框架。首个千叶项目将利用JERA千叶火力发电站邻接土地和在运发电资产，以最高400MW表后供电支持AI计算基础设施；RHAELM负责项目开发和交付，Dell提供预集成的机架级AI基础设施。",
+                "why_it_matters": "该项目同时给出功率、投资、站址、供电路径和计划投运节点，表明数据中心“先有电、后扩算力”的竞争正在从单台设备采购升级为发电资产、燃料链、融资和算力系统一体化。对SOFC监测而言，JERA模式以既有大型电站和LNG链路解决并网等待，是必须正面对比的确定性替代方案。",
+                "industry_significance": "项目若按计划推进，将强化大型数据中心通过邻接既有发电资产获得表后电力的路径。SOFC的潜在优势仍可能体现在模块化、占地、局地污染物、噪声和分期部署，但本公告未披露千叶项目机组配置、效率、排放、供电成本或备用架构，不能据此判断SOFC与燃气发电的全生命周期优劣。",
+                "competitive_context": "与Enerflex约450MW北美数据中心表后天然气发电设备合同相比，JERA项目规模同属数百兆瓦级，但更强调既有火电站、LNG全链条、数据中心开发与标准化AI设备的联合复制。两项信号共同说明，Bloom Energy、Ceres及其合作伙伴所瞄准的数据中心现场供电市场，正在面临成熟燃气基础设施和大型资本方案的加速进入。",
+                "follow_up": [
+                    "跟踪项目最终投资决定、土地与监管审批及Apollo正式融资承诺",
+                    "确认实际发电机组、燃料路径、热效率、排放控制和备用电源架构",
+                    "核验400MW分期建设计划、首批容量和2028年前后投运进度",
+                    "获取电价或长期供电合同期限、可用率与容量保障条款",
+                    "跟踪其他JERA站点复制项目及其数GW目标是否转化为正式项目"
+                ]
+            },
+            "analysis_zh_html": "<p>JERA、Dell与RHAELM拟在千叶火力发电站建设最高400MW的表后AI数据中心基础设施，全部阶段投资预计超过150亿美元，目标2028年前后开始运营。该模式依托既有燃气发电和LNG链路，是SOFC数据中心现场供电需要对比的数百兆瓦级替代路线；公告尚未披露机组、效率、排放和供电成本。</p>",
+            "source_map": [
+                {
+                    "url": "https://www.jera.co.jp/en/news/information/20261001_2535",
+                    "note": "JERA英文官方公告；核对合作方、千叶站址、最高400MW、超过150亿美元投资、表后供电、燃气发电与LNG链路、2028年前后运营及2030年代数GW扩张目标。"
+                },
+                {
+                    "url": "https://rhaelm.com/news/jera-dell-rhaelm-mou-japan",
+                    "note": "RHAELM官方公告；交叉核对谅解备忘录、Apollo拟参与融资、标准化AI基础设施框架和千叶项目规模。"
+                }
+            ],
+            "images": [],
+            "documents": []
         }
-      ],
-      "images": [],
-      "documents": []
-    }
-  ]
+    ]
 }
