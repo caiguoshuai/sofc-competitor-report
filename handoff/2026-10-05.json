@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-05",
+  "summary": "核心24小时窗口未发现高价值SOFC/SOEC新增；补充1条近90天重要基准：美国康涅狄格州Colchester确认开发方正在推进Old Amston Road数据中心分区申请，地方报道披露拟建两座数据中心、各配4.99MW燃料电池，现阶段仍属正式申请前期。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "ReNew Developers / CMMD, LLC / Bloom Energy（历史许可文件）",
+      "title": "Colchester拟建两座数据中心并各配4.99MW燃料电池，Bloom历史许可设备进入潜在AI供电场景",
+      "original_title": "First Selectman's Report: October 2, 2026",
+      "original_language": "en",
+      "published": "2026-10-02",
+      "author_or_org": "Town of Colchester, Connecticut",
+      "source": "Colchester municipal government",
+      "source_url": "https://www.colchesterct.gov/home/news/first-selectmans-report-october-2-2026",
+      "why_relevant": "该项目把已获州级审查的客户侧燃料电池与拟建数据中心直接关联，是约10MW级、非超大规模AI算力场景采用现场燃料电池的可跟踪样本；现阶段仍未提交正式分区申请。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Colchester正在评估Old Amston Road数据中心的分区变更路径，地方项目资料描述两座数据中心各配4.99MW燃料电池；历史州级许可档案包含Bloom Energy Server 5，但当前项目最终设备配置仍待正式申请确认。",
+        "key_facts": [
+          {
+            "label": "项目地点",
+            "value": "美国康涅狄格州Colchester，42 Old Amston Road"
+          },
+          {
+            "label": "开发主体",
+            "value": "CMMD, LLC / ReNew Developers, LLC"
+          },
+          {
+            "label": "数据中心方案",
+            "value": "地方报道披露两座分期建设的technology buildings，其中一座约20,000平方英尺"
+          },
+          {
+            "label": "燃料电池规模",
+            "value": "地方报道披露每座建筑拟配4.99MW燃料电池，合计约9.98MW"
+          },
+          {
+            "label": "监管状态",
+            "value": "2026年9月16日完成规划与分区委员会初步审查；截至2026年10月2日，开发方拟提交分区变更正式申请，尚未进入正式听证与批准阶段"
+          },
+          {
+            "label": "既有许可档案",
+            "value": "Connecticut Siting Council Petition 1533为42 Old Amston Road一座4.99MW客户侧燃料电池设施；1533A为基于条件变化的重启与修改程序"
+          },
+          {
+            "label": "历史技术线索",
+            "value": "Petition 1533公开目录列有Bloom Energy Server 5设备规格表；当前拟建数据中心是否沿用该配置尚未确认"
+          }
+        ],
+        "what_happened": "Colchester镇政府在2026年10月2日公开说明，CMMD, LLC已就Old Amston Road潜在数据中心项目请求规划与分区委员会进行初步审查，审查于9月16日举行；开发方随后表示拟依据当地大型室内农业与科技用途条款提交分区变更申请。地方项目报道进一步披露，ReNew Developers拟在17.15英亩土地上分期建设两座数据中心，并为每座建筑配置4.99MW燃料电池，同时预留碳捕集和水培设施位置。",
+        "why_it_matters": "与数百兆瓦超大规模园区相比，该项目展示了约10MW级本地AI或中小型数据中心采用客户侧燃料电池、自带电源并分期扩建的商业路径。项目把供电、算力建筑、碳捕集和余热利用概念放入同一总体规划，对判断SOFC在非超大规模数据中心市场的落地条件具有较高跟踪价值。",
+        "industry_significance": "若项目最终获批并采用固体氧化物燃料电池，它将为燃料电池绕开电网容量约束、以模块化方式服务中小型数据中心提供新的美国案例。现有官方材料尚未披露正式设备采购、燃料路线、效率、排放、投资额和投运日期，因此不能把约9.98MW方案视为已下单或已开工项目。",
+        "competitive_context": "Petition 1533公开目录包含Bloom Energy Server 5规格表，说明Bloom设备至少进入过该址的许可技术方案。但1533A属于既有裁定的重启与修改，不能仅凭两个案号断言已有两套独立设备获批；地方报道中的两座4.99MW数据中心方案仍需通过正式申请文件核实。相较Bloom近期面向数百兆瓦AI园区的合作，该项目更接近可分期实施的区域型数据中心应用。",
+        "follow_up": [
+          "跟踪CMMD, LLC正式分区变更申请、总体规划和公开听证日期",
+          "核实两座4.99MW设施是否对应两个独立州级许可，以及第二阶段的具体案号",
+          "确认最终燃料电池供应商、设备型号、燃料来源和采购合同状态",
+          "获取数据中心IT负载、容量利用率、备用电源和并网架构",
+          "跟踪碳捕集与水培余热利用设施是否进入正式设计和融资方案"
+        ]
+      },
+      "analysis_zh_html": "<p>Colchester镇政府确认，开发方正准备为Old Amston Road数据中心项目提交分区变更申请。地方资料披露两座数据中心各拟配置4.99MW燃料电池；历史许可目录包含Bloom Energy Server 5规格表，但当前供应商和两期许可关系仍待正式文件核实。项目尚未进入正式审批，不应视为已下单或开工。</p>",
+      "source_map": [
+        {
+          "url": "https://www.colchesterct.gov/home/news/first-selectmans-report-october-2-2026",
+          "note": "Colchester镇政府官方说明；核对9月16日初步审查、拟提交分区变更申请、项目仍处正式申请前期，以及燃料电池事项归Connecticut Siting Council管辖。"
+        },
+        {
+          "url": "https://portal.ct.gov/CSC/3_Petitions/Petition-Nos-1501-1600/PE1533",
+          "note": "Connecticut Siting Council官方档案；核对42 Old Amston Road一座4.99MW客户侧燃料电池设施、2022年裁定及公开目录中的Bloom Energy Server 5规格表。"
+        },
+        {
+          "url": "https://portal.ct.gov/CSC/3_Petitions/Petition-Nos-1501-1600/PE1533A",
+          "note": "Connecticut Siting Council官方档案；核对1533A为基于条件变化重启和修改既有裁定，以及2026年建设期限延长记录。"
+        },
+        {
+          "url": "https://www.ctinsider.com/news/article/colchester-ct-data-center-old-amston-road-22454214.php",
+          "note": "地方新闻报道；补充核对17.15英亩、两座数据中心、每座4.99MW燃料电池、约20,000平方英尺建筑及尚未提交正式申请等项目方案细节。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
