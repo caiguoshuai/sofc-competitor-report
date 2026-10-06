@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-06",
+  "summary": "核心24小时窗口未发现固定信源高价值新增；补充1条近90天数据中心供电竞争基准：Oracle/Vantage在威斯康星州的Project Lighthouse约1.3GW总用电需求所依赖的输电工程审批重启，凸显超大规模AI数据中心依赖电网的交付时序风险。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Oracle / Vantage Data Centers / American Transmission Company",
+      "title": "Project Lighthouse输电审批重启：1.3GW AI数据中心全量供电基准情景延至2028年10月",
+      "original_title": "Oracle's Project Lighthouse: Power Delays Put 2027 Target at Risk",
+      "original_language": "en",
+      "published": "2026-09-30",
+      "author_or_org": "Aterio Research Team",
+      "source": "Aterio",
+      "source_url": "https://www.aterio.io/blog/oracle-project-lighthouse-power-delays",
+      "why_relevant": "该项目量化了超大规模AI数据中心依赖输电扩建的审批和交付风险，为SOFC及其他现场分布式供电路线的时间到电力价值提供可跟踪对照。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Project Lighthouse约1.3GW总用电需求的输电审批已重启，Aterio基准情景将全量供电推至2028年10月，显示电网接入时间可能成为现场SOFC等分布式供电方案最关键的竞争窗口。",
+        "key_facts": [
+          {
+            "label": "项目与规模",
+            "value": "威斯康星州Port Washington的Project Lighthouse；四座数据中心，开发商披露关键IT负载902MW，州监管/公用事业资料披露总用电需求约1.3GW。"
+          },
+          {
+            "label": "监管状态",
+            "value": "威斯康星州公共服务委员会于2026年9月10日撤销原申请的完整性认定；ATC于2026年9月重新提交，当前新案卷号为137-CE-229。"
+          },
+          {
+            "label": "输电工程",
+            "value": "ATC方案包含新建和改造345kV输电线路、现有设施升级及最多5座新变电站；获批后预计书面命令31天后开工，开工约17个月后投运。"
+          },
+          {
+            "label": "供电时间基准",
+            "value": "Aterio基准情景预计部分供电约2027年12月、1.3GW全量供电约2028年10月；若监管审查延长，分别可能推迟到2028年6月和2029年4月。"
+          },
+          {
+            "label": "现场建设状态",
+            "value": "Aterio称四座建筑中两座已封闭、另两座处结构施工；威斯康星州DNR确认45台柴油应急发电机的空气许可已于2026年6月12日签发。"
+          },
+          {
+            "label": "下一节点",
+            "value": "Aterio预计PSC对重提申请的完整性判断节点约为2026年10月19日。"
+          }
+        ],
+        "what_happened": "ATC为Project Lighthouse建设的大规模输电互联工程在原申请审查过程中多次变更。威斯康星州公共服务委员会最终撤销原申请完整性认定，并明确这不是对项目实质的否决；ATC随后以新案卷重新提交。Aterio据监管文件和ATC建设周期测算，项目建筑施工可继续，但可用电力可能晚于Oracle面向客户的2027年下半年交付指引。",
+        "why_it_matters": "这条基准把数据中心的电力瓶颈从抽象的电网排队问题转化为可核验的审批、建设和通电节点。对SOFC竞品监测而言，若数据中心建筑早于输电设施完工，能够绕过或缩短输电接入周期的现场模块化电源，其商业价值可能主要来自交付速度和确定性，而不只来自度电成本。",
+        "industry_significance": "1.3GW级项目需要跨县高压线路和多座变电站，说明超大规模AI园区的电网配套本身已成为独立的关键工程。该案例可能强化数据中心对现场燃气发电、燃料电池、储能及混合微网的兴趣；但现有来源没有显示Project Lighthouse正在采购SOFC，也不能据此断言SOFC一定能替代全部电网容量。",
+        "competitive_context": "与Bloom Energy等强调快速部署、表后供电的方案相比，Project Lighthouse提供了一个电网路径的时间基准：ATC称获批后仍需约17个月投运。SOFC方案能否切入此类项目，仍取决于燃气接入、空气许可、设备产能、融资、全生命周期成本及客户对吉瓦级扩展的接受度；本条只证明电网接入风险真实存在，不证明某一SOFC厂商已获订单。",
+        "follow_up": [
+          "跟踪PSC案卷137-CE-229是否在2026年10月19日前后被认定完整，以及最终书面命令日期。",
+          "跟踪ATC公布的实际开工日，并据31天开工、17个月投运口径更新部分和全量供电时间。",
+          "跟踪Oracle、Vantage及项目合作方是否披露桥接电源、现场燃气发电、燃料电池或微网采购。",
+          "核对902MW关键IT负载与1.3GW总需求之间的辅助负载构成，以及四座建筑逐栋通电和投产计划。"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Project Lighthouse约1.3GW总用电需求的输电审批已重启，Aterio基准情景将全量供电推至2028年10月，显示电网接入时间可能成为现场SOFC等分布式供电方案的重要竞争窗口。</p><p>威斯康星州监管机构明确原案撤销并非对项目实质的否决；ATC已以新案卷重新提交。现有来源未显示该项目采购SOFC，因此现场燃料电池的机会只能作为待验证推论。</p>",
+      "source_map": [
+        {
+          "title": "Oracle's Project Lighthouse: Power Delays Put 2027 Target at Risk",
+          "url": "https://www.aterio.io/blog/oracle-project-lighthouse-power-delays",
+          "role": "主要分析来源；提供902MW/1.3GW口径、供电情景、建筑进度和后续节点",
+          "checked": "2026-10-06",
+          "archive_note": "普通网页；仅交接关键事实和中文分析，由GitHub Actions保存页面证据。"
+        },
+        {
+          "title": "PSC Ozaukee Co. Distribution Interconnection Project",
+          "url": "https://psc.wi.gov/Pages/CommissionActions/CasePages/OzaukeeTransmission.aspx",
+          "role": "州监管一手来源；核对2026年9月10日撤销完整性认定、原案卷137-CE-221及工程范围",
+          "checked": "2026-10-06",
+          "archive_note": "政府公开网页。"
+        },
+        {
+          "title": "Ozaukee County Distribution Interconnection Project",
+          "url": "https://www.atcllc.com/project/ozaukee-county-distribution-interconnection/",
+          "role": "项目建设方一手来源；核对新案卷137-CE-229、2026年9月重提、31天开工和17个月投运口径",
+          "checked": "2026-10-06",
+          "archive_note": "官方公开网页。"
+        },
+        {
+          "title": "Port Washington Data Center Proposal",
+          "url": "https://dnr.wisconsin.gov/topic/EIA/Portwashington.html",
+          "role": "州环境监管一手来源；核对园区开发主体、用地和45台柴油应急发电机许可",
+          "checked": "2026-10-06",
+          "archive_note": "政府公开网页。"
+        },
+        {
+          "title": "PSC wipes out 10 months of progress on Oracle’s 1.3 GW Wisconsin data center",
+          "url": "https://www.techradar.com/pro/a-meaningful-risk-oracles-massive-1-3-gw-wisconsin-ai-campus-faces-severe-power-delays-as-grid-review-restarts-pushing-customer-delivery-past-2027",
+          "role": "本轮增量发现来源；页面仅显示2026年10月4日、未显示时分，按日期精度规则进入候选",
+          "checked": "2026-10-06",
+          "archive_note": "普通新闻网页；不交接全文。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
