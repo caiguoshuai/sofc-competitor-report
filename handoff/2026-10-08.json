@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-08",
+  "summary": "本次收录2条：Advanced Energy Materials当期卷期发布一项SOEC共电解电极研究，报告CO₂还原法拉第效率95.9%、连续运行300小时无明显衰减，并可将合成气CO:H₂比调至1:1.1—1:5.8；Duke Energy与北卡监管消费者代表及Amazon、Google、Meta、Microsoft等达成大负荷接网结算协议，拟将50MW及以上、负荷率80%及以上的新项目纳入预付与担保机制，为数据中心现场SOFC方案提供新的电网接入成本比较基准。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "中国矿业大学 / Advanced Energy Materials",
+      "title": "SOEC共电解有序界面电极实现95.9% CO₂还原法拉第效率与300小时稳定运行",
+      "original_title": "Ordered Lattice at Polycrystalline-Single Crystal Island Interfaces for Efficient CO2/H2O Co-Electrolysis in Solid Oxide Electrolysis Cells",
+      "original_language": "English",
+      "published": "2026-06-14（在线首发）；2026-10-07（卷期日期）",
+      "author_or_org": "Ruqi Li; Shilin Wei; Zhongbo Zhang; Shaorong Wang; Lang Xu / China University of Mining and Technology",
+      "source": "Advanced Energy Materials (Wiley Online Library)",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71182",
+      "why_relevant": "论文给出SOEC CO₂/H₂O共电解的法拉第效率、连续运行时间和合成气比例调节范围，是可用于比较电极界面设计与耐久性的硬指标。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "中国矿业大学团队通过多晶—单晶岛有序同质结电极，将SOEC共电解的CO₂还原法拉第效率做到95.9%，连续运行300小时无明显衰减，并实现宽范围合成气配比调节。",
+        "key_facts": [
+          {
+            "label": "电极体系",
+            "value": "BaCo0.1Fe0.9O3/Ba0.7Gd0.3FeO3复合电极"
+          },
+          {
+            "label": "界面设计",
+            "value": "通过外延生长构建多晶—单晶岛同质结，并空间分离CO₂与H₂O吸附位点"
+          },
+          {
+            "label": "CO₂还原法拉第效率",
+            "value": "95.9%"
+          },
+          {
+            "label": "连续运行",
+            "value": "300小时，无明显衰减"
+          },
+          {
+            "label": "合成气调节范围",
+            "value": "CO:H₂ = 1:1.1至1:5.8"
+          },
+          {
+            "label": "出版时间",
+            "value": "2026年6月14日在线首发；Volume 16, Issue 37卷期日期为2026年10月7日"
+          }
+        ],
+        "what_happened": "Advanced Energy Materials将该研究编入2026年10月7日出版的第16卷第37期。研究团队在多晶Ba0.7Gd0.3FeO3基底上外延生长单晶BaFeO3和BaCoxFe1-xO3岛，试图同时改善界面电荷转移与CO₂/H₂O吸附位点分离；摘要报告了95.9%的CO₂还原法拉第效率、300小时连续运行稳定性和可调合成气比例。",
+        "why_it_matters": "该工作提供了三个可直接纳入技术监测的量化指标：法拉第效率、300小时耐久性和产物配比范围。其核心不是单纯提高活性，而是用有序界面和定向Co掺杂同时处理电荷转移与产物可调性，适合跟踪其能否从材料级结果推进到大面积电池和电堆。",
+        "industry_significance": "若有序多晶—单晶岛界面在放大后仍能维持效率与稳定性，可能为SOEC合成气路线提供更灵活的下游原料配比控制。但公开摘要未给出工作温度、电流密度、电解电压、能耗、面积或堆级数据，因此不能据此判断系统效率和商业可制造性。",
+        "competitive_context": "与仅报告峰值电化学性能的材料研究相比，该论文同时披露了300小时运行和合成气比例调节范围；但300小时仍明显短于商业系统常需验证的长期寿命，且尚不能与MW级SOEC示范项目做系统层面对比。",
+        "follow_up": [
+          "核对补充材料中的工作温度、电流密度、电压、气体组成、面积比电阻及稳定性测试条件",
+          "跟踪该界面结构在大面积单电池和电堆中的复现结果",
+          "检索团队围绕外延单晶岛、定向Co掺杂和共电解产物调节的后续专利与论文"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>该SOEC共电解电极报告95.9% CO₂还原法拉第效率、300小时无明显衰减及宽范围合成气配比调节，但尚缺少系统能耗和堆级放大数据。</p>",
+      "source_map": [
+        {
+          "title": "Ordered Lattice at Polycrystalline-Single Crystal Island Interfaces for Efficient CO2/H2O Co-Electrolysis in Solid Oxide Electrolysis Cells",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71182",
+          "role": "期刊官方页面；核对作者、机构、在线首发与卷期日期、材料体系、法拉第效率、连续运行时间和合成气调节范围",
+          "checked": "2026-10-08",
+          "archive_note": "期刊网页；handoff仅保留元数据、硬事实和中文分析。GitHub Actions负责归档可见页面证据。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Faenm.71182&file=aenm71182-sup-0001-SuppMat.pdf",
+          "filename": "aenm71182-sup-0001-SuppMat.pdf",
+          "description": "期刊页面公开列出的23 MB Supporting Information；自动读取时可能受站点访问控制限制。"
+        }
+      ]
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Duke Energy",
+      "title": "Duke Energy拟将北卡50MW以上高负荷项目纳入预付接网与担保机制",
+      "original_title": "Duke Energy protects customers from data center costs",
+      "original_language": "English",
+      "published": "2026-10-07",
+      "author_or_org": "Duke Energy",
+      "source": "Duke Energy News Center",
+      "source_url": "https://news.duke-energy.com/releases/duke-energy-protects-customers-from-data-center-costs",
+      "why_relevant": "新机制直接改变北卡大型数据中心的接网前期资金与合同约束，是比较公用电网供电与现场SOFC/微电网方案总成本和建设周期的重要政策基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Duke Energy与监管消费者代表及主要云厂商达成结算协议，拟让50MW及以上、负荷率80%及以上的新大负荷项目预付专属接网设施并为共享电网升级提供担保。",
+        "key_facts": [
+          {
+            "label": "适用门槛",
+            "value": "50MW及以上、负荷率80%及以上的新大负荷客户"
+          },
+          {
+            "label": "合同范围",
+            "value": "拟适用于2026年6月1日后在北卡签署电力服务协议的客户"
+          },
+          {
+            "label": "专属设施",
+            "value": "客户需为仅服务自身的电网设施（如接网变电站）支付不可退还的预付款"
+          },
+          {
+            "label": "共享升级",
+            "value": "客户需为输电线路等共享电网升级提供预付押金和担保"
+          },
+          {
+            "label": "电价安排",
+            "value": "新大负荷客户必须采用High Load Factor独立费率表"
+          },
+          {
+            "label": "协议参与方",
+            "value": "Duke Energy Carolinas、Duke Energy Progress、North Carolina Public Staff、Amazon、Google、Meta、Microsoft、Carolina Industrial Group for Fair Utility Rates及美国国防部"
+          },
+          {
+            "label": "下一节点",
+            "value": "北卡公用事业委员会预计2026年11月中旬作出决定"
+          }
+        ],
+        "what_happened": "Duke Energy于2026年10月7日宣布，其两家北卡公用事业公司与North Carolina Public Staff及多家大型用电方达成结算协议。协议把此前适用于100MW及以上项目的保护机制下沉到50MW门槛，并明确专属设施预付、共享升级押金和担保、以及High Load Factor费率要求；协议仍待北卡公用事业委员会批准。",
+        "why_it_matters": "这项规则把大型数据中心接网中的资本占用和履约保障显性化。对SOFC竞品监测而言，它提供了一个可量化的外部基准：现场发电方案不仅与电价比较，还要与变电站预付款、输电升级担保、排队和合同条件一起比较。",
+        "industry_significance": "若获批，北卡新建数据中心将更早承担接网成本，可能提高对现场发电、微电网和分阶段扩容方案的评估意愿；但官方公告没有表示任何参与方将采购SOFC，也未披露具体收费金额，因此只能视为需求侧经济性与项目开发条件变化，不能解读为SOFC订单信号。",
+        "competitive_context": "Bloom Energy等现场发电方案常强调部署速度和减少电网约束。Duke的新机制强化了这一比较维度，但最终竞争力仍取决于具体站点的燃气、电价、排放许可、可靠性要求、接网工期和设备融资成本，当前来源不足以作出路线胜负判断。",
+        "follow_up": [
+          "跟踪北卡公用事业委员会在2026年11月中旬前后的批准决定和最终费率文本",
+          "核对50MW门槛项目的最低合同期限、负荷爬坡、退出责任和担保释放条件",
+          "观察Amazon、Google、Meta、Microsoft在北卡新项目中是否披露现场发电、燃料电池或微电网配置",
+          "比较该机制与其他州大负荷费率及Bloom Energy现场供电项目的总成本结构"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Duke拟把北卡大负荷保护机制下沉至50MW门槛，要求专属接网设施预付和共享升级担保，增加了数据中心评估现场SOFC/微电网方案时必须比较的电网侧成本。</p>",
+      "source_map": [
+        {
+          "title": "Duke Energy protects customers from data center costs",
+          "url": "https://news.duke-energy.com/releases/duke-energy-protects-customers-from-data-center-costs",
+          "role": "Duke Energy官方一手来源；核对协议参与方、适用门槛、预付与担保要求、费率安排及监管决定时间",
+          "checked": "2026-10-08",
+          "archive_note": "普通官方网页；handoff仅保留关键事实和中文分析，由GitHub Actions保存页面证据。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
+
