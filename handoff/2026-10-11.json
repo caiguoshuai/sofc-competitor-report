@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-11",
+  "summary": "今日收录1条高价值新增：美国SOFC初创企业Petra Power披露数据中心与国防场景商业化时间表，首批数据中心部署目标为2028年、全面量产目标为2029年；公司称正与neocloud及基础设施提供商合作，但尚无已确定的超大规模云客户协议。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Petra Power",
+      "title": "Petra Power披露SOFC数据中心商业化时间表：2028年首批部署、2029年全面量产",
+      "original_title": "Petra Power looks to modernize energy for data centers and defense vehicles",
+      "original_language": "en",
+      "published": "2026-10-10 10:00 PDT",
+      "author_or_org": "Lucas Ropek / TechCrunch；Petra Power",
+      "source": "TechCrunch；Petra Power官网；NASA Technology Transfer",
+      "source_url": "https://techcrunch.com/2026/10/10/petra-power-looks-to-modernize-energy-for-data-centers-and-defense-vehicles/",
+      "why_relevant": "披露一家新进入者的明确SOFC数据中心部署和量产节点、客户成熟度及美国国防合同规模，可用于跟踪Bloom、Ceres生态之外的潜在竞争者。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Petra Power仍处商业化前期，但已把SOFC数据中心首批部署锁定在2028年、全面量产目标定在2029年，并以neocloud和国防辅助电源作为进入市场的两条路径。",
+        "key_facts": [
+          {"label": "技术路线", "value": "固体氧化物燃料电池（SOFC），燃料直接电化学转化为电力，不经燃烧"},
+          {"label": "数据中心客户", "value": "正与neocloud及其他基础设施提供商合作；尚无已确定的超大规模云客户协议"},
+          {"label": "首批部署目标", "value": "2028年"},
+          {"label": "全面量产目标", "value": "2029年（公司希望实现）"},
+          {"label": "国防合同", "value": "迄今获得接近900万美元的美国国防部合同"},
+          {"label": "国防应用状态", "value": "用于陆地车辆辅助供电，尚未在实车部署，当前处于测试阶段"},
+          {"label": "团队规模", "value": "约15人"},
+          {"label": "官网性能主张", "value": "公司称相对发电机和燃气轮机最高可节省3倍燃料，系统按99.999%可用性设计；这些为企业自述，尚未见独立验证"},
+          {"label": "燃料兼容性", "value": "官网列明天然气、氢气、丙烷等多种燃料"}
+        ],
+        "what_happened": "TechCrunch于2026年10月10日刊出对Petra Power创始人Aaron Goodman的采访。公司明确将数据中心和美国国防部列为两类目标客户：数据中心侧正与neocloud及基础设施提供商推进合作，目标于2028年实现首批部署、2029年进入全面量产；国防侧拟为陆地车辆提供主发动机停机时的辅助电力，目前仍在测试。公司官网同时将产品定位为数据中心、关键备用电源、重工业和公用事业级现场发电的模块化SOFC平台。",
+        "why_it_matters": "该信息首次给出了Petra Power从测试走向商用的可核验时间表和客户成熟度。对竞品监测而言，Petra虽规模很小，但其同时切入neocloud数据中心和国防APU，表明SOFC新进入者正在避开超大规模云客户的长采购周期，从更易形成早期验证的细分市场积累运行数据、制造经验和资金。",
+        "industry_significance": "若2028年部署与2029年量产按期实现，Petra可能为现场SOFC供电市场增加一条面向中型AI基础设施和移动辅助电源的产品路线。但当前未披露单机功率、净电效率、成本、寿命、订单容量或已签数据中心合同，因此不能据此判断其可与已规模化厂商在大型数据中心项目上直接竞争。",
+        "competitive_context": "Petra的公开状态仍属前商业化：创始人明确表示尚无确定的超大规模云客户协议，首批客户部署也要到2028年。其差异化切入点是同一SOFC能力覆盖现场发电和军用车辆APU，并强调轻量化、紧凑和多燃料；官网的‘最高3倍燃料节省’及‘5个9可用性’属于公司宣传口径，需以后续第三方测试或客户运行数据验证。",
+        "follow_up": [
+          "核查2027—2028年是否公布neocloud或基础设施合作方名称、合同容量和部署地点",
+          "追踪首套数据中心系统的单机/模块功率、净电效率、占地、天然气消耗、排放和可用率实测数据",
+          "关注美国国防部约900万美元合同的项目编号、里程碑、测试结果及是否转入实车示范或采购",
+          "确认2029年量产所需工厂、供应链、融资及认证进展",
+          "验证官网所称最高3倍燃料节省和99.999%设计可用性的测试边界与第三方证据"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Petra Power披露2028年首批SOFC数据中心部署、2029年全面量产的目标，并以neocloud和国防辅助电源作为早期市场入口；但尚无确定的超大规模云客户协议，关键功率、效率、寿命和成本数据仍未公开。</p>",
+      "source_map": [
+        {
+          "url": "https://techcrunch.com/2026/10/10/petra-power-looks-to-modernize-energy-for-data-centers-and-defense-vehicles/",
+          "title": "Petra Power looks to modernize energy for data centers and defense vehicles",
+          "role": "主来源：创始人采访，核对商业化时间表、客户状态、国防合同及测试阶段",
+          "published": "2026-10-10 10:00 PDT",
+          "archive_note": "由GitHub Actions使用浏览器归档公开页面；handoff仅保留关键事实和必要短摘录"
+        },
+        {
+          "url": "https://petrapower.org/",
+          "title": "Petra Power — Solid Oxide Fuel Cells for On-Site Power",
+          "role": "公司官网：核对SOFC产品定位、燃料兼容性、应用场景及企业自述性能目标",
+          "published": "",
+          "archive_note": "官网性能表述标记为企业自述，等待第三方验证"
+        },
+        {
+          "url": "https://technology.nasa.gov/virtual-event/startup-nasa-feature-webinar-petra-power",
+          "title": "Startup NASA Feature Series Webinar: Petra Power",
+          "role": "官方机构基准来源：核对可逆固体氧化物平台、电力/氢气双向能力及与NASA Glenn合作背景",
+          "published": "2025-01-28",
+          "archive_note": "作为背景佐证，不将历史页面表述为当日新增"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
