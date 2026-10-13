@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import hashlib
 import json
 import mimetypes
 import os
@@ -53,6 +54,23 @@ def safe_name(value: str, limit: int = 90) -> str:
     value = re.sub(r"\s+", "_", value.strip())
     value = re.sub(r"_+", "_", value)
     return (value[:limit] or "item").strip("._")
+
+
+def short_path_name(value: str, limit: int, identity: str = "") -> str:
+    """Keep archive paths short and stable, without losing full titles in HTML."""
+    full = safe_name(value, 10000)
+    if len(full) <= limit and not identity:
+        return full
+    digest = hashlib.sha256((identity or value).encode("utf-8")).hexdigest()[:10]
+    return f"{full[:limit - 11].rstrip('._') or 'item'}_{digest}"
+
+
+def company_path_name(company: str) -> str:
+    return short_path_name(company, 42)
+
+
+def article_path_name(title: str, source_url: str) -> str:
+    return short_path_name(title, 48, source_url or title)
 
 
 def load_handoff(path: Path) -> dict[str, Any]:
@@ -333,10 +351,10 @@ def build_company_indexes(root: Path, manifest: list[dict[str, Any]]) -> None:
     for row in manifest:
         companies.setdefault((row["category"], row["company"]), []).append(row)
     for (category, company), rows in companies.items():
-        company_dir = root / category / safe_name(company)
+        company_dir = root / category / company_path_name(company)
         parts = [f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(company)}</title><style>body{{max-width:960px;margin:36px auto;padding:0 24px;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7}}li{{margin:12px 0}}</style></head><body><h1>{html.escape(company)}</h1><h2>收录资料</h2><ul>']
         for row in sorted(rows, key=lambda x: x.get("published", ""), reverse=True):
-            rel = Path(row["article_index_file"]).relative_to(Path(category) / safe_name(company))
+            rel = Path(row["article_index_file"]).relative_to(Path(category) / company_path_name(company))
             parts.append(f'<li>{html.escape(row.get("published") or "未知日期")}｜<a href="{html.escape(str(rel).replace(chr(92), "/"), quote=True)}">{html.escape(row["original_title"] or row["title"])}</a></li>')
         parts.append("</ul></body></html>")
         (company_dir / "index.html").write_text("\n".join(parts), encoding="utf-8")
@@ -356,7 +374,7 @@ def build_index(root: Path, data: dict[str, Any], manifest: list[dict[str, Any]]
             continue
         parts.append("<ul>")
         for company, rows in sorted(companies.items()):
-            href = f"{category}/{safe_name(company)}/index.html"
+            href = f"{category}/{company_path_name(company)}/index.html"
             parts.append(f'<li><a href="{html.escape(href, quote=True)}"><strong>{html.escape(company)}</strong></a>（{len(rows)} 篇）</li>')
         parts.append("</ul>")
     parts.append("</body></html>")
@@ -391,11 +409,10 @@ def package(data: dict[str, Any], output_root: Path, dist: Path) -> Path:
                 company = str(item.get("company") or "Unknown")
                 title = str(item.get("title") or f"资料_{index}")
                 original_title = str(item.get("original_title") or title)
-                company_dir = root / category / safe_name(company)
-                item_dir = company_dir / "文章" / safe_name(original_title)
-                item_dir.mkdir(parents=True, exist_ok=True)
-
+                company_dir = root / category / company_path_name(company)
                 source_url = str(item.get("source_url") or "").strip()
+                item_dir = company_dir / "文章" / article_path_name(original_title, source_url)
+                item_dir.mkdir(parents=True, exist_ok=True)
                 capture: dict[str, Any] = {"error": "source_url missing"}
                 if source_url:
                     page = context.new_page()
