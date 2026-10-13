@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-13",
+  "summary": "今日收录2条高价值情报：FERC批准PJM建立数据中心负荷登记数据库并否决现行临时限电核心方案；补充Project Star 6.47 GW天然气发电配套5 GW数据中心园区作为近90天重要供电基准。巡检不完整：壹石通官网连续2次无法访问，官方域名及上交所日期检索亦未发现可核对的窗口内新增。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "FERC / PJM Interconnection",
+      "title": "FERC批准PJM建立数据中心登记数据库，否决现行临时限电核心方案",
+      "original_title": "US panel approves PJM's registry of data centers, rejects plan to curtail power to them",
+      "original_language": "en",
+      "published": "2026-10-12T17:38:00Z",
+      "author_or_org": "Laila Kearney / Reuters",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/us-panel-approves-pjms-registry-data-centers-rejects-plan-curtail-power-them-2026-10-12/",
+      "why_relevant": "PJM将首次系统登记数据中心的供电商、投运时间、爬坡计划、备用电源及燃料等信息，直接影响数据中心自备电源和分布式供电方案的可见度与合规路径。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "PJM数据中心负荷将进入更细颗粒度监管登记，但FERC未接受现行按峰时临时切断数据中心电力的核心方案。",
+        "key_facts": [
+          {
+            "label": "监管决定",
+            "value": "FERC允许PJM自2026年10月12日起推进数据中心登记数据库；同时否决PJM现行临时限电方案的核心部分。"
+          },
+          {
+            "label": "拟登记字段",
+            "value": "供电商、投运日期、负荷爬坡计划、备用发电、燃料来源和位置。"
+          },
+          {
+            "label": "PJM数据中心负荷预测",
+            "value": "到2030年约29 GW，约为当前水平的3倍。"
+          },
+          {
+            "label": "电力供需压力",
+            "value": "Reuters报道PJM容量成本自2024年以来上升逾1000%，潜在供给缺口为6.8 GW。"
+          },
+          {
+            "label": "被否决方案适用门槛",
+            "value": "PJM此前提议对50 MW及以上的新数据中心要求承担满足全部负荷的新电源成本，否则在紧急情况下可能被切断。"
+          }
+        ],
+        "what_happened": "据Reuters对监管文件的核对，FERC批准PJM建设数据中心登记数据库，以补足目前负荷、投运节奏和备用电源信息不足；但认为PJM优先临时切断数据中心电力的核心方案超出其权限。FERC允许PJM在回应公平性和权限问题后提交修订方案。",
+        "why_it_matters": "数据库字段将把备用发电和燃料路线纳入系统规划视野，为跟踪数据中心采用燃气轮机、柴油机、储能或燃料电池等自备电源提供更可核验的数据基础；同时，限电规则仍未定型，意味着高可靠电源方案的商业价值继续上升，但具体合规收益需等修订规则确认。",
+        "industry_significance": "对SOFC而言，监管重点从单纯新增负荷转向投运节奏、备用电源和燃料来源，可能提高模块化、可快速部署且具备孤岛运行能力的现场发电方案的关注度。这是基于规则字段的竞争含义推断，并非该决定已指定或优待SOFC。",
+        "competitive_context": "PJM预计的数据中心负荷规模约29 GW，远高于单个燃料电池项目，说明SOFC若参与将更多以模块化园区供电、备用电源或混合微网切入。登记数据未来若公开，可用于验证Bloom Energy等现场电源厂商在PJM区域的实际渗透。",
+        "follow_up": [
+          "跟踪PJM提交的修订限电方案及FERC新案号、投票和生效时间。",
+          "确认登记数据库是否公开，以及备用发电技术、燃料和容量字段的可下载粒度。",
+          "监测PJM区域50 MW以上数据中心是否新增SOFC、燃气轮机、储能或混合微网采购。"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>PJM将建立数据中心负荷登记数据库，备用电源与燃料路线将获得更高监管可见度；现行临时限电核心方案未获FERC接受。</p><p>这为后续核验数据中心现场发电技术路线提供了新数据入口，但不能据此推断监管机构已偏好SOFC。</p>",
+      "source_map": [
+        {
+          "url": "https://www.reuters.com/business/energy/us-panel-approves-pjms-registry-data-centers-rejects-plan-curtail-power-them-2026-10-12/",
+          "title": "US panel approves PJM's registry of data centers, rejects plan to curtail power to them",
+          "role": "事实核对来源",
+          "verification_note": "已读取正文并核对发布日期、登记字段、FERC决定、29 GW预测、容量成本与6.8 GW缺口。原始监管文件链接未能从公开检索中可靠定位，归档时保留Reuters页面证据。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "NextEra Energy Resources / Related Digital / Lewis Energy Group",
+      "title": "Project Star拟以6.47 GW天然气发电配套5 GW数据中心园区",
+      "original_title": "The United States Department of Commerce and the Government of the Republic of Korea Announce Strategic Investment in Project Star, a $22.3 billion Energy Infrastructure Campus in Encinal, Texas",
+      "original_language": "en",
+      "published": "2026-09-30",
+      "author_or_org": "NextEra Energy, Inc.; Lewis Energy Group; Related Digital",
+      "source": "NextEra Energy Newsroom",
+      "source_url": "https://newsroom.nexteraenergy.com/2026-09-30-The-United-States-Department-of-Commerce-and-the-Government-of-the-Republic-of-Korea-Announce-Strategic-Investment-in-Project-Star%2C-a-22-3-billion-Energy-Infrastructure-Campus-in-Encinal%2C-Texas%2C-being-jointly-developed-by-Related-Companies-and?l=12",
+      "why_relevant": "该项目把6.47 GW新建天然气电源与5 GW数据中心负荷直接绑定，是评估集中式燃气供电相对于模块化SOFC现场发电的重大商业基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Project Star以6.47 GW天然气发电直接支撑5 GW数据中心，显示超大园区正通过自带电源解决并网与可靠性约束。",
+        "key_facts": [
+          {
+            "label": "投资规模",
+            "value": "约223亿美元（官方标题为22.3 billion美元，正文表述为22+ billion美元）。"
+          },
+          {
+            "label": "发电规模",
+            "value": "6.47 GW天然气发电。"
+          },
+          {
+            "label": "数据中心规模",
+            "value": "相邻5 GW私营数据中心园区。"
+          },
+          {
+            "label": "地点",
+            "value": "美国得克萨斯州Encinal。"
+          },
+          {
+            "label": "合作方",
+            "value": "Related Companies、NextEra Energy Resources与Lewis Energy Group；项目由美国商务部与韩国政府框架支持。"
+          },
+          {
+            "label": "时间节点",
+            "value": "分期开发，首批发电资源最早2029年投运，仍取决于许可和审批。"
+          },
+          {
+            "label": "就业",
+            "value": "施工高峰预计约8,400个岗位，电力园区投运后约170个永久岗位。"
+          },
+          {
+            "label": "供电关系",
+            "value": "主要直接支撑数据中心，富余电力回送电网。"
+          }
+        ],
+        "what_happened": "NextEra Energy、Related Digital与Lewis Energy Group宣布在得州Encinal分期建设Project Star。项目以本地天然气为燃料建设6.47 GW发电能力，直接服务相邻5 GW数据中心园区，并计划把富余电力送入ERCOT电网；首批发电资源目标最早于2029年上线。",
+        "why_it_matters": "该项目把数据中心负荷与专属新增电源在同一园区规划，代表一种绕开漫长并网等待、同时回应得州“数据中心自带电源”政策导向的超大规模方案。其容量、工期和资本强度可作为SOFC数据中心方案评估客户分层、部署速度和单位投资时的重要外部基准。",
+        "industry_significance": "6.47 GW集中式燃气项目说明，数据中心电力缺口正在吸引传统大发电企业和跨国供应链参与。对SOFC路线而言，竞争不只来自柴油机和燃气轮机单机，也来自与园区同步开发的大型专属电站；SOFC潜在优势仍需通过更短交付期、模块化扩容、低本地污染物及可用率等可验证指标证明。",
+        "competitive_context": "Project Star的5 GW负荷远超目前公开的单个SOFC数据中心项目规模，因此更适合作为替代路线的上限基准，而非直接同规格竞争。官方材料未披露燃气机型、效率、排放、度电成本或是否配置燃料电池，不能推断存在SOFC采购。",
+        "follow_up": [
+          "跟踪许可申请、EPC与燃机设备订单，核实6.47 GW技术构成和分期容量。",
+          "跟踪韩国企业获得的设备、工程建设及运维份额。",
+          "核对首期2029年投运目标、数据中心租户和负荷爬坡计划。",
+          "比较项目单位投资、交付周期、效率、排放与水耗和SOFC现场发电公开项目。"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Project Star把6.47 GW天然气发电与5 GW数据中心园区直接绑定，是超大规模数据中心“自带电源”路线的重要基准。</p><p>官方尚未披露机型、效率、排放或燃料电池配置，不能据此判断存在SOFC采购。</p>",
+      "source_map": [
+        {
+          "url": "https://newsroom.nexteraenergy.com/2026-09-30-The-United-States-Department-of-Commerce-and-the-Government-of-the-Republic-of-Korea-Announce-Strategic-Investment-in-Project-Star%2C-a-22-3-billion-Energy-Infrastructure-Campus-in-Encinal%2C-Texas%2C-being-jointly-developed-by-Related-Companies-and?l=12",
+          "title": "Project Star strategic investment announcement",
+          "role": "官方原始来源",
+          "verification_note": "已读取NextEra官方新闻稿，核对投资额、6.47 GW发电、5 GW数据中心、参与方、就业及最早2029年投运条件。"
+        },
+        {
+          "url": "https://www.related-digital.com/laramiecounty-1",
+          "title": "Encinal, Texas - Project Star overview",
+          "role": "项目方补充来源",
+          "verification_note": "已核对项目位置、投资与容量、闭环冷却及富余电力回送等项目说明。"
+        },
+        {
+          "url": "https://www.expressnews.com/business/article/project-star-south-texas-power-plant-data-center-22470234.php",
+          "title": "Project Star to bring $22 billion power plant, data center campus to South Texas",
+          "role": "过去24小时发现线索",
+          "verification_note": "2026-10-12报道触发近90天基准补充；核心事实回到项目方官方页面核对。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
