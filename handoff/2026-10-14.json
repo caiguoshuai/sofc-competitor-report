@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-14",
+  "summary": "今日收录2条：Ceres发布Doosan SOFC电堆出口与全球部署视频页面，但未披露新增订单、产能或技术指标；Reuters Events梳理PJM数据中心负荷与跨区输电约束，显示输电扩容既可能降低近负荷侧昂贵发电需求，也因建设周期继续支撑短期现场电源机会。巡检不完整：Doosan Fuel Cell官方News/IR列表、三环集团动态列表和壹石通官网动态页未能完整解析；已分别以Ceres官方伙伴页面、官方域名索引及上交所公告补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Doosan Fuel Cell / Ceres Power",
+      "title": "Ceres发布Doosan SOFC电堆出口视频，强化全球部署叙事但未披露新增订单",
+      "original_title": "Doosan Fuel Cell Targets Global Market with SOFC Stack Exports",
+      "original_language": "en",
+      "published": "2026-10-13",
+      "author_or_org": "Ceres Power Holdings plc",
+      "source": "Ceres Power News and Insights",
+      "source_url": "https://www.ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-targets-global-market-with-sofc-stack-exports/",
+      "why_relevant": "Ceres以官方伙伴身份再次确认Doosan的SOFC制造与全球部署定位，属于直接竞品动向；页面未给出新增商业量化信息。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "这是一则强化Doosan全球SOFC商业化定位的官方传播更新，而不是可据以确认新增订单或产能的项目公告。",
+        "key_facts": [
+          {
+            "label": "发布时间",
+            "value": "2026-10-13（来源仅显示日期）"
+          },
+          {
+            "label": "涉及企业",
+            "value": "Doosan Fuel Cell、Ceres Power"
+          },
+          {
+            "label": "合作关系",
+            "value": "Ceres将Doosan称为其战略许可合作伙伴"
+          },
+          {
+            "label": "页面内容",
+            "value": "视频概述Doosan的SOFC技术、制造能力、长期部署愿景及未来计划"
+          },
+          {
+            "label": "未披露信息",
+            "value": "页面未披露新增订单金额、客户、出口目的地、产能、功率或交付时间表"
+          }
+        ],
+        "what_happened": "Ceres在官网分享了合作伙伴Doosan的新视频，并说明视频聚焦Doosan的SOFC技术、制造能力和长期燃料电池部署愿景。Ceres同时重申，Doosan作为其战略许可合作伙伴，在推动SOFC全球商业化和部署方面发挥作用。",
+        "why_it_matters": "Doosan是Ceres许可生态中的重要系统与制造合作方，此次官方传播将“电堆出口”和“全球市场”置于标题，说明其对外叙事继续从技术导入转向国际商业化。但页面本身缺乏可核验的新增订单与交付数据，不能把标题表述直接等同于新合同。",
+        "industry_significance": "这项更新可作为Doosan国际化节奏与Ceres许可模式活跃度的弱信号。只有后续出现客户、数量、功率、产能利用率或交付节点，才能判断其对SOFC商业规模的实质影响。",
+        "competitive_context": "Ceres官网此前已披露Doosan与Reverion的大规模供货协议；本次页面没有提供足够信息证明其为另一笔独立新增订单，因此不作数量或规模比较。",
+        "follow_up": [
+          "追踪Doosan官方IR或新闻稿是否披露视频所称电堆出口的客户、目的地和数量",
+          "核查后续财报中的SOFC产线利用率、许可收入和出口收入",
+          "追踪Ceres是否披露与Doosan相关的里程碑付款、量产认证或新增许可区域"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>该页面强化了Doosan面向全球市场的SOFC制造与部署定位，但没有新增订单、客户、产能或技术指标，现阶段应作为商业化传播信号而非新增合同事实。</p>",
+      "source_map": [
+        {
+          "url": "https://www.ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-targets-global-market-with-sofc-stack-exports/",
+          "type": "official_partner_page",
+          "checked": true,
+          "note": "已读取可见正文；页面仅提供简短介绍和嵌入视频，未提供量化订单或交付信息。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "PJM Interconnection / CERA Consulting / NRDC",
+      "title": "AI数据中心需求抬升PJM跨区输电价值，37.7 GW新电源受升级约束",
+      "original_title": "Rising AI demand boosts case for new US trunk power lines",
+      "original_language": "en",
+      "published": "2026-10-13T08:18:34Z",
+      "author_or_org": "Reuters Events",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/rising-ai-demand-boosts-case-new-us-trunk-power-lines--reeii-2026-10-13/",
+      "why_relevant": "PJM数据中心负荷与输电约束直接影响现场分布式电源的时间价值，是评估SOFC数据中心供电竞争窗口的重要外部基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "PJM的输电扩容经济性正在被AI负荷放大，但37.7 GW电源仍受升级约束，短期内现场SOFC的速度优势仍有空间，长期则面临输电改善带来的替代压力。",
+        "key_facts": [
+          {
+            "label": "数据中心新增需求预测",
+            "value": "PJM预计到2030年新增30 GW数据中心需求"
+          },
+          {
+            "label": "输电改进建议",
+            "value": "PJM于2026年2月建议新增约122亿美元输电改进，主要面向可靠性"
+          },
+          {
+            "label": "输电投资收益",
+            "value": "CERA Consulting研究估算，PJM客户每投入1美元可获得2.30美元收益"
+          },
+          {
+            "label": "累计客户收益",
+            "value": "研究估算至2050年总收益为89亿美元"
+          },
+          {
+            "label": "受阻新电源",
+            "value": "NRDC研究称37.7 GW PJM新发电项目因输电扩建或升级需求而受阻或延迟"
+          }
+        ],
+        "what_happened": "Reuters Events在2026年10月13日梳理了AI和数据中心负荷增长对PJM输电网络的影响。报道援引PJM、CERA Consulting和NRDC相关数据，指出输电扩容可缓解拥塞并减少近负荷侧新增高成本发电需求，但协调、选址、公众反对和成本分摊仍拖慢长距离输电建设。",
+        "why_it_matters": "数据中心是否能及时获得电网容量，是SOFC现场供电商业机会的核心外部变量。30 GW新增负荷和37.7 GW受阻电源说明短期电力接入缺口仍大；同时，每1美元输电投资对应2.30美元客户收益的估算，也提示电网侧方案一旦落地，可能压缩高成本现场发电的长期溢价。",
+        "industry_significance": "对SOFC行业的含义是时间维度分化：输电项目漫长的规划与许可周期有利于快速部署、可岛式运行的现场电源；但区域与跨区输电容量提升后，低成本远端电力可进入负荷中心，可能降低部分数据中心对长期现场基荷的依赖。该判断是基于报道数据的竞争路径推演，不代表PJM或研究机构对SOFC作出评价。",
+        "competitive_context": "Bloom、Ceres等厂商均把数据中心电网排队和time-to-power作为现场SOFC卖点。此次PJM数据提供了衡量该卖点持续期的外部基准，但报道没有比较SOFC与燃气轮机、储能或输电的平准化成本。",
+        "follow_up": [
+          "跟踪PJM 122亿美元输电项目的批准、施工和投运时间表",
+          "跟踪PJM数据中心负荷预测是否继续上修，以及大负荷接入规则变化",
+          "核查37.7 GW受阻项目中可实际释放的容量、项目类型和预计并网时间",
+          "比较目标数据中心区域输电投运节点与SOFC现场电源交付周期和全生命周期成本"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>PJM跨区输电扩容在经济性上构成现场发电的长期替代路径，但受阻电源规模与建设周期说明数据中心短期time-to-power缺口仍然存在。</p>",
+      "source_map": [
+        {
+          "url": "https://www.reuters.com/business/energy/rising-ai-demand-boosts-case-new-us-trunk-power-lines--reeii-2026-10-13/",
+          "type": "reported_analysis",
+          "checked": true,
+          "note": "已读取全文可见内容；量化数据由报道分别归因于PJM、CERA Consulting和NRDC。本次未取得对应研究全文，因此分析保留来源限定。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
