@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-20",
+  "summary": "收录1条高价值动态：5C计划在未来六个月把孟菲斯MEM01 AI数据中心可用电力由约20 MW提升至84 MW，并以燃料电池承担新增容量；燃料电池供应商、技术路线、燃料与确切装机规模尚未披露。巡检不完整：潍柴新闻动态页未能直接读取（官方索引补查未见窗口内新增）；三环集团官网动态列表未能完整读取；宁波索福人官网新闻列表连续访问失败；壹石通官网及上交所个股公告页访问受限（公开索引仅核对至2026-10-17）。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "5C Data Centers",
+      "title": "5C拟以燃料电池支撑孟菲斯AI数据中心从约20 MW扩至84 MW",
+      "original_title": "Beyond Colossus: 5C Advances $575M Memphis AI Factory Expansion",
+      "original_language": "en",
+      "published": "2026-10-19",
+      "author_or_org": "David Chernicoff、Matt Vincent / Data Center Frontier",
+      "source": "Data Center Frontier；5C官网容量表交叉核对",
+      "source_url": "https://www.datacenterfrontier.com/hyperscale/article/55411657/beyond-colossus-5c-advances-575m-memphis-ai-factory-expansion",
+      "why_relevant": "这是AI数据中心将燃料电池用于大规模表后供电的新增案例，潜在新增电力约64 MW，但技术路线和供应商尚未披露。",
+      "archive_status": "pending",
+      "ai_analysis": {
+        "one_line": "5C计划用燃料电池把MEM01可用电力由约20 MW提升至84 MW，显示AI数据中心对大规模表后燃料电池供电的需求继续扩散，但是否采用SOFC尚无证据。",
+        "key_facts": [
+          {
+            "label": "地点",
+            "value": "美国田纳西州孟菲斯MEM01数据中心，4300 Getwell Road"
+          },
+          {
+            "label": "现有/目标可用电力",
+            "value": "约20 MW提升至84 MW"
+          },
+          {
+            "label": "潜在新增容量",
+            "value": "约64 MW（由20 MW与84 MW之差推算；5C官网列示2027年容量64 MW，但未说明该数字是增量还是总量）"
+          },
+          {
+            "label": "供电方式",
+            "value": "燃料电池、表后发电与电网结合"
+          },
+          {
+            "label": "时间节点",
+            "value": "公司管理层称计划在未来六个月提升可用电力；报道发表于2026-10-19"
+          },
+          {
+            "label": "建设进展",
+            "value": "2026-10-06提交第四阶段商业改造许可申请，申报估值5.75亿美元，覆盖约50.4万平方英尺"
+          },
+          {
+            "label": "披露缺口",
+            "value": "未公开燃料电池供应商、具体技术路线、燃料来源、准确装机容量和投运安排"
+          }
+        ],
+        "what_happened": "Data Center Frontier援引5C集团首席营收官Brad Nimri于10月11日的表述称，5C拟在六个月内将孟菲斯MEM01数据中心可用电力由约20 MW提升至84 MW，新增部分主要依靠燃料电池而非等量增加公用电网取电。5C官网同时将MEM01标注为电网与表后供电，列出2026年20 MW、2027年64 MW和2029年以后35 MW容量，但未说明这些数字是增量还是总量。",
+        "why_it_matters": "该项目把燃料电池从小规模备用或示范应用推向约数十兆瓦级AI算力基础设施的主供/补充供电场景。若后续确认采用SOFC，将形成新的系统订单机会和可比项目；即便采用其他燃料电池路线，也反映数据中心业主正把“缩短接电周期”转化为可执行的表后供电采购。",
+        "industry_significance": "报道支持的确定事实是5C计划使用燃料电池扩容，但没有证据确认SOFC、电堆供应商或准确装机规模。因此对SOFC行业的直接需求贡献仍属待验证信号；其更确定的意义在于，AI数据中心对连续、可扩展、少依赖新增电网容量的现场发电需求继续扩大，并正在接受数十兆瓦级燃料电池方案。",
+        "competitive_context": "5C尚未公布供应商，不能据此归因于Bloom Energy、FuelCell Energy、Ceres生态伙伴或其他厂商。与已公开的Bloom大型数据中心项目相比，本项目现阶段披露更早、技术细节更少，但若约64 MW增量最终由燃料电池承担，规模足以成为海外数据中心燃料电池市场的重要订单线索。",
+        "follow_up": [
+          "核对孟菲斯市许可文件是否披露燃料电池类型、设备数量、天然气管线、排放许可或供应商",
+          "跟踪5C、Bloom Energy、FuelCell Energy及相关EPC/电气设备商后续公告",
+          "确认84 MW目标中燃料电池、现有电网和新增电网服务各自承担的容量",
+          "核验六个月内的设备交付、并网/表后投运和实际负载爬坡进度",
+          "关注孟菲斯数据中心分区、空气质量与许可规则是否影响项目时间表"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>5C计划用燃料电池把MEM01可用电力由约20 MW提升至84 MW，显示AI数据中心对大规模表后燃料电池供电的需求继续扩散；但供应商、技术路线及准确装机规模尚未披露，不能确认是否为SOFC。</p>",
+      "source_map": [
+        {
+          "url": "https://www.datacenterfrontier.com/hyperscale/article/55411657/beyond-colossus-5c-advances-575m-memphis-ai-factory-expansion",
+          "role": "主要来源",
+          "verified": "已读取正文；核对发布日期、项目位置、许可估值、20 MW至84 MW目标及燃料电池供电表述"
+        },
+        {
+          "url": "https://5c.ai/datacenters",
+          "role": "公司官网交叉核对",
+          "verified": "已读取可见页面；核对MEM01采用GRID/BTM，2026年20 MW、2027年64 MW、2029年以后35 MW的容量表"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
