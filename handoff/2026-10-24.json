@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-24",
+  "summary": "今日收录2条高价值情报：广州供电局SOFC发电单元集成与测试平台试制项目于2026-10-23进入中标候选人公示阶段；Reuters于2026-10-23量化披露数据中心燃料电池投资、订单储备与制造能力。巡检不完整：三环集团、宁波索福人官网动态列表无法展开；潍柴官网部分2026-10-23招采正文未能从列表稳定展开。",
+  "items": [
+    {
+      "category": "01_国内竞品与产业链",
+      "company": "广东电网有限责任公司广州供电局",
+      "title": "广州供电局SOFC发电单元集成与测试平台项目进入中标候选人公示",
+      "original_title": "2026年广州供电局科技项目（第四批）之固体氧化物燃料电池、等离子体合成氨等中标候选人公示",
+      "original_language": "zh-CN",
+      "published": "2026-10-23 14:59:37+08:00",
+      "author_or_org": "中国南方电网供应链统一服务平台",
+      "source": "中国南方电网供应链统一服务平台",
+      "source_url": "https://www.bidding.csg.cn/zbhxrgs/1200446860.jhtml",
+      "why_relevant": "项目从公开招标推进到候选人公示，标志着国内电网侧SOFC发电单元集成与测试能力建设进入供应商落地阶段。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "广州供电局700万元级SOFC发电单元集成与测试平台采购已进入候选人公示，国内电网侧验证基础设施正从方案阶段向实施阶段推进。",
+        "key_facts": [
+          {
+            "label": "项目状态",
+            "value": "2026年10月23日发布中标候选人公示"
+          },
+          {
+            "label": "项目编号",
+            "value": "CG2700022002377913"
+          },
+          {
+            "label": "SOFC标的",
+            "value": "固体氧化物燃料电池发电单元集成与测试平台试制（设备试制）"
+          },
+          {
+            "label": "预计采购金额/最高限价",
+            "value": "700万元/700万元"
+          },
+          {
+            "label": "建设内容",
+            "value": "试制1套平台，包含自动集成区、模组集成区、发电单元集成与测试区，并具备制造执行功能"
+          },
+          {
+            "label": "计划周期",
+            "value": "自合同签订之日起至2028年5月31日"
+          }
+        ],
+        "what_happened": "中国南方电网供应链统一服务平台在2026年10月23日发布该科技项目的中标候选人公示。此前官方招标公告显示，SOFC标的拟建设一套覆盖自动集成、模组集成、发电单元集成与测试并具备制造执行功能的平台。候选人公示页面在本次核查中未稳定展开SOFC标的候选人名称，因此不对中标单位作推断。",
+        "why_it_matters": "这是面向发电单元集成与测试的成套平台，而非单电池或单电堆实验设备；采购状态推进意味着广州供电局正在形成更接近工程化、可重复验证的SOFC系统集成能力。",
+        "industry_significance": "若项目按期实施，可为国内SOFC发电单元的装配、模组化、测试和制造执行提供电网侧验证基础设施。其对商业化的实际推动程度仍取决于最终合同、设备验收、测试对象和后续示范项目，现有公开信息不足以判断平台产能或对应电站规模。",
+        "competitive_context": "与国内此前偏重材料、电堆和样机的研发设施相比，该标的把自动集成、模组集成、发电单元测试和制造执行纳入同一平台，值得关注其后续供应商构成及与兆瓦级SOFC系统项目的衔接。",
+        "follow_up": [
+          "核对SOFC标的第一候选人名称、报价及候选人公示期后的正式中标公告",
+          "跟踪合同签订、平台设备清单、验收节点及是否服务于兆瓦级SOFC发电系统",
+          "关注供应商中是否出现国内电堆、系统集成、测试装备或自动化企业"
+        ]
+      },
+      "analysis_zh_html": "<p>广州供电局SOFC发电单元集成与测试平台采购已进入中标候选人公示阶段。官方招标资料显示，项目最高限价700万元，拟试制1套包含自动集成、模组集成、发电单元集成与测试并具备制造执行功能的平台。候选人名称仍需以后续可稳定访问的公示或正式中标公告核对。</p>",
+      "source_map": [
+        {
+          "url": "https://www.bidding.csg.cn/zbhxrgs/1200446860.jhtml",
+          "role": "2026-10-23中标候选人公示",
+          "verification": "已核对标题、发布时间和项目编号；SOFC候选人明细未稳定展开"
+        },
+        {
+          "url": "https://www.bidding.csg.cn/zbgg/1200440915.jhtml",
+          "role": "原始招标公告",
+          "verification": "已核对标的范围、金额、建设内容和计划周期"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy、FuelCell Energy",
+      "title": "数据中心燃料电池投资或于2030年增至300亿美元，行业订单及框架协议约9GW",
+      "original_title": "Why AI data centers are powering a boom in fuel-cell demand",
+      "original_language": "en",
+      "published": "2026-10-23 14:26:00+00:00",
+      "author_or_org": "Arunima Kumar、Shivansh Tiwary / Reuters",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/why-ai-data-centers-are-powering-boom-fuel-cell-demand-2026-10-23/",
+      "why_relevant": "Reuters集中量化数据中心燃料电池投资、行业订单、制造能力和部署瓶颈，为Bloom等SOFC系统厂商的需求强度与交付约束提供最新基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "数据中心燃料电池需求已形成约9GW订单及框架协议池，但制造能力、场址许可、燃气和电气配套将决定这些需求能否转化为实际装机。",
+        "key_facts": [
+          {
+            "label": "数据中心燃料电池投资",
+            "value": "Rystad预计从2025年的28亿美元增至2030年的约300亿美元"
+          },
+          {
+            "label": "美国数据中心自备电源渗透",
+            "value": "Rystad预计2030年约40%的美国新增数据中心容量可能寻求专用现场电源"
+          },
+          {
+            "label": "行业订单及框架协议",
+            "value": "约9GW；框架协议不等同于全部容量均为确定订单"
+          },
+          {
+            "label": "制造能力",
+            "value": "Rystad预计年产能从当前约1.8GW提升至2030年的4GW"
+          },
+          {
+            "label": "Bloom/Oracle",
+            "value": "Oracle拟采购最高2.8GW Bloom燃料电池系统，其中1.2GW已签约"
+          },
+          {
+            "label": "部署时效",
+            "value": "Bloom称Oracle犹他项目不到2个月送电，Nebius新泽西项目签约后3个月内取得规划委员会批准"
+          },
+          {
+            "label": "Bloom 2026年指引",
+            "value": "Q3营收12.4亿美元，同比增长138%；全年营收指引44亿至46亿美元"
+          }
+        ],
+        "what_happened": "Reuters在2026年10月23日发布行业梳理，引用Rystad Energy、Bloom Energy和FuelCell Energy数据，量化AI数据中心现场燃料电池需求、订单储备、制造能力及项目落地限制。报道明确区分Bloom的固体氧化物路线与FuelCell Energy的熔融碳酸盐路线，并提醒框架协议不应全部视作确定订单。",
+        "why_it_matters": "该报道把需求侧、订单侧和供给侧放在同一口径下：约9GW需求池明显高于当前约1.8GW年制造能力，因此未来数年的核心竞争不只是获客，还包括扩产速度、交付兑现和项目配套协调能力。",
+        "industry_significance": "现场燃料电池正在成为绕开美国电网接入等待期的数据中心供电选项。若Rystad的投资和自备电源渗透预测兑现，SOFC系统厂商将获得显著市场扩张空间；但燃气连接、许可、变压器、开关设备和成本竞争仍可能延迟或压缩项目。",
+        "competitive_context": "Bloom已披露Oracle最高2.8GW采购意向及1.2GW签约规模，并以SOFC和快速部署作为差异化；FuelCell Energy则以熔融碳酸盐技术切入同一现场供电市场。两者的路线、氢适配范围和规模化制造节奏不同，后续应以实际交付、毛利和可用率而非框架容量比较竞争力。",
+        "follow_up": [
+          "按季度跟踪Oracle 1.2GW已签约容量的发货、投运和收入确认",
+          "跟踪Bloom与FuelCell Energy制造扩产是否支持行业年产能从1.8GW升至4GW",
+          "逐项目核对9GW订单及框架协议中确定订单、可取消容量和建设时间表",
+          "关注燃气接入、许可、变压器和开关设备是否成为100MW以上项目的实际延误点"
+        ]
+      },
+      "analysis_zh_html": "<p>Reuters最新量化显示，数据中心燃料电池投资可能从2025年的28亿美元增至2030年的约300亿美元，行业订单及框架协议约9GW，而当前年制造能力约1.8GW。需求确定性仍需按项目拆分验证，框架协议不能全部视作确定订单。</p>",
+      "source_map": [
+        {
+          "url": "https://www.reuters.com/business/energy/why-ai-data-centers-are-powering-boom-fuel-cell-demand-2026-10-23/",
+          "role": "核心行业量化报道",
+          "verification": "已核对发布时间、投资预测、订单/框架协议、制造能力、Bloom/Oracle容量和部署约束"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
