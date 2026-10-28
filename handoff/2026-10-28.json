@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-28",
+  "summary": "收录2条高价值情报：潍柴在10月27日重新列示约12万平方米燃料电池项目建安工程设计招标并把索引开标时间更新至11月23日，但详情正文仍保留9月24日原公告和11月5日旧时间，需继续核对正式招标文件；另补充1条近90天SOEC重要基准，Syntholene冰岛地热耦合示范装置经独立技术审查确认堆级电耗34.90 kWh/kg H₂、713小时高负荷验证，但氢产量由电流推算且系统口径不含蒸汽发生与热输入。已完成其余可访问固定信源及过去24小时全网增量核查，未发现其他高价值新增。巡检不完整：壹石通官网连续两次连接重置，已补查上交所官方公告索引（最新公告日期为2026-10-21，核心窗口内无新增）。",
+  "items": [
+    {
+      "category": "01_国内竞品与产业链",
+      "company": "潍柴动力股份有限公司",
+      "title": "潍柴约12万平方米燃料电池项目设计招标重新列示，开标安排更新但官网时间口径不一致",
+      "original_title": "[招标公告]潍柴燃料电池项目建安工程设计招标公告",
+      "original_language": "zh",
+      "published": "2026-10-27",
+      "author_or_org": "潍柴动力股份有限公司",
+      "source": "潍柴集团官方网站",
+      "source_url": "https://www.weichaipower.com/group/weichai/cn/media-hub/tendering/2026092414351226386/index.html",
+      "why_relevant": "约12万平方米厂房及配套设施设计招标显示潍柴燃料电池产业化基础设施仍在推进；但技术路线、产能和投资额尚未披露，且官网索引与正文时间不一致。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "潍柴将约12万平方米燃料电池项目设计招标在10月27日重新列入清单并把索引开标时间显示为11月23日，表明采购进程仍在推进，但正式时间需以招标文件为准。",
+        "key_facts": [
+          {
+            "label": "索引更新时间",
+            "value": "2026-10-27（日期精度）"
+          },
+          {
+            "label": "项目名称/编号",
+            "value": "燃料电池项目；3226077"
+          },
+          {
+            "label": "规划建筑面积",
+            "value": "约12万平方米"
+          },
+          {
+            "label": "项目地点",
+            "value": "山东省潍坊市高新技术产业开发区福寿东街197号甲，潍柴动力所属厂房规划用地"
+          },
+          {
+            "label": "设计范围",
+            "value": "工艺设备所需厂房、仓库、综合动能站房、污水站、危废库、餐厅，以及建筑、结构、给排水、暖通、动力、电气、弱电、室外管网等施工图设计"
+          },
+          {
+            "label": "索引开标时间",
+            "value": "2026-11-23 10:00"
+          },
+          {
+            "label": "详情页原公告时间",
+            "value": "2026-09-24；正文仍显示拟开标时间为2026-11-05 10:00（暂定）"
+          },
+          {
+            "label": "技术信息披露边界",
+            "value": "公告未披露燃料电池技术路线、设计产能、设备清单、投资额或投产时间"
+          }
+        ],
+        "what_happened": "潍柴招标采购索引在2026年10月27日重新列出“潍柴燃料电池项目建安工程设计招标公告”，并将开标时间显示为11月23日10:00。所链接详情页仍是9月24日发布的原公告，内容显示项目编号3226077、规划建筑面积约12万平方米，设计范围覆盖厂房、仓库、综合动能站房及多项配套设施；正文中的原拟开标时间仍为11月5日10:00。",
+        "why_it_matters": "该项目的建筑面积与配套设施范围可作为潍柴燃料电池产业化投入强度和工程推进阶段的观察信号。索引重新列示并调整开标安排，说明采购活动可能发生延期或重排，但页面没有给出正式变更公告，因此不能据此断言项目新增、扩建或已开工。",
+        "industry_significance": "若后续招标文件确认该项目面向固体氧化物燃料电池制造，其约12万平方米规划将是国内SOFC产业化的重要基础设施信号；目前公告仅称“燃料电池项目”，未披露具体技术路线和产能，因此这一行业判断仍需以设备招标、环评、施工许可或投产资料验证。",
+        "competitive_context": "潍柴公开主页已将固体氧化物燃料电池列为新能源技术路线之一，但本次设计公告未把项目与SOFC直接绑定。与已公开具体电堆功率、系统规模或订单容量的项目相比，本条更适合作为产能建设前置指标，而非可直接比较的产能数据。",
+        "follow_up": [
+          "核对潍柴电子招标平台或正式招标文件中的最终投标截止和开标时间",
+          "跟踪项目中标单位、合同金额、施工许可和开工节点",
+          "查找后续工艺设备、电堆产线、烧结炉、涂布/印刷、检测和系统集成设备招标",
+          "通过环评、能评或规划公示确认燃料电池技术路线与设计产能",
+          "验证该项目与潍柴现有SOFC产品路线及数据中心供电战略的关系"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>潍柴约12万平方米燃料电池项目设计招标在10月27日被重新列示，采购进度仍在推进；索引与正文的开标时间不一致，正式节点需继续核对。</p>",
+      "source_map": [
+        {
+          "url": "https://www.weichaipower.com/group/weichai/cn/media-hub/tendering/index.html",
+          "role": "official_tender_index",
+          "checked": "2026-10-28",
+          "note": "潍柴官方招标索引显示该项目条目日期为2026-10-27、开标时间为2026-11-23 10:00；索引信息与详情页正文存在时间差异。"
+        },
+        {
+          "url": "https://www.weichaipower.com/group/weichai/cn/media-hub/tendering/2026092414351226386/index.html",
+          "role": "official_tender_detail",
+          "checked": "2026-10-28",
+          "note": "详情页已核对项目编号、地点、约12万平方米建筑面积和设计范围；页面原公告日期为2026-09-24，正文仍显示拟开标时间2026-11-05 10:00（暂定）。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Syntholene Energy Corp.",
+      "title": "地热耦合SOEC示范装置完成独立技术审查，堆级电耗34.90 kWh/kg H₂",
+      "original_title": "Independent Review of Syntholene Facility Confirms World Class Proof-of-Performance, Supports Potential for Cost-Competitive Synthetic Aviation Fuel",
+      "original_language": "en",
+      "published": "2026-10-20",
+      "author_or_org": "Syntholene Energy Corp.",
+      "source": "Syntholene Energy官方新闻稿",
+      "source_url": "https://syntholene.com/independent-review-of-syntholene-facility-confirms-world-class-proof-of-performance-supports-potential-for-cost-competitive-synthetic-aviation-fuel/",
+      "why_relevant": "该项目给出地热热电耦合SOEC在现场运行中的电耗、运行时长、稳定性和测量边界，可作为高温电解效率及商业化验证的重要公开基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Syntholene的冰岛地热耦合SOEC装置以34.90 kWh/kg H₂堆级电耗完成713小时高负荷验证，但商业比较必须计入蒸汽、热输入和氢产量推算口径。",
+        "key_facts": [
+          {
+            "label": "示范地点",
+            "value": "冰岛Húsavík"
+          },
+          {
+            "label": "堆级电耗",
+            "value": "34.90 kWh/kg H₂，对应95.5% LHV电效率"
+          },
+          {
+            "label": "SOEC电耗口径",
+            "value": "38.60 kWh/kg H₂，包含电堆和SOEC辅助用电，但不含蒸汽发生"
+          },
+          {
+            "label": "高负荷验证",
+            "value": "Phase Two高负荷效率结果覆盖713小时"
+          },
+          {
+            "label": "运行数据集",
+            "value": "2,520条小时记录；最长连续选定负荷运行795小时；两阶段选定负荷累计1,478小时"
+          },
+          {
+            "label": "活跃电堆",
+            "value": "9个"
+          },
+          {
+            "label": "生产一致性",
+            "value": "Phase Two 732小时观察期内，97.7%的时间氢产量超过定义高负荷参考输出的90%"
+          },
+          {
+            "label": "审查方与费用",
+            "value": "Imperial Consultants受托，Nigel Brandon教授审查；固定现金费用27,500英镑，由Syntholene支付且不与结论挂钩"
+          },
+          {
+            "label": "关键测量边界",
+            "value": "氢产量按净电流并假定100%法拉第效率计算，未独立计量；效率采用LHV口径并排除热输入，38.60 kWh/kg H₂还排除蒸汽发生和地热循环需求"
+          }
+        ],
+        "what_happened": "Syntholene公布了其冰岛地热耦合SOEC示范装置的独立技术审查结果。审查由Imperial Consultants安排、Nigel Brandon教授执行，覆盖约2,520小时运行数据、概念设计资料、管理层会议和远程装置检查。审查确认装置达到技术“proof-of-performance”，并报告高负荷阶段的堆级及系统电耗、持续运行和稳定性数据。",
+        "why_it_matters": "公开的现场运行电耗和小时级数据比单电池或短时实验指标更接近商业系统比较。该项目尤其验证了稳定地热供热与供电对高温电解利用率和电耗的潜在价值，同时也清晰暴露了跨项目对比必须统一的系统边界。",
+        "industry_significance": "结果支持SOEC与稳定高温热源、基荷电源和合成燃料流程耦合的技术路线，但并不等于已经证明商业成本优势。规模化后能否保持电堆寿命、热集成、系统可用率和实际氢气计量结果，仍决定其与低温电解及其他SOEC方案的竞争力。",
+        "competitive_context": "该数据可作为SOEC项目公开性能基准，但不宜直接与包含蒸汽发生、压缩、纯化或不同热值口径的系统数据比较。审查还指出氢产量由电流推算而非独立流量计量，因此后续对标Bloom、Topsoe、Sunfire、Ceres或其他高温电解系统时，应先统一能量边界和计量方法。",
+        "follow_up": [
+          "获取或核对完整独立技术报告及其数据处理方法",
+          "跟踪第三方独立氢气流量计量、纯度和法拉第效率验证",
+          "核对包含蒸汽发生、地热循环、压缩和纯化后的全系统电耗",
+          "持续跟踪累计运行小时、每千小时衰减率、热循环次数和电堆更换情况",
+          "关注商业规模装置容量、资本开支、项目地点、融资和合成航空燃料承购安排",
+          "按统一LHV/HHV和系统边界与其他SOEC路线进行可比性分析"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Syntholene地热耦合SOEC示范装置给出34.90 kWh/kg H₂堆级电耗和713小时高负荷数据，是重要现场基准；但氢产量为电流推算，且口径未计蒸汽与热输入，不能直接等同于全系统商业效率。</p>",
+      "source_map": [
+        {
+          "url": "https://syntholene.com/independent-review-of-syntholene-facility-confirms-world-class-proof-of-performance-supports-potential-for-cost-competitive-synthetic-aviation-fuel/",
+          "role": "official_company_release",
+          "checked": "2026-10-28",
+          "note": "已核对官方新闻稿中的审查主体、费用、堆级和系统电耗、运行小时及测量边界。原始发布日为2026-10-20，本次作为近90天重要基准补充，而非过去24小时新增。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
