@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-29",
+  "summary": "收录1条近90天重要基准资料：AEP Ohio为AWS Hilliard数据中心建设72.9MW表后SOFC项目，采用228台Bloom Energy Server，AEP披露项目计划于2026年初秋至2027年初秋施工，Hilliard市政府称AEP与Bloom的项目协议期为6年。过去24小时固定信源新增及全网增量未发现其他高价值新增。巡检不完整：壹石通官网连接超时/重置，已补查上交所公司公告索引（最新公告为2026-10-21）且未见窗口内新增。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy / AEP Ohio / Amazon Web Services",
+      "title": "AWS Hilliard数据中心72.9MW表后SOFC项目采用228台Bloom Energy Server",
+      "original_title": "Data Center Fuel Cells FAQs",
+      "original_language": "en",
+      "published": "",
+      "author_or_org": "City of Hilliard; AEP Ohio",
+      "source": "City of Hilliard；AEP Ohio",
+      "source_url": "https://hilliardohio.gov/fuel-cells/",
+      "why_relevant": "这是Bloom SOFC在超大规模数据中心的已获批、具备明确容量、设备数量、客户和建设周期的项目基准，能直接观察表后供电商业模式与地方许可约束。",
+      "archive_status": "pending",
+      "ai_analysis": {
+        "one_line": "AEP Ohio正为AWS Hilliard园区建设72.9MW表后SOFC设施，228台Bloom Energy Server将作为电网扩容前的过渡电源，项目规模、设备数和六年协议共同给出可量化的商业化基准。",
+        "key_facts": [
+          {"label": "项目规模", "value": "72.9MW净容量SOFC发电设施，占地约6.4英亩"},
+          {"label": "设备数量", "value": "228台Bloom Energy Server"},
+          {"label": "应用场景", "value": "AWS位于Hilliard、Scioto Darby Creek Road的142英亩数据中心园区表后供电，不向电网送电"},
+          {"label": "参与方", "value": "Ohio Power Company（AEP Ohio）建设、拥有并运营；Amazon Data Services承担项目成本；Bloom Energy供应SOFC设备"},
+          {"label": "监管状态", "value": "OPSB项目编号25-0649-EL-BLN，2025年9月获批"},
+          {"label": "建设周期", "value": "AEP Ohio当前项目页称计划2026年初秋开工、2027年初秋完工；Hilliard FAQ称2026年1月开工、2027年9月投运，两个官方页面存在时间表差异"},
+          {"label": "协议期限", "value": "Hilliard市政府称AEP表示其与Bloom Energy就该项目签有六年协议"},
+          {"label": "燃料与并网", "value": "以天然气供能，独立8英寸管线供气；设施仅服务AWS内部负荷"},
+          {"label": "排放披露", "value": "AEP称相较同规模天然气燃机，NOx和SO2排放低逾90%、CO2约低25%；Hilliard披露模型值为每小时60,726磅CO2"}
+        ],
+        "what_happened": "Hilliard市政府和AEP Ohio的项目页面披露了Scioto Darby Creek Road燃料电池项目的完整工程轮廓。AWS委托AEP Ohio在其数据中心园区建设72.9MW表后SOFC设施，由228台Bloom Energy Server组成。OPSB已于2025年9月批准项目；AEP当前页面预计工程从2026年初秋持续至2027年初秋。地方政府页面同时披露，项目用于弥补园区规划建筑暂时无法获得足够电网容量的问题。",
+        "why_it_matters": "该项目把Bloom在数据中心场景中的合同容量、单项目设备数量、资产所有者、成本承担方、监管编号和建设周期集中呈现，适合作为竞品项目转化率和交付节奏的硬基准。尤其重要的是AEP作为公用事业公司拥有并运营设备、AWS承担全部成本的结构，显示Bloom设备可嵌入公用事业面向单一大客户的表后服务模式。",
+        "industry_significance": "若该模式复制，SOFC可作为数据中心等待输电扩容期间的可部署电源，并把设备采购、燃气基础设施和运维打包进公用事业合同。但本项目明确依赖天然气且地方政府关注CO2排放、消防与天然气管线程序，因此不能把快速供电优势等同于零碳；许可、社区接受度和燃气接入仍是规模化约束。",
+        "competitive_context": "与仅有框架协议或意向容量的项目相比，该项目已取得OPSB批准并披露228台设备和72.9MW净容量，工程确定性更高。按公开数字折算，单台对应约0.32MW，但这只是项目平均值，不代表单台铭牌功率。AEP页面与Hilliard FAQ的开工时间表不一致，后续应以施工现场和监管备案更新为准。",
+        "follow_up": [
+          "跟踪OPSB案号25-0649-EL-BLN后续合规文件、施工里程碑及是否按2027年初秋/9月投运",
+          "核对228台设备的具体Energy Server代际、单机配置和分批交付节奏",
+          "跟踪8英寸天然气支线的最终路线、审批与投运时间是否影响项目进度",
+          "关注投运后的实际可用率、容量因子、气耗、电效率、排放和噪声监测结果",
+          "核实六年协议的起算时间、续约或退出安排，以及电网扩容完成后的设备去向"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>AEP Ohio正为AWS Hilliard园区建设72.9MW表后SOFC项目，采用228台Bloom Energy Server。项目披露了明确容量、设备数、监管状态与六年协议，是数据中心过渡电源商业模式的重要基准。</p>",
+      "source_map": [
+        {"url": "https://hilliardohio.gov/fuel-cells/", "role": "主来源", "verified": true, "note": "核对容量、设备数量、参与方、表后供电、六年协议、排放模型及地方监管关注点；页面未标注发布日期。"},
+        {"url": "https://www.aepohio.com/community/projects/scioto-darby-creek/", "role": "项目方补充来源", "verified": true, "note": "核对AWS合同、OPSB案号、当前建设周期、设备型号表述和相对燃机排放比较。"},
+        {"url": "https://www.aeptransmission.com/ohio/docs/25-0649-EL-BLN_SciotoDarbyCrRdFuelCellSystem_LON.pdf", "role": "公开监管申请文件", "verified": true, "note": "核对72.9MW净容量、6.4英亩、34.5kV地下配电线和案号。"}
+      ],
+      "images": [],
+      "documents": [
+        {"url": "https://www.aeptransmission.com/ohio/docs/25-0649-EL-BLN_SciotoDarbyCrRdFuelCellSystem_LON.pdf", "filename": "25-0649-EL-BLN_SciotoDarbyCrRdFuelCellSystem_LON.pdf", "description": "AEP Ohio向OPSB提交的项目Letter of Notification"},
+        {"url": "https://hilliardohio.gov/wp-content/uploads/2025/10/OPSB-Report-Certificate-and-Conditions.pdf", "filename": "OPSB-Report-Certificate-and-Conditions.pdf", "description": "OPSB调查报告、项目证书与条件"},
+        {"url": "https://www.aepohio.com/lib/docs/community/projects/scioto-darby-creek/Bloom_Energy-SciotoDarbyCreekRoadFuelCell_CO2_Dispersion_Study.pdf", "filename": "Bloom_Energy-SciotoDarbyCreekRoadFuelCell_CO2_Dispersion_Study.pdf", "description": "项目CO2扩散模型研究"}
+      ]
+    }
+  ]
+}
