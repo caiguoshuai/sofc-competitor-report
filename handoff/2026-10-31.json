@@ -1,0 +1,290 @@
+{
+  "date": "2026-10-31",
+  "summary": "今日收录4条高价值情报：证券研报将三环集团SOFC隔膜片列为Bloom Energy核心供应环节并提示泰国产能推进；格睿克斯披露数千万元天使轮融资，资金面向SOEC/SOFC研发、示范和产业化；Journal of Power Sources发布薄膜SOFC导电多孔支撑与SOC铬中毒机理两项研究。巡检不完整：壹石通官网两次访问分别出现连接重置和页面超时，宁波索福人动态页访问超时，三环集团官网新闻页无法直接读取；已用上交所/深交所公告、官方索引及公开镜像补查。两篇论文仅核对公开元数据、摘要和Highlights，出版商全文页访问受限。",
+  "items": [
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "潮州三环（集团）股份有限公司",
+      "title": "券商研报将三环SOFC隔膜片定位为Bloom Energy核心供应环节，泰国产能被视为订单放量抓手",
+      "original_title": "公司信息更新报告：三季度利润高增，MLCC涨价延续打开未来成长空间",
+      "original_language": "zh",
+      "published": "2026-10-30T08:03:00+08:00",
+      "author_or_org": "开源证券（陈蓉芳、张威震）；证券之星转载",
+      "source": "证券之星转载开源证券研报摘录",
+      "source_url": "https://stock.stockstar.com/JC2026103000019777.shtml",
+      "why_relevant": "公开研报首次在本窗口把三环SOFC隔膜片、Bloom新增订单与泰国产能推进串联起来，为上游核心陶瓷部件需求提供可跟踪线索；相关供应关系与订单判断属于券商观点，并非三环季报分部披露。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "券商研报判断三环正通过Bloom Energy隔膜片供应和泰国产能承接北美数据中心SOFC需求，但公司季报未单列SOFC收入、订单或产能，需把该结论视为供应链研究观点。",
+        "key_facts": [
+          {
+            "label": "边界补查时间",
+            "value": "证券之星转载时间为2026-10-30 08:03（北京时间），位于固定窗口起点前30分钟补查段"
+          },
+          {
+            "label": "公司Q3营收",
+            "value": "50.79亿元，同比增长115.27%、环比增长35.73%；数据来自三环2026年第三季度报告"
+          },
+          {
+            "label": "公司Q3归母净利润",
+            "value": "19.33亿元，同比增长167.97%、环比增长69.39%；数据来自三环2026年第三季度报告"
+          },
+          {
+            "label": "研报供应链判断",
+            "value": "开源证券称三环是Bloom Energy SOFC隔膜片核心供应商，并称泰国产能有序推进"
+          },
+          {
+            "label": "需求参照",
+            "value": "研报引用Cheyenne项目约702MW Bloom燃料电池配置及Google 20年PPA作为需求催化"
+          },
+          {
+            "label": "披露限制",
+            "value": "三环第三季度报告仅披露公司整体经营数据，没有单列SOFC业务收入、订单、客户或产能"
+          }
+        ],
+        "what_happened": "开源证券与中国银河在三环三季报后发布点评，将SOFC列为公司潜在第二增长曲线。开源证券的公开摘录称，北美客户订单增长、三环作为隔膜片核心供应商以及泰国产能推进，有望带动SOFC业务放量。与此同时，三环官方季报确认整体订单饱满、部分主营产品量价齐升，但没有对SOFC分部作定量拆分。",
+        "why_it_matters": "SOFC隔膜片属于电堆规模化生产的关键陶瓷部件。若三环确实随Bloom北美数据中心项目扩产，其出货节奏可成为观察Bloom交付速度、核心部件国产供应能力和成本下降的重要先行指标。",
+        "industry_significance": "该信息强化了数据中心大功率SOFC需求向上游陶瓷部件传导的可能性，也显示海外项目可能拉动中国供应商在泰国等海外基地布局。不过当前缺少公司口径的SOFC收入、产能和订单数据，不能据研报直接确认放量幅度。",
+        "competitive_context": "研报把三环与Bloom的大型数据中心项目联系起来；此前已核对的Hilliard 72.9MW和Cheyenne 702MW项目可作为需求端参照。与Bloom自有系统扩张相比，三环更接近电堆材料与部件供应层，其竞争力需要通过客户集中度、单机用量、良率和扩产进度验证。",
+        "follow_up": [
+          "跟踪三环业绩说明会、年报或H股披露是否首次量化SOFC收入、订单和产能",
+          "核对泰国基地涉及SOFC隔膜片的投产时间、规划产能与客户认证状态",
+          "跟踪Bloom大型数据中心项目交付节奏是否与三环存货、合同负债或资本开支变化同步"
+        ]
+      },
+      "analysis_zh_html": "<p>券商研报将三环的SOFC隔膜片供应、Bloom Energy新增订单与泰国产能推进联系起来，提供了重要的供应链跟踪线索。但三环官方三季报未单列SOFC收入、订单或产能，因此应把“核心供应商”和“业务放量”视为券商研究判断，后续需要公司披露或项目交付数据验证。</p>",
+      "source_map": [
+        {
+          "url": "https://stock.stockstar.com/JC2026103000019777.shtml",
+          "role": "主来源",
+          "verification": "已读取公开研报摘录；核对供应链判断、转载时间及Cheyenne项目引用"
+        },
+        {
+          "url": "https://stock.stockstar.com/JC2026103000025981.shtml",
+          "role": "交叉来源",
+          "verification": "中国银河研报摘录同样把SOFC景气度列为三环增长驱动，但没有给出SOFC分部定量数据"
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12670181",
+          "role": "公司季报公开镜像",
+          "verification": "核对营收、利润、现金流和订单饱满表述；未发现SOFC分部披露"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "常州格睿克斯能源科技有限公司（Green-X）",
+      "title": "格睿克斯完成数千万元天使轮融资，资金投向SOEC/SOFC研发、示范工程和产业化",
+      "original_title": "格睿克斯获数千万元天使轮融资",
+      "original_language": "zh",
+      "published": "2026-10-30T16:50:00+08:00",
+      "author_or_org": "智通财经APP",
+      "source": "新浪财经转载智通财经APP",
+      "source_url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002c1i0",
+      "why_relevant": "融资直接面向SOEC/SOFC产品迭代、示范与产业化，且公司已披露40kW高温共电解系统的能耗和CO2转化指标，是国内新进入者从工程验证走向示范交付的明确信号。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "格睿克斯以数千万元天使轮融资推进SOEC/SOFC工程化，40kW共电解系统已给出关键性能指标，但融资确切交割日、估值和量产能力尚未披露。",
+        "key_facts": [
+          {
+            "label": "融资轮次与规模",
+            "value": "天使轮，数千万元人民币；未披露精确金额和估值"
+          },
+          {
+            "label": "投资方",
+            "value": "赛科基金领投，鄂尔多斯新能源研究院、长三角（常州）氢能创新中心等产业方参股"
+          },
+          {
+            "label": "资金用途",
+            "value": "SOEC/SOFC技术研发与产品迭代、示范工程建设及产业化能力提升"
+          },
+          {
+            "label": "现有系统",
+            "value": "40kW高温共电解制合成气成套系统"
+          },
+          {
+            "label": "阶段性指标",
+            "value": "合成气电耗低于4.0kWh/Nm³、制氢电耗低于3.5kWh/Nm³、CO2单程转化率超过70%；均为公司阶段性测试口径"
+          },
+          {
+            "label": "应用方向",
+            "value": "航空、航运、化工及AI数据中心；SOEC侧重绿色氢基原料/合成燃料，SOFC侧重分布式发电与数据中心供能"
+          }
+        ],
+        "what_happened": "公开报道显示，格睿克斯完成数千万元天使轮融资，资金将用于SOEC与SOFC的研发、产品迭代、示范工程和产业化。公司核心团队源自清华大学欧阳明高团队，已研制40kW高温共电解制合成气系统，并披露阶段性能耗与CO2转化率。",
+        "why_it_matters": "国内SOEC企业多数仍处于实验室或小规模示范阶段。产业基金与地方研究院共同参股，意味着融资不仅提供研发资金，也可能带来鄂尔多斯等地的应用场景、工程验证平台和后续示范资源。",
+        "industry_significance": "该融资显示资本继续投向高温共电解与合成燃料路线，竞争焦点正从单电堆性能向系统集成、动态调节和示范交付迁移。报道未披露成本、耐久性和第三方测试，因此尚不能据此判断商业化竞争力。",
+        "competitive_context": "格睿克斯的40kW系统处于国内工程示范梯队，公开报道还提到后续100kW级项目计划；与已商业部署的海外SOEC厂商相比，其规模、运行小时数和订单仍需验证。其同时布局SOFC数据中心供电，与国内多家SOC全栈企业形成潜在竞争。",
+        "follow_up": [
+          "核对融资工商变更、精确交割时间、投资金额和股权比例",
+          "跟踪鄂尔多斯100kW级共电解及绿色甲醇示范是否按期交付",
+          "要求披露40kW系统运行小时数、衰减率、能耗边界和第三方验收结果",
+          "跟踪SOFC数据中心产品的功率等级、客户试点和量产计划"
+        ]
+      },
+      "analysis_zh_html": "<p>格睿克斯获得数千万元天使轮融资，投资方兼具产业基金和地方示范资源属性。融资将用于SOEC/SOFC研发、示范和产业化，40kW共电解系统已披露阶段性能指标。当前仍缺少耐久性、第三方测试、成本和订单信息，后续应重点验证100kW级示范交付。</p>",
+      "source_map": [
+        {
+          "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002c1i0",
+          "role": "主来源",
+          "verification": "已用浏览器读取全文，核对融资、投资方、资金用途及40kW系统指标"
+        },
+        {
+          "url": "https://www.ne21.com/news/show-231709.html",
+          "role": "技术与示范补充",
+          "verification": "核对系统动态调节及100kW级示范计划；该文发布时间为2026-10-26，不作为本窗口事件时间"
+        },
+        {
+          "url": "https://www.wj.gov.cn/html/czwj/2026/FAOMPMFI_0515/554960.html",
+          "role": "政府来源交叉核对",
+          "verification": "武进区政府确认格睿克斯研制40kW固体氧化物高温共电解制合成气系统"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "University of California San Diego等",
+      "title": "无电镀镍导电多孔支撑将1cm²薄膜SOFC功率密度推至510mW/cm²",
+      "original_title": "Conductive conformal electroless nickel plating of nanoporous anodized aluminum oxide (AAO) substrates for thin-film solid oxide fuel cells (TF-SOFCs)",
+      "original_language": "en",
+      "published": "2026-10-30",
+      "author_or_org": "Emma J. Hopkins、Cam Anh Thieu、Sangbong Ryu、Quang Tuyen Tran、Haichen Lin、Nguyen Q. Minh、Ping Liu",
+      "source": "Journal of Power Sources / ScienceDirect",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S037877532601565X",
+      "why_relevant": "论文给出可在高纵横比AAO上形成共形导电Ni/P层的低温工艺，并展示1cm²薄膜SOFC的功率密度，对薄膜SOFC从微小面积向更大有效面积扩展具有直接参考价值。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "研究用无电镀镍把非导电纳米多孔AAO转化为导电、透气支撑，在1cm²有效面积TF-SOFC上达到510mW/cm²，但公开摘要未给出耐久性和制造成本。",
+        "key_facts": [
+          {
+            "label": "出版时间",
+            "value": "2026-10-30（来源仅显示日期，未显示时分）"
+          },
+          {
+            "label": "期刊与文章号",
+            "value": "Journal of Power Sources, Volume 690, Article 240815"
+          },
+          {
+            "label": "DOI",
+            "value": "10.1016/j.jpowsour.2026.240815"
+          },
+          {
+            "label": "支撑结构",
+            "value": "在高纵横比纳米多孔阳极氧化铝AAO基底上共形沉积Ni/P导电层，形成导电且可透气的支撑"
+          },
+          {
+            "label": "电池面积",
+            "value": "1cm²有效面积"
+          },
+          {
+            "label": "公开性能",
+            "value": "功率密度510mW/cm²；导电涂层降低大面积电池的阳极极化电阻"
+          },
+          {
+            "label": "未公开指标",
+            "value": "公开摘要/Highlights未给出运行温度、燃料组成、耐久小时数、热循环和制造成本"
+          }
+        ],
+        "what_happened": "研究团队针对AAO本身不导电、难以支撑较大面积薄膜SOFC的问题，采用无电镀方法在复杂纳米孔结构上形成共形镍磷导电层，并在该支撑上制备薄膜SOFC。公开结果显示，1cm²电池达到510mW/cm²。",
+        "why_it_matters": "薄膜SOFC的性能优势往往建立在很小的实验面积上，放大后会受到支撑电阻和气体传输限制。该方法同时处理导电性、孔结构和大面积沉积问题，具有工艺放大的参考价值。",
+        "industry_significance": "若该支撑工艺能通过耐久和成本验证，可能拓宽低温薄膜SOFC在便携电源、微型分布式电源等场景的制造路线。当前证据仍是1cm²实验电池，不能直接外推到堆级或数据中心系统。",
+        "competitive_context": "与传统厚陶瓷支撑或金属支撑SOFC相比，该方案强调纳米多孔AAO与薄膜沉积的结合。优势是较低欧姆/极化损失，潜在短板包括面积放大、封装、热循环和AAO/Ni-P长期稳定性。",
+        "follow_up": [
+          "获取全文核对运行温度、燃料、峰值功率测试条件和重复样本数",
+          "跟踪100cm²以上放大、热循环及千小时耐久结果",
+          "评估无电镀液化学品、孔内覆盖均匀性和批量制造成本"
+        ]
+      },
+      "analysis_zh_html": "<p>该研究以无电镀Ni/P解决纳米多孔AAO支撑的导电问题，在1cm²薄膜SOFC上达到510mW/cm²。其价值在于把薄膜电池从微小面积向更大有效面积推进，但公开信息不足以判断耐久性、热循环和量产成本。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S037877532601565X",
+          "role": "原始论文页面",
+          "verification": "核对题名、期刊、日期、DOI、Highlights和公开摘要；全文页面访问受限"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jpowsour.2026.240815",
+          "role": "DOI",
+          "verification": "用于出版物唯一标识和后续归档"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Journal of Power Sources研究团队",
+      "title": "研究揭示铬中毒在SOEC模式下可诱发界面脱层，高电流时出现灾难性化学机械失效",
+      "original_title": "Mode-dependent Cr poisoning of La1−xSrxCoO3−δ oxygen electrodes in solid oxide cells: Contrasting interfacial degradation in fuel cell and electrolysis cell modes",
+      "original_language": "en",
+      "published": "2026-10-30",
+      "author_or_org": "Journal of Power Sources",
+      "source": "Journal of Power Sources / ScienceDirect",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775326015302",
+      "why_relevant": "论文把同一LSC氧电极在SOFC与SOEC模式下的铬中毒机制分离，显示电解模式尤其高电流下存在界面脱层和灾难性失效风险，对连接体涂层、堆级电流窗口和寿命设计具有直接意义。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "铬污染在燃料电池模式主要增加表面电阻，而在电解模式会引发氧压积累和界面脱层，高电流下风险显著放大，提示SOEC堆必须更严格控制连接体挥发铬。",
+        "key_facts": [
+          {
+            "label": "出版时间",
+            "value": "2026-10-30（来源仅显示日期，未显示时分）"
+          },
+          {
+            "label": "期刊与文章号",
+            "value": "Journal of Power Sources, Volume 690, Article 240780"
+          },
+          {
+            "label": "DOI",
+            "value": "10.1016/j.jpowsour.2026.240780"
+          },
+          {
+            "label": "研究对象",
+            "value": "La0.8Sr0.2CoO3−δ（LSC）氧电极，在有/无铬源环境下比较SOFC与SOEC模式"
+          },
+          {
+            "label": "电流密度范围",
+            "value": "200–1000mA/cm²"
+          },
+          {
+            "label": "SOFC模式结果",
+            "value": "主要表现为铬酸盐形成导致的表面电阻增加"
+          },
+          {
+            "label": "SOEC模式结果",
+            "value": "出现氧压积累和界面脱层；高电流条件下可发展为灾难性化学机械失效"
+          }
+        ],
+        "what_happened": "研究在宽电流密度范围内对比LSC氧电极在燃料电池和电解模式下的铬中毒行为。公开Highlights显示，两种运行模式的失效路径明显不同：SOFC更偏向表面反应阻力上升，SOEC则可能在界面处积累高氧化学势并发生脱层。",
+        "why_it_matters": "SOEC正在向更高电流密度推进以降低设备成本，但高负荷会放大金属连接体挥发铬带来的界面失效。该结果把材料选择、连接体保护涂层和运行电流窗口联系起来，可用于耐久性风险筛查。",
+        "industry_significance": "研究意味着从SOFC经验直接外推SOEC寿命可能低估风险；即便同一电极材料，在电解模式下也可能出现更严重的机械破坏。实际产业影响取决于堆级铬通量、涂层质量、温度与蒸汽条件，公开摘要不足以量化寿命损失。",
+        "competitive_context": "SOEC厂商普遍依赖金属连接体和保护涂层降低铬挥发。该研究为供应链中的连接体合金、涂层材料及堆运行策略提出更严格要求，也可与近期2.5万小时运行策略研究形成互补：前者强调污染失效，后者强调运行控制。",
+        "follow_up": [
+          "获取全文核对温度、铬源、蒸汽含量、脱层阈值和截面表征",
+          "跟踪保护涂层在1000mA/cm²附近的长期堆级验证",
+          "比较LSC与LSCF、LSM等商业氧电极对铬污染的模式差异",
+          "评估动态运行或可逆操作能否降低界面氧压与脱层风险"
+        ]
+      },
+      "analysis_zh_html": "<p>该研究表明，SOEC模式下的铬中毒不是简单的电阻上升，而可能转化为氧压积累、界面脱层和高电流下的灾难性失效。对商业堆而言，连接体涂层质量和运行电流窗口因此比SOFC模式更关键。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0378775326015302",
+          "role": "原始论文页面",
+          "verification": "核对题名、日期、文章号、公开摘要与Highlights；全文页面访问受限"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jpowsour.2026.240780",
+          "role": "DOI",
+          "verification": "用于出版物唯一标识和后续归档"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
