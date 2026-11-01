@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-01",
+  "summary": "今日收录4项高价值技术进展，均为来源仅标注2026-11-01、未给出具体时分的期刊论文：Topsoe 75-cell SOEC堆完成75%–100%额定负荷的热中性动态跟随实证；120 kW级可逆固体氧化物电池与储热耦合模型给出3.49美元/kg氢的LCOH；高熵氧化物电解质在550°C达到873 mW/cm²；Ru/CeO2析出催化剂使直接氨SOFC的氨转化率超过91%、性能提升23%。巡检不完整：三环集团官网直接访问超时，已用官网公开索引和交易所披露补查；壹石通官网先连接重置、重试后页面超时，已用上交所公告索引补查。宁波索福人新闻列表本次可正常读取，窗口内无新增。其余已完成核查的固定信源和过去24小时全网增量未发现需要收录的商业项目、订单或政策新增。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Topsoe / Aarhus University",
+      "title": "75-cell SOEC堆完成热中性动态负荷跟随实证，测试范围覆盖额定负荷75%–100%",
+      "original_title": "Dynamic operation and thermoneutral load-following control of a pilot-scale solid-oxide electrolysis stack for flexible hydrogen production",
+      "original_language": "English",
+      "published": "2026-11-01（来源仅标注日期）",
+      "author_or_org": "Kristian Bek Helmig; Christian Dannesboe; Andreas Mai; Behzad Partoon",
+      "source": "Energy Conversion and Management / Elsevier",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0196890426009283",
+      "why_relevant": "提供了接近工程尺度SOEC堆在动态可再生电力条件下的实测温控与退化证据。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "Topsoe 75-cell SOEC堆在72小时、75%–100%额定负荷范围内实现热中性跟随并将进出口气体温差控制在±3°C，测试期内未识别出可测量的循环退化惩罚。",
+        "key_facts": [
+          {
+            "label": "堆规模",
+            "value": "75-cell Topsoe SOE stack"
+          },
+          {
+            "label": "动态试验",
+            "value": "48小时与6小时负荷循环，并开展72小时负荷跟随"
+          },
+          {
+            "label": "负荷范围",
+            "value": "额定负荷的75%–100%，对应-0.47至-0.62 A/cm²"
+          },
+          {
+            "label": "温度控制",
+            "value": "72小时跟随期间进出口气体温差维持在±3°C；从开路电压转入电解时最大温差为11.1°C"
+          },
+          {
+            "label": "退化观察",
+            "value": "所测条件下未识别出可测量的负荷循环退化惩罚；作者明确要求进一步开展长期退化研究"
+          }
+        ],
+        "what_happened": "研究团队对一套75-cell、加压运行的Topsoe SOEC堆开展基线、短周期循环和72小时热中性负荷跟随试验。控制策略通过调节运行点维持热平衡，在75%–100%额定负荷区间内保持稳定热状态。",
+        "why_it_matters": "SOEC接入波动电源时，温度梯度和热循环通常是寿命风险。本研究把讨论从单电池或纯模型推进到多电池堆实证，并给出温差、电流密度、试验时长和退化观察等可比较指标。",
+        "industry_significance": "结果支持SOEC通过热中性控制承担一定范围的灵活制氢负荷，但72小时试验不足以证明长期寿命不受影响。对商业系统而言，开路到电解的启动瞬态仍是最严苛热冲击点，应重点监测启动频率、密封和堆内温差。",
+        "competitive_context": "相较仅报告稳态效率的SOEC项目，该工作直接验证了动态运行能力；但尚未提供多年寿命、系统级电耗或实际可再生电源长周期曲线，不能据此推导商业可用率。",
+        "follow_up": [
+          "跟踪同一堆在数千小时动态循环后的电压与ASR退化率",
+          "核对系统级电耗、产氢量和压力条件是否在后续论文或示范项目中披露",
+          "关注热中性控制是否进入Topsoe商业SOEC控制系统"
+        ]
+      },
+      "analysis_zh_html": "<p>该工作用75-cell Topsoe SOEC堆验证了75%–100%额定负荷的热中性跟随控制，72小时内温差保持在±3°C。它为波动电源耦合提供了工程证据，但试验周期不足以替代长期寿命验证。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0196890426009283",
+          "role": "主来源",
+          "verification": "核对出版日期、作者、75-cell堆、循环时长、负荷范围和论文Highlights；页面正文直接打开返回403，未保存完整正文"
+        },
+        {
+          "url": "https://pure.au.dk/portal/en/publications/dynamic-operation-and-thermoneutral-load-following-control-of-a-p/",
+          "role": "作者机构公开元数据",
+          "verification": "核对完整摘要、温差、电流密度、退化率限制及出版状态"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "西安交通大学等研究团队",
+      "title": "120 kW级rSOC耦合储热系统：SOEC额外用能降低55.6%，模型LCOH为3.49美元/kg",
+      "original_title": "Energy, exergy and economic (3E) analysis of a high-efficiency reversible solid oxide cell system integrated with thermal energy storage",
+      "original_language": "English",
+      "published": "2026-11-01（来源仅标注日期）",
+      "author_or_org": "Yuzhe Pan; Tengteng Niu; Shujing Shi; Jiarun Zhang; Jianbing Huang; Yihang Li; Youjun Lu",
+      "source": "Journal of Power Sources / Elsevier",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775326016939",
+      "why_relevant": "给出120 kW级可逆SOC系统在双模式效率、储热贡献和制氢成本方面的定量设计基准。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "该120 kW级rSOC系统模型利用SOFC模式余热支撑SOEC模式，储热承担55.6%的额外用能，并给出3.49美元/kg氢的平准化成本。",
+        "key_facts": [
+          {
+            "label": "系统规模",
+            "value": "120 kW-class reversible solid oxide cell system"
+          },
+          {
+            "label": "SOFC模式效率",
+            "value": "能量效率60.4%，火用效率59.49%"
+          },
+          {
+            "label": "SOEC模式效率",
+            "value": "能量效率88.83%，火用效率89%"
+          },
+          {
+            "label": "储热贡献",
+            "value": "TES承担SOEC模式额外能量需求的55.6%"
+          },
+          {
+            "label": "经济性",
+            "value": "模型LCOH 3.49美元/kg"
+          }
+        ],
+        "what_happened": "研究提出由SOC堆、换热器、风机、分离器、加热器、压缩机、膨胀机和储热单元组成的120 kW级可逆系统，利用发电模式产生的热量降低电解模式额外电加热需求，并进行了能量、火用和经济性分析。",
+        "why_it_matters": "热管理是rSOC往返效率和设备寿命的关键约束。论文同时给出双模式效率、储热贡献和LCOH，使其可作为后续中试项目评估系统边界与经济性的定量基准。",
+        "industry_significance": "如果储热贡献能够在真实设备中复现，可减少SOEC对电加热器的依赖并改善可再生能源消纳；但当前结果来自系统模型，LCOH高度依赖设备成本、利用小时、氢价边界和热损失假设。",
+        "competitive_context": "与单向SOEC方案相比，rSOC通过共享堆体和回收SOFC余热提高设备利用率；其竞争力仍需与独立电解槽、燃料电池加储热系统在寿命、切换频次和资本成本上比较。",
+        "follow_up": [
+          "核查模型采用的CAPEX、利用小时、电价和储热介质参数",
+          "跟踪是否建设120 kW级物理样机及其模式切换数据",
+          "比较实际LCOH与3.49美元/kg模型值的偏差"
+        ]
+      },
+      "analysis_zh_html": "<p>论文构建120 kW级rSOC+储热系统模型，给出双模式效率与3.49美元/kg的LCOH。该结果适合作为系统设计基准，但并非已建成装置的实测商业成本。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0378775326016939",
+          "role": "主来源",
+          "verification": "核对出版日期、系统规模、双模式效率、储热贡献和LCOH；公开页面正文直接打开返回403，依据出版方可见摘要、Highlights及结论片段"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "河南科学院等研究团队",
+      "title": "LaSrBaCeFeOx高熵氧化物电解质在550°C实现873 mW/cm²功率密度",
+      "original_title": "A high-entropy oxide electrolyte with superior performance for low-temperature solid oxide fuel cells",
+      "original_language": "English",
+      "published": "2026-11-01（来源仅标注日期）",
+      "author_or_org": "Jie Zheng; Ying Li; Yongtao Huang; Tianlong Wang; Wei Zhang; Chunsheng Zhuang",
+      "source": "Fuel / Elsevier",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0016236126010604",
+      "why_relevant": "低温SOFC电解质直接影响启动速度、密封难度、材料成本和系统寿命，该材料给出550°C下的高功率密度。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "首次报告的LaSrBaCeFeOx高熵氧化物电解质在550°C单电池测试中达到873 mW/cm²，为低温SOFC材料路线提供了新的性能基准。",
+        "key_facts": [
+          {
+            "label": "材料",
+            "value": "LaSrBaCeFeOx高熵氧化物电解质"
+          },
+          {
+            "label": "测试温度",
+            "value": "550°C"
+          },
+          {
+            "label": "功率密度",
+            "value": "873 mW/cm²"
+          },
+          {
+            "label": "结构",
+            "value": "纳米尺度钙钛矿与Ruddlesden–Popper双相结构"
+          },
+          {
+            "label": "机理线索",
+            "value": "表征显示较高氧空位浓度"
+          }
+        ],
+        "what_happened": "研究合成LaSrBaCeFeOx高熵氧化物并将其用于低至中温SOFC电解质。公开摘要称材料形成热力学稳定的双相纳米结构，并在550°C单电池中实现873 mW/cm²。",
+        "why_it_matters": "将SOFC工作温度降至550°C可望降低互连、密封和保温材料要求，缩短启动时间；高功率密度说明该材料值得进入耐久性、面积放大和制造兼容性验证。",
+        "industry_significance": "该结果若能在大面积薄层和长时运行中维持，可能扩大低成本金属部件和更快启停的选择空间。但公开摘要未给出长期衰减、热循环、机械强度与批量制备良率，商业意义仍需限定。",
+        "competitive_context": "873 mW/cm²是550°C下有吸引力的单电池指标，但不能直接与不同燃料、面积、电解质厚度和测试边界的其他论文横向排名。",
+        "follow_up": [
+          "跟踪1000小时以上衰减率与热循环稳定性",
+          "核对电解质厚度、活性面积、燃料组成和测试电压",
+          "关注粉体制备、烧结窗口及与金属互连的兼容性"
+        ]
+      },
+      "analysis_zh_html": "<p>LaSrBaCeFeOx高熵氧化物在550°C实现873 mW/cm²，显示出低温SOFC潜力。当前仍是单电池材料结果，耐久性和面积放大数据是商业判断的关键缺口。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0016236126010604",
+          "role": "主来源",
+          "verification": "核对出版日期、材料组成、550°C功率密度、结构与氧空位表述；正文直接打开返回403，依据出版方可见摘要与Highlights"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "Korea Institute of Science and Technology等研究团队",
+      "title": "Ru/CeO2析出催化剂使直接氨SOFC氨转化率超过91%、性能提升23%",
+      "original_title": "Exsolution of active and thermally stable Ru nanoparticles on CeO2 via one-pot infiltration for enhanced direct-ammonia solid oxide fuel cells (DA-SOFCs)",
+      "original_language": "English",
+      "published": "2026-11-01（来源仅标注日期）",
+      "author_or_org": "Hayoung Kim; Yebon Seo; Changjin Moon; Seongkook Oh; Ho-Il Ji; Kyung Joong Yoon; Jong-Ho Lee; Ji-Won Son; Sungeun Yang",
+      "source": "Chemical Engineering Journal / Elsevier",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S138589472608441X",
+      "why_relevant": "直接氨SOFC可省去外置裂解器，阳极催化剂的氨转化率和热稳定性是系统简化与燃料灵活性的核心。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "一步浸渍形成的约2 nm Ru/CeO2析出纳米颗粒使直接氨SOFC的氨转化率超过91%，电池性能提高23%。",
+        "key_facts": [
+          {
+            "label": "催化剂",
+            "value": "Ru/CeO2，采用一步浸渍与析出方法"
+          },
+          {
+            "label": "颗粒尺寸",
+            "value": "约2 nm Ru纳米颗粒"
+          },
+          {
+            "label": "氨转化率",
+            "value": ">91%"
+          },
+          {
+            "label": "性能改善",
+            "value": "直接氨SOFC性能提升23%"
+          },
+          {
+            "label": "材料特征",
+            "value": "丰富界面氧空位、强金属-载体相互作用和热稳定性"
+          }
+        ],
+        "what_happened": "研究通过一步浸渍在CeO2载体上形成Ru析出纳米颗粒，并将其引入SOFC阳极。公开Highlights显示该结构具有丰富界面氧空位和强金属-载体作用，直接氨运行时氨转化率超过91%，性能提升23%。",
+        "why_it_matters": "直接利用氨可降低氢储运压力，并可能省去独立裂解器；催化剂同时承担氨分解和电化学反应促进作用，其尺寸稳定性直接影响系统效率和寿命。",
+        "industry_significance": "该路线为船舶、离网和氨能场景提供了紧凑系统的材料基础，但Ru属于贵金属，实际竞争力取决于负载量、长期烧结/中毒稳定性以及氨逃逸控制。",
+        "competitive_context": "相较传统Ni基直接氨阳极，Ru/CeO2强调低尺寸颗粒和界面氧空位带来的催化增益；公开信息未给出单位功率Ru用量和系统级效率，因此暂不能判断成本优势。",
+        "follow_up": [
+          "跟踪Ru负载量、单位面积贵金属成本及回收方案",
+          "核对长时运行中的颗粒粗化、氮化和氨中毒数据",
+          "关注大面积电池和真实氨燃料杂质条件下的性能"
+        ]
+      },
+      "analysis_zh_html": "<p>Ru/CeO2析出纳米颗粒使直接氨SOFC氨转化率超过91%、性能提升23%，有利于省去外置裂解器。贵金属用量和长期稳定性仍决定其工程经济性。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S138589472608441X",
+          "role": "主来源",
+          "verification": "核对出版日期、催化剂路线、约2 nm颗粒、氨转化率和性能增益；正文直接打开返回403，依据出版方可见Highlights"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
