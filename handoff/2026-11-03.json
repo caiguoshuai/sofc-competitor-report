@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-03",
+  "summary": "本期收录2条：Elcogen与Hygreen Energy签署MoU，计划在未来两年把固体氧化物电堆技术从实验室推进至MW级SOEC/SOFC示范，并评估本地化制造和产品供应；补充近90天基准——加拿大Serenity Power以100W燃料灵活SOFC切入远程工业供电，已获得欧洲付费试点并启动500万美元种子轮。巡检不完整：三环集团与宁波索福人新闻列表无法读取有效条目，壹石通官网连续不可访问；已通过公开官方索引、公司主页及上交所披露补查，未发现窗口内其他高价值新增。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Elcogen；Hygreen Energy",
+      "title": "Elcogen与Hygreen拟将固体氧化物电堆纳入电解槽产品组合，两年内推进MW级示范",
+      "original_title": "Elcogen signs MoU with Hygreen Energy to integrate solid oxide stack technology into its electrolyser portfolio for global markets",
+      "original_language": "en",
+      "published": "2026-11-02",
+      "author_or_org": "Elcogen",
+      "source": "Elcogen News & Insights",
+      "source_url": "https://elcogen.com/elcogen-signs-mou-with-hygreen-energy-to-integrate-solid-oxide-stack-technology-into-its-electrolyser-portfolio-for-global-markets/",
+      "why_relevant": "Hygreen计划把Elcogen电堆技术扩展到SOEC与SOFC系统，并明确提出MW级示范、本地化制造和产品供应方向。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Hygreen拟借助Elcogen电堆补齐固体氧化物路线，双方目标两年内从实验室走向MW级示范，但目前仍是非约束性MoU阶段。",
+        "key_facts": [
+          {
+            "label": "协议形式",
+            "value": "合作谅解备忘录（MoU）"
+          },
+          {
+            "label": "合作技术",
+            "value": "Elcogen固体氧化物电堆；面向SOEC和SOFC系统开发与测试"
+          },
+          {
+            "label": "规模与时间",
+            "value": "计划未来两年由实验室规模推进至更大规模、MW级示范系统"
+          },
+          {
+            "label": "Hygreen现有产品组合",
+            "value": "碱性、PEM和AEM电解槽系统"
+          },
+          {
+            "label": "潜在商业安排",
+            "value": "评估本地化制造、产品供应及进一步技术合作"
+          },
+          {
+            "label": "Hygreen项目经验",
+            "value": "官方页面称其拥有19年以上经验并已交付300多个电解槽项目"
+          }
+        ],
+        "what_happened": "Elcogen与北京Hygreen Energy签署MoU。Hygreen当前向全球提供碱性、PEM和AEM电解槽，拟把SOEC和SOFC纳入产品组合；双方将结合Hygreen的系统集成能力与Elcogen的电堆和工程能力，开展系统开发、测试和逐级放大，并评估更深层商业合作。",
+        "why_it_matters": "该合作为Elcogen增加了一个具备多路线电解槽集成和国际项目经验的潜在系统渠道，也使Hygreen有机会从低温电解路线扩展到高温电解及可逆固体氧化物系统。MW级示范目标若落地，将成为观察Elcogen电堆规模化集成、Hygreen多技术路线战略以及中国本地化供应链的重要节点。",
+        "industry_significance": "合作显示成熟电解槽系统商正在评估将SOEC作为现有碱性、PEM、AEM组合的补充，并尝试把电堆供应商与系统集成商分工模式推向MW级。不过来源未披露额定效率、单堆功率、投资额、示范地点或已签订单，不能据此判断项目已进入建设或商业交付阶段。",
+        "competitive_context": "Elcogen定位为电池、电堆和模块平台供应商，Hygreen则具备多种电解槽系统集成经验；此次合作的竞争价值主要在于渠道、系统工程和潜在本地制造的组合，而非已验证的MW级产品性能。",
+        "follow_up": [
+          "核对双方是否签署具有采购量、价格或交付约束的正式供应协议",
+          "追踪首个SOEC/SOFC样机的堆数量、额定功率、效率、动态响应和耐久指标",
+          "确认MW级示范的地点、投资方、资金来源、计划投运时间和验收边界",
+          "关注本地化制造涉及的电池、电堆、密封、互连体和系统BOP供应商"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Hygreen拟借助Elcogen电堆补齐固体氧化物路线，并以两年内MW级示范为目标；当前仍处MoU和联合评估阶段，尚不能视为订单或投产。</p>",
+      "source_map": [
+        {
+          "url": "https://elcogen.com/elcogen-signs-mou-with-hygreen-energy-to-integrate-solid-oxide-stack-technology-into-its-electrolyser-portfolio-for-global-markets/",
+          "role": "primary",
+          "note": "Elcogen官方公告，核对协议形式、合作方、技术范围、两年目标和潜在商业安排；页面仅显示日期，无具体时分。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Serenity Power",
+      "title": "Serenity Power以100W燃料灵活SOFC切入远程工业供电，已获欧洲付费试点并启动500万美元种子轮",
+      "original_title": "Serenity Power brings fuel-cell technology closer to the field",
+      "original_language": "en",
+      "published": "2026-10-21",
+      "author_or_org": "Innovate Calgary",
+      "source": "Innovate Calgary",
+      "source_url": "https://innovatecalgary.com/news/serenity-power-brings-fuel-cell-technology-closer-to-the-field/",
+      "why_relevant": "近90天早期竞品基准：公司以小功率燃料灵活SOFC和远程工业场景切入，已进入原型、付费试点和下一轮融资阶段。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Serenity Power先以100W SOFC进入SCADA与远程仪表供电，再规划100kW以上系统，商业化仍早期但已出现付费试点和制造融资需求。",
+        "key_facts": [
+          {
+            "label": "首个产品目标",
+            "value": "100W发电机，用于现场SCADA和仪表供电"
+          },
+          {
+            "label": "后续规模路线",
+            "value": "计划开发100kW及以上系统"
+          },
+          {
+            "label": "技术路线",
+            "value": "面向远程场景的燃料灵活固体氧化物燃料电池"
+          },
+          {
+            "label": "融资进展",
+            "value": "约110万美元pre-seed；已启动500万美元种子轮"
+          },
+          {
+            "label": "商业验证",
+            "value": "已获得一项欧洲客户付费试点"
+          },
+          {
+            "label": "研发状态",
+            "value": "已制造首批电池堆和原型，正在开发实验室原型及试点用封装机组"
+          }
+        ],
+        "what_happened": "Innovate Calgary披露Serenity Power正在利用其孵化与实验设施开发紧凑型SOFC发电机。公司选择从100W远程监测和仪表负载切入，已获得欧洲付费试点，并计划通过新一轮融资支持制造、供应链、更大系统及下一代电池开发。",
+        "why_it_matters": "与数据中心和公用事业级SOFC不同，该公司选择柴油机难以经济覆盖的远程小功率负载作为首个市场，以较小原型缩短现场验证和收入形成周期。若付费试点成功，其燃料灵活、无需外置水源和简化燃料处理的定位可能形成轻量化分布式SOFC细分路线。",
+        "industry_significance": "该案例说明SOFC商业化并非只有百千瓦至吉瓦级集中部署，也可能从高价值、低功率、离网工业负载切入。但公司尚未披露效率、启动时间、寿命、排放、成本或付费试点的现场数据，100kW以上路线仍属于规划，不能视为已完成规模放大。",
+        "competitive_context": "Serenity Power目前属于原型和早期试点阶段，与Bloom、Ceres合作伙伴或Doosan等成熟厂商不在同一交付规模。其差异化方向是燃料灵活、紧凑和远程工业场景，竞争关键将是启动速度、积碳耐受、维护周期及小规模制造成本。",
+        "follow_up": [
+          "追踪欧洲付费试点的客户类型、部署时间、燃料、输出功率和验收结果",
+          "核对100W封装机组的效率、启动时间、寿命、排放和维护周期",
+          "关注500万美元种子轮是否完成以及新增制造和供应链合作方",
+          "验证从100W向1kW、100kW以上放大时的电堆架构和热管理方案"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Serenity Power以100W远程工业负载作为SOFC商业化入口，并已获得欧洲付费试点；100kW以上系统仍是规划，需等待现场性能和融资落地。</p>",
+      "source_map": [
+        {
+          "url": "https://innovatecalgary.com/news/serenity-power-brings-fuel-cell-technology-closer-to-the-field/",
+          "role": "primary_program_source",
+          "note": "Innovate Calgary官方项目报道，核对产品目标、原型进度、付费试点、融资和规模路线。"
+        },
+        {
+          "url": "https://www.serenitypower.ca/",
+          "role": "company_corroboration",
+          "note": "公司官网用于核对SOFC定位及公司公开里程碑；不以其未披露内容补充硬数据。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
