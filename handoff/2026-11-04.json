@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-04",
+  "summary": "今日收录2项高价值情报：Bloom Energy与California Resources Corporation/Carbon TerraVault签署非约束性MoU，评估在加州开发1 GW以上SOFC发电并配套碳捕集封存，潜在捕集与永久封存规模最高约300万吨CO₂/年，目标客户包括数据中心、公用事业和工业用户；ACS Applied Materials & Interfaces于2026-11-03发布低温可逆SOC氧电极研究，500°C下单电池峰值功率密度0.6 W/cm²、电解电流密度0.44 A/cm²（1.3 V）。巡检不完整：三环集团官网新闻列表未能直接完整枚举，已用官网公开索引及公告索引补查；壹石通官网新闻页不可访问，已用上交所公告页补查。其余固定信源已完成枚举与正文筛选，未发现窗口内需收录的新增。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy / California Resources Corporation / Carbon TerraVault",
+      "title": "Bloom与CRC评估加州1 GW以上SOFC+CCS项目，覆盖数据中心、表前及表后供电",
+      "original_title": "California Resources Corporation Announces Strategic Collaboration with Bloom Energy to Advance Decarbonized Power Across California",
+      "original_language": "en",
+      "published": "2026-11-02 16:30 ET（官方页面显示；折算北京时间2026-11-03 05:30，作为近90天重要基准资料收录）",
+      "author_or_org": "California Resources Corporation",
+      "source": "California Resources Corporation Investor Relations",
+      "source_url": "https://investors.crc.com/news-releases/news-release-details/california-resources-corporation-announces-strategic",
+      "why_relevant": "把Bloom SOFC与加州碳运输及永久封存资源组合到1 GW以上潜在项目池，直接指向数据中心和公用事业级现场/并网供电。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "Bloom与CRC/Carbon TerraVault拟评估1 GW以上SOFC发电并配套CCS，潜在捕集封存最高约300万吨CO₂/年，但目前仅为非约束性MoU，尚无确定项目、订单或最终投资决定。",
+        "key_facts": [
+          {
+            "label": "潜在规模",
+            "value": "1 GW或以上SOFC发电项目组合"
+          },
+          {
+            "label": "碳管理规模",
+            "value": "最高约300万吨CO₂/年可供捕集与永久封存"
+          },
+          {
+            "label": "区域",
+            "value": "美国加利福尼亚州，重点评估中部和北部地区"
+          },
+          {
+            "label": "项目形态",
+            "value": "表前（FTM）与表后（BTM）项目"
+          },
+          {
+            "label": "目标客户",
+            "value": "公用事业、社区选择聚合商、市政机构、数据中心及其他工业用户"
+          },
+          {
+            "label": "技术组合",
+            "value": "Bloom固体氧化物燃料电池+第三方碳捕集技术+Carbon TerraVault CO₂运输和永久封存"
+          },
+          {
+            "label": "协议状态",
+            "value": "非约束性MoU；需正式协议、最终投资决定、EPA Class VI许可及其他监管批准"
+          }
+        ],
+        "what_happened": "CRC及其碳管理业务Carbon TerraVault与Bloom Energy签署MoU，计划共同识别和推进加州1 GW以上SOFC发电与CCS项目。合作方拟利用Bloom燃料电池较高浓度的CO₂尾气、CTV的运输和永久封存能力，以及CRC的土地和项目管理资源，开发表前和表后供电机会。",
+        "why_it_matters": "这把Bloom的模块化现场发电从单一数据中心或企业客户部署，扩展为与区域碳基础设施绑定的GW级项目开发路径。对竞品监测而言，关键不只是容量目标，还包括其通过CCS降低天然气SOFC碳排放争议、拓展加州许可与大型客户市场的尝试。",
+        "industry_significance": "若项目最终落地，SOFC可在高可靠现场供电和电网侧稳定电源之间形成更大规模的项目组合，并以集中式CO₂运输和封存改善生命周期碳表现。但公开来源没有给出单个项目容量、效率、捕集率、成本、电价、开工或投运日期，不能据此判断经济性或商业可执行性。",
+        "competitive_context": "Bloom强调非燃烧SOFC尾气中CO₂浓度较高，有利于降低捕集复杂度；CRC/CTV则提供加州本地储层、运输和许可开发能力。该组合与仅提供燃料电池设备的模式不同，但竞争优势仍取决于Class VI许可、捕集系统集成、甲烷上游排放和长期封存责任。",
+        "follow_up": [
+          "追踪是否形成具有容量、价格、地点和时间表约束的正式开发或采购协议",
+          "核对首批FTM/BTM项目的单体容量、数据中心客户、并网方式及土地位置",
+          "追踪EPA Class VI许可、环境审查和加州空气质量许可进展",
+          "核对实际CO₂捕集率、净电效率、辅助负荷、LCOE及碳强度",
+          "确认Bloom设备制造排期和CRC/CTV运输、注入与长期监测责任"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Bloom与CRC/Carbon TerraVault正在构建1 GW以上SOFC+CCS潜在项目池，但当前仅为非约束性MoU，不能视为已签订单或已投资项目。</p>",
+      "source_map": [
+        {
+          "url": "https://investors.crc.com/news-releases/news-release-details/california-resources-corporation-announces-strategic",
+          "role": "primary",
+          "note": "CRC官方公告，核对协议形式、规模、区域、项目形态、潜在CO₂规模、客户类型和前置条件。"
+        },
+        {
+          "url": "https://news.crc.com/news-releases/news-release-details/carbon-terravault-provides-third-quarter-2026-update",
+          "role": "corroborating",
+          "note": "Carbon TerraVault官方季度更新，交叉核对1 GW以上SOFC+CCS合作及项目仍受许可和开发条件约束。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "西安交通大学 / Northwestern University",
+      "title": "表面构建SMTF–Co₃O₄氧电极在500°C实现0.6 W/cm²发电与0.44 A/cm²电解性能",
+      "original_title": "In-Situ Removal of Sr Segregation via Surface Construction to Engineer Highly Active Oxygen Electrode for Low-Temperature Solid Oxide Electrochemical Cells Operating below 500 °C",
+      "original_language": "en",
+      "published": "2026-11-03（来源仅标注日期）",
+      "author_or_org": "Jing-Hui Zhang; Dong-Chu Lu; Yuan Gao; Cheng-Xin Li; Scott A. Barnett; Shan-Lin Zhang",
+      "source": "ACS Applied Materials & Interfaces",
+      "source_url": "https://doi.org/10.1021/acsami.6c15027",
+      "why_relevant": "给出面向500°C以下可逆SOC的氧电极机制与双模式硬指标，为低温化、Sr偏析抑制和核心电极材料筛选提供基准。",
+      "archive_status": "pending_github_action",
+      "ai_analysis": {
+        "one_line": "SMTF–Co₃O₄表面构建通过原位消耗SrO并形成异质界面，在500°C单电池中达到0.6 W/cm²峰值功率密度和0.44 A/cm²电解电流密度（1.3 V），但长期耐久和工程放大数据尚未披露。",
+        "key_facts": [
+          {
+            "label": "材料体系",
+            "value": "Sr(Mg,Ti,Fe)O₃−δ（SMTF）表面负载Co₃O₄"
+          },
+          {
+            "label": "作用机制",
+            "value": "Co₃O₄与表面偏析SrO原位反应，形成SrCoO₃及Co₃O₄/SrCoO₃/SMTF异质界面"
+          },
+          {
+            "label": "极化电阻",
+            "value": "450°C时0.56 Ω·cm²"
+          },
+          {
+            "label": "反应活化能",
+            "value": "约0.56 eV"
+          },
+          {
+            "label": "电解质",
+            "value": "约3 μm钪稳定氧化锆（ScSZ）薄层"
+          },
+          {
+            "label": "SOFC性能",
+            "value": "500°C峰值功率密度0.6 W/cm²"
+          },
+          {
+            "label": "SOEC性能",
+            "value": "500°C、1.3 V时电解电流密度0.44 A/cm²"
+          },
+          {
+            "label": "相对提升",
+            "value": "450°C时相对未表面构建电极的单电池性能提高5–8倍"
+          }
+        ],
+        "what_happened": "研究团队设计SMTF–Co₃O₄表面构建氧电极，利用Co₃O₄与Sr偏析物反应，在电极表面形成多相异质界面并增强氧吸附。论文报告了450°C的极化电阻和500°C下燃料电池、电解两种模式的单电池性能。",
+        "why_it_matters": "Sr表面偏析会降低钙钛矿氧电极活性，是SOC降温与双向运行的常见瓶颈。该工作不是简单阻止Sr迁移，而是原位转化偏析物并构建活性界面，为低温SOFC/SOEC氧电极设计提供可比较的材料和性能基准。",
+        "industry_significance": "500°C附近运行有望降低密封、互连体和热循环约束，并拓宽BOP材料选择；但公开摘要未给出耐久时长、循环次数、大面积电池或堆级数据，因此尚不能推断工程寿命、量产一致性或系统效率。",
+        "competitive_context": "该路线把Sr偏析从单纯失效因素转化为界面构建反应物，与通过掺杂抑制偏析的路线形成不同策略。其竞争力取决于Co₃O₄涂层工艺均匀性、热化学稳定性、与现有电解质/电极体系兼容性以及长期双向循环表现。",
+        "follow_up": [
+          "获取论文全文核对稳定性测试时长、气氛、燃料组成和面积归一化方法",
+          "跟踪500°C以下多次SOFC/SOEC切换及热循环后的极化增长",
+          "核对Co和Sr相关相在长期运行中的迁移、粗化或二次反应",
+          "关注从小面积单电池到大面积电池和电堆的涂层一致性及制造成本",
+          "与LSCF、LSM及其他低温氧电极在同温度和同电解质条件下比较"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>SMTF–Co₃O₄电极在500°C给出较强双向SOC性能，但目前证据仍是材料与单电池层面，不能外推为堆级寿命或系统效率。</p>",
+      "source_map": [
+        {
+          "url": "https://doi.org/10.1021/acsami.6c15027",
+          "role": "primary",
+          "note": "论文DOI入口；核对题名、作者、发布日期、材料机制及摘要披露的硬指标。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
