@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-05",
+  "summary": "今日收录2条高价值情报：Ramaco在新发布的2026年第三季度电话会文字稿中披露正就Brook项目钪产品与SOFC市场推进承购讨论，但未披露交易对手、数量、价格或约束性协议；近90天技术基准补充一项开放获取研究，混合离子导体分层SOEC在100 cm²单电池上实现最高120 A/200 W，并在1.0 A/cm²下稳定运行超过1000小时。固定信源及过去24小时全网增量检索未发现其他达到收录阈值的新增。",
+  "items": [
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "Ramaco Resources",
+      "title": "Ramaco披露正与SOFC市场推进Brook钪产品承购讨论",
+      "original_title": "Ramaco (METC) Q3 2026 Earnings Call Transcript",
+      "original_language": "en",
+      "published": "2026-11-04T11:12:00-05:00",
+      "author_or_org": "Ramaco Resources管理层；Motley Fool Transcribing整理",
+      "source": "The Motley Fool财报电话会文字稿（并以Ramaco官方活动页、SEC技术报告交叉核对）",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/ramaco-metc-q3-2026-earnings-call-transcript/",
+      "why_relevant": "钪稳定氧化锆是SOFC/SOEC电解质的重要材料；该披露把美国本土钪资源项目与SOFC承购需求直接连接，但仍处早期商务讨论阶段。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Ramaco首次在本季电话会中明确表示正与SOFC市场推进钪承购讨论，显示北美SOFC扩产正在向上游Sc₂O₃供应发出需求信号，但尚无可执行订单。",
+        "key_facts": [
+          {
+            "label": "商务状态",
+            "value": "正在推进面向SOFC市场的钪产品承购讨论；未披露对手方、数量、价格或约束性协议"
+          },
+          {
+            "label": "项目",
+            "value": "美国怀俄明州Brook Mine关键矿产项目，仍属勘探/开发阶段"
+          },
+          {
+            "label": "工艺验证",
+            "value": "管理层称第三方碳氯化测试对钪、镓、锗的综合平均回收率为97%"
+          },
+          {
+            "label": "下一里程碑",
+            "value": "试验工厂预计2027年下半年完成；Hatch预可研预计2027年启动并在年内完成"
+          },
+          {
+            "label": "2027年资本开支",
+            "value": "Brook项目到炼厂最终投资决策前的资本开支目标不超过约2500万美元"
+          }
+        ],
+        "what_happened": "Ramaco在第三季度业绩电话会上更新Brook关键矿产项目商业化进展。管理层称钪业务采取两条路径：一条面向SOFC市场推进承购讨论，另一条推进铝钪/钛钪合金应用。公司同时披露碳氯化流程第三方测试结果、试验工厂与预可研时间表。新发布文字稿本身位于本次窗口内；电话会发生于美国东部时间11月3日16:30。",
+        "why_it_matters": "SOFC用ScSZ电解质对高纯钪原料的可得性和价格敏感。上游资源方主动寻求SOFC承购，表明其已把固体氧化物电池视为独立需求通道；对竞品监测而言，后续对手方、纯度规格和定价将直接影响电堆材料成本与供应安全。",
+        "industry_significance": "若Brook项目最终形成可规模化、合格的美国本土Sc₂O₃供应，可能降低北美SOFC厂商对进口钪的依赖并为扩产提供第二来源。但目前项目尚未完成试验工厂、预可研或炼厂最终投资决策，且没有已披露的约束性SOFC承购协议，因此不能据此判断供应已落地。",
+        "competitive_context": "Ramaco 2026年7月提交SEC的Brook技术报告称，按公司内部估算，Bloom Energy是全球最大的钪氧化物消费方，并把SOFC列为钪的三大需求领域之一；该估算并非Bloom披露或独立市场统计。本次电话会没有点名任何SOFC客户，不能把承购讨论直接归因于Bloom。",
+        "follow_up": [
+          "追踪是否披露SOFC承购对手方、意向书或约束性协议及对应年采购量",
+          "核对Brook试验工厂在2027年下半年是否按期完成，以及预可研的产品纯度、产能和成本假设",
+          "关注SOFC客户对Sc₂O₃纯度、粒径和ScSZ配方的资格认证进展",
+          "关注炼厂最终投资决策、融资结构与商业投产时间"
+        ]
+      },
+      "analysis_zh_html": "<p>Ramaco在第三季度电话会中明确表示正与SOFC市场推进Brook钪产品承购讨论。该信号说明固体氧化物电池需求已进入上游资源项目的商业化路径，但公司尚未披露客户、数量、价格或约束性条款，且试验工厂预计到2027年下半年才完成。</p>",
+      "source_map": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/ramaco-metc-q3-2026-earnings-call-transcript/",
+          "role": "fresh_primary_evidence",
+          "note": "核对电话会文字稿中的SOFC承购讨论、回收率、试验工厂及资本开支表述；未复制完整正文"
+        },
+        {
+          "url": "https://ramacoresources.com/investors/investor-events/",
+          "role": "official_event_metadata",
+          "note": "核对Q3 2026电话会日期与公司官方活动身份"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm",
+          "role": "official_context",
+          "note": "核对Brook项目阶段、ScSZ/SOFC用途及Ramaco自身的市场估算；相关估算按公司口径标注"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "南京大学 / EPFL",
+      "title": "混合分层SOEC兼顾机械强度与CO₂电解性能，并放大至100 cm²",
+      "original_title": "Hybrid Solid Oxide Cell Enables Efficient and Robust High-Temperature CO2 Electrolysis",
+      "original_language": "en",
+      "published": "2026-10-23",
+      "author_or_org": "Wenchao Ma; Jiaming Tian; Jiyuan Wang; Xile Hu",
+      "source": "Journal of the American Chemical Society；EPFL Infoscience",
+      "source_url": "https://infoscience.epfl.ch/entities/publication/69026a2c-a491-4edc-b493-5948d42a39a5",
+      "why_relevant": "研究用功能分层的氧离子导体架构缓解CO₂-SOEC机械强度与活性之间的权衡，并给出100 cm²放大与1000小时耐久数据，具有电池结构和材料路线参考价值。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "该研究把ScSZ结构支撑、SDC电极/缓冲层与ScCeSZ电解质分工组合，在100 cm²单电池上实现最高120 A/200 W，并在1.0 A/cm²下运行超过1000小时。",
+        "key_facts": [
+          {
+            "label": "论文时间",
+            "value": "2026年10月23日在线发表；2026年11月4日刊期"
+          },
+          {
+            "label": "结构",
+            "value": "Ni-ScSZ支撑 / Ni-SDC阴极 / SDC缓冲 / ScCeSZ电解质 / SDC缓冲 / LSCF-SDC阳极"
+          },
+          {
+            "label": "机械强度",
+            "value": "1×2 cm²样品断裂载荷7.3 N；摘要表述为>7 N"
+          },
+          {
+            "label": "CO₂电解性能",
+            "value": "在1.3 V下，800/700/600°C电流密度分别为2.5/1.1/0.36 A·cm⁻²"
+          },
+          {
+            "label": "耐久性",
+            "value": "1.0 A·cm⁻²下稳定运行超过1000小时；长期电压衰减率0.18 mV·h⁻¹"
+          },
+          {
+            "label": "放大验证",
+            "value": "单电池面积100 cm²，最高总电流120 A、功率200 W"
+          }
+        ],
+        "what_happened": "南京大学与EPFL团队提出混合结构阴极支撑固体氧化物电解池，把承力、离子传导和电催化分配给不同氧化物层。研究报告小面积样品的力学和电化学对比、1000小时CO₂电解耐久测试，并展示100 cm²单电池放大。论文在线发表时间早于本次核心窗口，作为近90天重要技术基准补充。",
+        "why_it_matters": "商业SOEC必须同时满足薄电解质高活性、支撑体机械可靠性和大面积制造。该工作不仅给出材料层面的性能提升，还跨到100 cm²尺度和千小时运行，因而比仅有纽扣电池峰值性能的数据更接近工程验证问题。",
+        "industry_significance": "功能分层架构为ScSZ、SDC、ScCeSZ等成熟材料的组合优化提供路线，可能降低依赖单一材料同时满足强度和传导性的难度。论文也显示100 cm²放大后阳极氧析出极化阻力上升，说明气体管理仍是继续放大和堆叠前的关键瓶颈；当前结果不能等同于电堆或系统级商业寿命。",
+        "competitive_context": "相较论文列举的传统电解质支撑或单一阴极支撑结构，该混合结构在600–800°C的CO₂转CO活性提高约1.5–3.0倍，同时保持更高断裂载荷。比较来自论文自身的实验与文献基准，尚缺独立复现及堆级对照。",
+        "follow_up": [
+          "追踪100 cm²单电池在更长时长、热循环和高转化率条件下的退化数据",
+          "关注阳极侧气体管理优化能否降低大面积电池的氧析出极化",
+          "核对该架构向多电池电堆扩展后的密封、接触电阻和均流表现",
+          "跟踪论文所涉欧洲专利申请的公开文本与权利要求范围"
+        ]
+      },
+      "analysis_zh_html": "<p>研究通过ScSZ、SDC和ScCeSZ的功能分层，兼顾SOEC的机械强度与CO₂电解活性，并将单电池放大到100 cm²。数据具有工程参考价值，但仍是单电池层级，且大面积测试已暴露阳极气体传质瓶颈。</p>",
+      "source_map": [
+        {
+          "url": "https://infoscience.epfl.ch/entities/publication/69026a2c-a491-4edc-b493-5948d42a39a5",
+          "role": "institutional_repository",
+          "note": "核对作者、在线发表日期、开放获取状态、摘要和公开PDF元数据"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.6c15391",
+          "role": "publisher_record",
+          "note": "核对刊期、材料架构、性能、耐久和放大数据；开放获取CC BY"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c15391",
+          "filename": "Ma_et_al_2026_Hybrid_SOEC_CO2_Electrolysis.pdf",
+          "description": "开放获取论文PDF（CC BY）"
+        }
+      ]
+    }
+  ]
+}
