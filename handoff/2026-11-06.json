@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-06",
+  "summary": "今日收录3条高价值情报：NTT DATA与Bloom Energy达成全球多项目900 MW现场燃料电池供电协议，Google将Bloom 702 MW燃料电池与CCS纳入怀俄明州首个数据中心项目，Hadean Energy获ARENA支持建设管式SOEC钢铁用氢试点。巡检不完整：潍柴11月5日仓储招标正文连续读取失败，三环集团官网动态页和索福人新闻列表未能完整展开，壹石通官网不可访问；已分别以潍柴官方索引、公开索引和上交所公告补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy / NTT DATA",
+      "title": "NTT DATA与Bloom Energy达成900 MW全球数据中心现场供电协议",
+      "original_title": "NTT DATA Announces Agreement with Bloom Energy for 900 MW of Onsite Power Generation Across Multiple Data Center Projects",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "Bloom Energy / NTT DATA",
+      "source": "Bloom Energy Newsroom",
+      "source_url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+      "why_relevant": "900 MW跨多个全球数据中心项目的现场燃料电池主电源协议，是Bloom迄今最大的国际项目，并把首批发货节点明确到2027年。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Bloom获得NTT DATA全球数据中心组合900 MW现场主电源协议，首批设备计划2027年发货，国际数据中心订单规模出现显著跃升。",
+        "key_facts": [
+          {"label": "协议规模", "value": "900 MW"},
+          {"label": "应用场景", "value": "全球多个数据中心项目的现场主电源"},
+          {"label": "首批发货", "value": "2027年"},
+          {"label": "项目定位", "value": "Bloom Energy迄今最大的国际项目"},
+          {"label": "扩展方向", "value": "双方表示拟扩展至NTT DATA全球数据中心组合并达到吉瓦级"}
+        ],
+        "what_happened": "NTT DATA与Bloom Energy宣布协议，将Bloom燃料电池用于全球多个数据中心项目，部署总规模为900 MW。公开信息称其作为主电源使用，首批设备计划于2027年发货；模块化系统将随数据中心建设分阶段扩展。",
+        "why_it_matters": "这项协议同时给出客户、总规模、应用形态和发货节点，是评估Bloom国际数据中心业务转化、制造交付压力和全球服务能力的重要可验证基准。",
+        "industry_significance": "若按计划执行，900 MW将强化燃料电池作为电网受限市场数据中心主电源的商业路径，并提高大型数据中心运营商对现场分布式供电的接受度。公告中的规模、扩展和发货安排属于前瞻性表述，不能等同于已投运容量。",
+        "competitive_context": "相较单站示范项目，本协议覆盖NTT DATA全球多个项目并以组合级扩展为目标，竞争焦点由单一设备性能进一步转向量产交付、跨地区许可、燃料供应和长期运维能力。",
+        "follow_up": [
+          "核对900 MW是否形成可披露的确定订单、收入确认或长期服务合同",
+          "跟踪首批项目地点、分期容量、燃料类型和并网/许可节点",
+          "跟踪Bloom 2027年前后的产能扩张、交付节奏与单位经济性",
+          "跟踪NTT DATA是否披露电力采购结构、排放方案和现场主电源可用率要求"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Bloom获得NTT DATA全球多项目900 MW现场主电源协议，首批设备计划2027年发货。该协议显著抬高了国际数据中心燃料电池项目的规模基准，但公开数字仍属于前瞻性部署安排，不能视为已投运容量。</p>",
+      "source_map": [
+        {
+          "type": "primary",
+          "name": "Bloom Energy与NTT DATA联合公告",
+          "url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+          "verified": true,
+          "notes": "已核对正文中的900 MW、全球多个项目、主电源、2027年首批发货及最大国际项目表述；页面仅显示日期，时间精度为日。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Google / Bloom Energy / American Electric Power",
+      "title": "Google怀俄明州数据中心采用702 MW Bloom燃料电池并配套CCS",
+      "original_title": "Investing in Wyoming’s infrastructure, energy and workforce",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "Steve Walter, Google",
+      "source": "Google Blog",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "why_relevant": "Google正式把Bloom 702 MW燃料电池与CCS方案纳入其170亿美元怀俄明州首个数据中心投资，补充了终端客户、数据中心场景与碳管理路径。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Google确认其怀俄明州首个数据中心将配置702 MW天然气燃料的Bloom燃料电池并配套CCS，项目计划由AEP投资并在2028年底前全面投运。",
+        "key_facts": [
+          {"label": "燃料电池规模", "value": "702 MW"},
+          {"label": "数据中心投资", "value": "Google在怀俄明州长期投资170亿美元"},
+          {"label": "燃料与设备", "value": "天然气；Bloom Energy美国制造燃料电池"},
+          {"label": "商业结构", "value": "AEP披露约40亿美元投资、20年PPA；项目公司由AEP持股92%、Basalt持股8%"},
+          {"label": "进度", "value": "AEP计划2026年开工，2028年底前全面投运"},
+          {"label": "碳管理", "value": "计划将大部分碳排放捕集并永久封存于Tallgrass Eastern Wyoming Sequestration Hub"}
+        ],
+        "what_happened": "Google宣布在怀俄明州建设首个数据中心，并确认与AEP签约配置702 MW商业规模燃料电池及CCS。Google称燃料电池由Bloom Energy提供、以天然气为燃料；AEP此前已披露项目投资、20年PPA、股权结构和计划投运时间。",
+        "why_it_matters": "Google的终端客户确认把此前公用事业侧公布的702 MW项目与具体数据中心、CCS和水资源方案连接起来，使项目需求来源、商业合同和建设节点更加清晰。",
+        "industry_significance": "项目把大规模SOFC数据中心供电与地质封存组合，若按期投运，将成为验证天然气SOFC加CCS在超大规模数据中心中可融资性、建设周期和排放表现的重要案例。当前仍是计划项目，CCS捕集比例、全生命周期排放和实际可用率尚未披露。",
+        "competitive_context": "该项目采用公用事业投资、长期PPA和专门项目公司结构，与客户直接采购设备不同，显示Bloom可通过电力服务合同进入超大规模数据中心。竞争评估应同时比较燃料电池、燃气轮机、储能与电网扩容在交付速度、资本成本和碳约束下的组合表现。",
+        "follow_up": [
+          "跟踪AEP监管审批、PPA生效条件和2026年开工状态",
+          "跟踪702 MW分期投运计划、Bloom设备订单确认与制造交付",
+          "核对CCS捕集率、压缩运输能耗、封存许可和监测责任",
+          "跟踪项目可用率、天然气成本、用水与单位电力排放数据"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Google确认怀俄明州数据中心将采用702 MW Bloom燃料电池并配套CCS。AEP披露的约40亿美元投资、20年PPA和2028年底全面投运目标，为项目商业化路径提供了可跟踪节点；目前仍属计划项目。</p>",
+      "source_map": [
+        {
+          "type": "primary",
+          "name": "Google怀俄明州数据中心公告",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "verified": true,
+          "notes": "已核对170亿美元、702 MW、Bloom设备、天然气燃料、CCS、空气冷却及合作方；页面仅显示日期，时间精度为日。"
+        },
+        {
+          "type": "primary_supporting",
+          "name": "AEP项目公告",
+          "url": "https://www.aep.com/news/stories/view/12314/",
+          "verified": true,
+          "notes": "已核对约40亿美元投资、20年PPA、项目公司股权、2026年开工及2028年底前全面投运计划。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Hadean Energy / CSIRO / BOC",
+      "title": "Hadean获1500万澳元支持建设管式SOEC钢铁用氢试点",
+      "original_title": "Australian hydrogen technology backed for steelmaking pilot",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "Australian Renewable Energy Agency (ARENA)",
+      "source": "ARENA",
+      "source_url": "https://arena.gov.au/news/australian-hydrogen-technology-backed-for-steelmaking-pilot/",
+      "why_relevant": "该项目把CSIRO衍生的管式SOEC推进到钢铁工业现场，披露了3000万澳元总投资、最高7 kg/h产氢量和退火工序约85%用氢覆盖目标。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Hadean将以3000万澳元项目在维多利亚州建设管式SOEC工业试点，最高产氢7 kg/h并拟覆盖钢铁退火工序约85%的用氢需求。",
+        "key_facts": [
+          {"label": "ARENA资助", "value": "1500万澳元"},
+          {"label": "项目总额", "value": "3000万澳元"},
+          {"label": "试点地点", "value": "澳大利亚维多利亚州BOC Hastings站点"},
+          {"label": "产氢能力", "value": "最高7 kg/h"},
+          {"label": "应用场景", "value": "向钢铁制造退火工序供应约85%的用氢"},
+          {"label": "技术路线", "value": "CSIRO历时8年开发的管式固体氧化物电解技术，利用工业余热"},
+          {"label": "效率主张", "value": "Hadean估计用电量可比常规电解槽低约30%"}
+        ],
+        "what_happened": "ARENA宣布向Hadean Energy提供1500万澳元，用于在BOC位于维多利亚州Hastings的站点建设并运行3000万澳元的SOEC制氢试点。项目拟利用工业余热，最高产氢7 kg/h，并向邻近钢铁制造工序供氢；部署仍取决于最终安排和审批。",
+        "why_it_matters": "项目从既有技术验证转向连续工业场景，首次给出工业试点资金、产氢量和终端用氢覆盖比例，可用于跟踪管式SOEC的工程化、耐久性、热集成和商业准备度。",
+        "industry_significance": "若Hadean的低电耗主张在工业现场得到验证，余热耦合的SOEC可能改善高温工业制氢经济性，并推动本地制造与供应链形成。但30%节电为企业估算，当前未披露试点实测电耗、堆寿命、规模化成本或投运日期。",
+        "competitive_context": "与平板SOEC路线相比，Hadean强调无铂族金属和简化的管式结构；本次试点的关键不在规模领先，而在真实钢铁退火负荷下验证系统集成、寿命和维护。公开信息不足以判断其成本或耐久性优于其他SOEC厂商。",
+        "follow_up": [
+          "跟踪最终部署批准、开工和试运行日期",
+          "获取实测kWh/kg-H2、余热输入边界、产氢纯度和可用率",
+          "跟踪电堆衰减、计划维护周期和累计运行小时",
+          "核对从7 kg/h试点向MW级商业系统放大的设备结构、制造产能和资本成本"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Hadean获得ARENA 1500万澳元资助，在维多利亚州建设最高7 kg/h的管式SOEC钢铁用氢试点。项目将验证余热耦合和工业负荷下的系统表现，但30%节电仍是企业估算，部署也取决于最终安排和审批。</p>",
+      "source_map": [
+        {
+          "type": "primary",
+          "name": "ARENA项目公告",
+          "url": "https://arena.gov.au/news/australian-hydrogen-technology-backed-for-steelmaking-pilot/",
+          "verified": true,
+          "notes": "已核对资助额、项目总额、地点、最高7 kg/h、约85%退火用氢覆盖、技术来源及部署条件；页面仅显示日期，时间精度为日。"
+        },
+        {
+          "type": "primary_document",
+          "name": "ARENA官方媒体稿PDF",
+          "url": "https://arena.gov.au/assets/2026/11/ARENA-Media-Release_Hadean_05112026_FINAL.pdf",
+          "verified": true,
+          "notes": "已核对两页官方媒体稿，未保存受版权保护的完整正文。"
+        },
+        {
+          "type": "primary_supporting",
+          "name": "澳大利亚政府部长媒体稿",
+          "url": "https://minister.dcceew.gov.au/wilson/media-releases/australian-hydrogen-technology-backed-steelmaking-pilot",
+          "verified": true,
+          "notes": "交叉核对BOC Western Port/Hastings工业场景、资助额及利用工业余热的SOEC路线。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://arena.gov.au/assets/2026/11/ARENA-Media-Release_Hadean_05112026_FINAL.pdf",
+          "filename": "ARENA-Media-Release_Hadean_05112026_FINAL.pdf",
+          "description": "ARENA公开发布的Hadean钢铁用氢试点媒体稿（2页）"
+        }
+      ]
+    }
+  ]
+}
