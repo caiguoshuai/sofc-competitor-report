@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-08",
+  "summary": "核心窗口内未发现未去重的高价值新增；补充2条近90天重要基准：韩国南部发电39.8MW混合燃料电池电站投运，其中Doosan SOFC为9MW；中国政府采购网发布合计4500万元高温电解测试装备招标，覆盖兆瓦级SOEC系统及50kW/多堆测试。巡检不完整：三环集团官网动态页、宁波索福人新闻列表、壹石通官网无法完整展开，已用官方公开索引或交易所索引补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Doosan Fuel Cell / Korea Southern Power / Hi-Changwon Fuel Cell",
+      "title": "韩国39.8MW国产燃料电池商业化园区投运，其中Doosan SOFC为9MW",
+      "original_title": "한국남부발전, ‘국산 연료전지 100% 상용화단지’ 하이창원퓨얼셀 준공",
+      "original_language": "ko",
+      "published": "2026-11-04",
+      "author_or_org": "한국남부발전（Korea Southern Power）",
+      "source": "Korea Southern Power 官方新闻",
+      "source_url": "https://www.kospo.co.kr/bbs/kospo/95/113322/artclView.do",
+      "why_relevant": "Doosan 300kW级SOFC由示范/出口走向9MW商业运行，是其本土规模化参考项目的重要节点。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Doosan 30套300kW SOFC（合计9MW）随Hi-Changwon 39.8MW混合燃料电池园区进入商业运行，形成其首个明确的大型本土SOFC商业化参考。",
+        "key_facts": [
+          {
+            "label": "项目总规模",
+            "value": "39.8MW"
+          },
+          {
+            "label": "SOFC规模",
+            "value": "9MW；30套Doosan PureCell E300，每套300kW"
+          },
+          {
+            "label": "PAFC规模",
+            "value": "30.8MW；70套，每套440kW"
+          },
+          {
+            "label": "年均发电量",
+            "value": "约305GWh（整座混合技术电站口径）"
+          },
+          {
+            "label": "地点",
+            "value": "韩国庆尚南道昌原市"
+          },
+          {
+            "label": "项目状态",
+            "value": "已竣工并开始商业运行"
+          },
+          {
+            "label": "参与方",
+            "value": "Korea Southern Power、Doosan Fuel Cell、Doosan Enerbility等"
+          }
+        ],
+        "what_happened": "Korea Southern Power宣布Hi-Changwon Fuel Cell项目竣工。项目把PAFC与SOFC组合为39.8MW电站；官方称国产SOFC示范产品首次实现商业化并无事故进入商业运行。配套公开资料显示，SOFC部分由30套300kW Doosan PureCell E300构成，共9MW。",
+        "why_it_matters": "这使Doosan在韩国本土获得一个可持续观察的兆瓦级SOFC商业运行样本，监测重点可从设备交付转向可用率、退化、检修和全寿命服务表现。",
+        "industry_significance": "项目表明韩国SOFC商业化已从单机或示范部署扩展到与PAFC共同构成大型发电资产。不过官方披露的305GWh为整座混合技术电站口径，不能据此推导SOFC单独的容量因子、效率或发电量。",
+        "competitive_context": "相较于Doosan此前公开的SOFC出口与示范进展，本项目提供了9MW本土商业运行参考。公开完成公告未披露SOFC单独的效率、天然气消耗、可用率、衰减或堆更换周期，暂不宜与其他厂商项目作性能优劣判断。",
+        "follow_up": [
+          "跟踪9MW SOFC部分的独立发电量、可用率、效率和年度容量因子",
+          "跟踪电堆衰减、计划外停机、堆更换周期和长期服务成本",
+          "核对PureCell E300关键部件与Ceres许可技术的本地化边界",
+          "比较PAFC与SOFC部分在同一项目内的运行和维护表现"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Doosan的30套300kW SOFC已在39.8MW混合燃料电池电站中形成9MW商业运行参考。整站305GWh年均发电量不能拆分为SOFC单独表现，后续应重点验证可用率、衰减和堆更换成本。</p>",
+      "source_map": [
+        {
+          "url": "https://www.kospo.co.kr/bbs/kospo/95/113322/artclView.do",
+          "role": "主来源",
+          "verified_facts": "竣工、39.8MW总规模、约305GWh年均发电量、商业运行状态、参与方和国产SOFC首次商业化表述",
+          "archive_note": "由GitHub Actions浏览器归档官方页面"
+        },
+        {
+          "url": "https://hydrogen.or.kr/file/download/5380",
+          "role": "配置补充",
+          "verified_facts": "30套300kW SOFC合计9MW、70套440kW PAFC合计30.8MW，以及PureCell E300系统配置",
+          "archive_note": "公开下载PDF，由GitHub Actions保存原文件"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://hydrogen.or.kr/file/download/5380",
+          "filename": "Doosan-Fuel-Cell-technology-and-business-status.pdf",
+          "description": "Doosan Fuel Cell技术与业务公开演示材料，含Hi-Changwon项目PAFC/SOFC配置"
+        }
+      ]
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "采购单位 zycgr22011902（公开标识）",
+      "title": "4500万元高温电解测试装备招标覆盖兆瓦级SOEC系统、50kW电堆及多堆动态工况",
+      "original_title": "高温电解测试装备公开招标公告",
+      "original_language": "zh-CN",
+      "published": "2026-11-05 20:58",
+      "author_or_org": "中国政府采购网 / 采购单位 zycgr22011902",
+      "source": "中国政府采购网",
+      "source_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261105_27631011.htm",
+      "why_relevant": "招标把兆瓦级SOEC系统、50kW电堆、多堆动态工况、热管理与温度场测量纳入同一测试基础设施，反映国内高温电解系统集成验证能力建设。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "三包预算合计4500万元的官方招标正建设兆瓦级SOEC系统与50kW/多堆测试能力，重点覆盖热冲击、压力波动、可再生能源波动和热管理等工程化问题。",
+        "key_facts": [
+          {
+            "label": "项目编号",
+            "value": "ZGGJ-BJ04-26111915/LZ20260067"
+          },
+          {
+            "label": "预算合计",
+            "value": "4500万元（三个采购包预算2600万元、1000万元、900万元之和）"
+          },
+          {
+            "label": "包1",
+            "value": "兆瓦级高温制氢系统多功能测试台1套；预算2600万元，最高限价2400万元，交付期12个月"
+          },
+          {
+            "label": "包2",
+            "value": "热管理子系统测试台750万元；电解堆温度场系统250万元，工作温度600–1000℃"
+          },
+          {
+            "label": "包3",
+            "value": "50kW电解堆性能测试装置300万元；多堆多工况测试台600万元"
+          },
+          {
+            "label": "目标工况",
+            "value": "温度冲击、压力波动、气源不稳、多区动态、负载变化及风光波动"
+          },
+          {
+            "label": "投标截止",
+            "value": "2026-11-26 09:30"
+          },
+          {
+            "label": "项目状态",
+            "value": "公开招标，尚非中标或建成"
+          }
+        ],
+        "what_happened": "中国政府采购网发布高温电解测试装备公开招标，分三包采购兆瓦级高温制氢系统多功能测试台、热管理与温度场测试系统，以及50kW电解堆和多堆多工况测试装置。公开公告以编码标识采购单位，未披露可据此确认的机构全称。",
+        "why_it_matters": "招标内容直接针对SOEC放大后最难验证的系统级问题：热管理、动态负载、多堆协同、气源与压力波动及高温测量。中标供应商和技术指标将成为识别国内测试装备与SOEC系统集成能力的重要线索。",
+        "industry_significance": "这是一项测试基础设施建设，而不是商业制氢项目或设备订单。其兆瓦级系统测试能力与50kW电堆/多堆测试组合，说明工程验证正在从单堆稳态性能转向大系统、动态工况和可再生能源耦合。",
+        "competitive_context": "公开采购范围覆盖系统、热管理、温度场、单堆和多堆多个层级，可能降低国内SOEC研发单位自建测试链条的门槛；但在中标、验收和对外开放机制披露前，不能判断实际能力、服务对象或对商业化进度的贡献。",
+        "follow_up": [
+          "跟踪三包中标供应商、中标金额和核心技术参数",
+          "跟踪设备交付、安装调试与最终验收时间",
+          "核对兆瓦级测试台的电功率、蒸汽/气体供给、压力与测量精度范围",
+          "确认采购单位全称、所属项目及测试平台是否对产业链开放",
+          "跟踪多堆测试是否形成可复用的动态工况与寿命评价标准"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>三包预算合计4500万元的高温电解测试装备招标，覆盖兆瓦级系统、50kW电堆、多堆动态工况、热管理和600–1000℃温度场测量。它代表测试基础设施建设，不能等同于商业制氢项目或已成交SOEC订单。</p>",
+      "source_map": [
+        {
+          "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261105_27631011.htm",
+          "role": "主来源",
+          "verified_facts": "公告时间、项目编号、三包设备范围与预算、交付期、目标工况和投标截止时间",
+          "archive_note": "由GitHub Actions浏览器归档官方公告；不在handoff复制完整招标正文"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
