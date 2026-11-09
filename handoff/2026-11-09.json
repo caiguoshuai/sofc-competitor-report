@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-09",
+  "summary": "收录3条高价值情报：过去24小时内1条数据中心供电替代路线信号（据Financial Times报道并由Reuters转述，Anthropic拟锁定1.7GW燃气发电机，交易尚未获Reuters独立核实或相关方确认），以及近90天2条技术基准（70片工业SOEC电堆25000小时耐久性、CoFe2O4阴极原位活化降低极化电阻）。固定信源窗口内无可收录的SOFC/SOEC新增；潍柴2个窗口内新建页面经正文核对后排除。巡检不完整：壹石通公司官网两次恢复访问仍分别出现协议重置和超时；Bloom sitemap两次加载超时，无法取得lastmod；Ceres Regulatory News动态列表未展开且恢复访问超时，已用官方栏目及可靠公开索引补查。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Anthropic / OnePWR Solutions",
+      "title": "Anthropic据报锁定1.7GW燃气发电机，数据中心自备电源竞争进一步升温",
+      "original_title": "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports",
+      "original_language": "en",
+      "published": "2026-11-08T12:54:00Z",
+      "author_or_org": "Reuters（转述Financial Times）",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/anthropic-secures-34-billion-generator-deal-ai-data-centers-ft-reports-2026-11-08/",
+      "why_relevant": "该报道显示AI数据中心正在以吉瓦级规模争夺可快速部署的现场发电资源，是SOFC数据中心供电方案需要持续比较的替代路线；但交易目前仍属媒体报道，未获独立核实或双方确认。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "据Financial Times并由Reuters转述，Anthropic已购买1.7GW燃气发电机供应承诺；若交易落实，将形成吉瓦级数据中心现场供电替代基准，但目前尚未获Reuters独立核实或相关方确认。",
+        "key_facts": [
+          {
+            "label": "报道交易金额",
+            "value": "约34亿美元"
+          },
+          {
+            "label": "发电容量",
+            "value": "1.7GW重型燃气发电机供应承诺"
+          },
+          {
+            "label": "交易时间",
+            "value": "报道所称为2026年9月下旬"
+          },
+          {
+            "label": "供应方",
+            "value": "OnePWR Solutions（美国得克萨斯州圣安东尼奥）"
+          },
+          {
+            "label": "核实状态",
+            "value": "Reuters称无法立即独立核实；Anthropic和OnePWR未回应置评请求"
+          }
+        ],
+        "what_happened": "Reuters在北京时间2026年11月8日20:54发布报道称，Financial Times援引知情人士称Anthropic从OnePWR Solutions购买了1.7GW重型燃气发电机的供应承诺，交易还包含安装所需的工程和建设能力；报道同时明确，Anthropic并未收购OnePWR。",
+        "why_it_matters": "AI算力扩张的核心瓶颈正在从服务器采购延伸到电力交付。1.7GW量级若落实，说明大型AI企业可能通过直接锁定燃机设备、工程与建设能力来缩短并网等待时间，这会与SOFC在快速部署、模块化、占地、效率、排放和燃料灵活性上的价值主张形成直接竞争。",
+        "industry_significance": "该事件当前只能作为有明确来源但尚未确认的竞争信号。若后续得到官方确认，它将强化数据中心供电市场对大规模现场燃气发电的需求预期，也意味着SOFC厂商需要用可验证的交付周期、全负荷效率、排放、噪声、用水和维护数据说明差异化，而不能仅以缺电需求作为商业化依据。",
+        "competitive_context": "报道中的技术路线是重型燃气发电机而非SOFC。与燃料电池方案相比，其优势和约束仍取决于具体设备、燃料基础设施、许可及排放要求；现有报道未给出机型、效率、投运地点或建设时间表，因此不能据此作定量优劣判断。",
+        "follow_up": [
+          "核查Anthropic、OnePWR及潜在设备制造商是否发布合同或项目公告",
+          "追踪1.7GW对应的机型、单机容量、部署地点、交付批次和投运时间",
+          "追踪项目的天然气接入、空气许可、碳排放和备用/主电源运行方式",
+          "将其实际交付周期与Bloom等SOFC数据中心项目的交付节奏进行同口径比较"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>据Financial Times并由Reuters转述，Anthropic拟锁定1.7GW燃气发电机供应承诺。该报道尚未获Reuters独立核实或双方确认，应作为数据中心现场供电竞争信号持续跟踪，而非已确认合同。</p>",
+      "source_map": [
+        {
+          "url": "https://www.reuters.com/business/energy/anthropic-secures-34-billion-generator-deal-ai-data-centers-ft-reports-2026-11-08/",
+          "type": "媒体一手转述",
+          "checked": "已读取正文；核对发布时间、金额、容量、供应方及未核实声明",
+          "archive_note": "普通版权网页，仅交接URL、元数据和事实摘要，由GitHub Actions抓取公开页面证据"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "DynElectro / SolydEra / Aalborg University / DTU Energy",
+      "title": "70片工业SOEC电堆运行25000小时，极性反转控制将稳定阶段衰减降至0.05%/千小时",
+      "original_title": "Record stack durability in industrial solid oxide steam electrolysis through operational control",
+      "original_language": "en",
+      "published": "2026-09-24",
+      "author_or_org": "Michael V. Jakob et al.; Nature Communications",
+      "source": "Nature Communications",
+      "source_url": "https://www.nature.com/articles/s41467-026-78001-1",
+      "why_relevant": "该研究以70片工业电堆和25000小时连续运行提供了SOEC耐久性的重要公开基准，并把性能改善与周期性极性反转运行控制相联系。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "研究团队在70片工业SOEC电堆上完成25000小时运行，并报告在调理后约22000小时内维持0.05%/千小时的衰减率，为以运行控制延长SOEC寿命提供了高价值公开基准。",
+        "key_facts": [
+          {
+            "label": "电堆规模",
+            "value": "70片工业SOEC电堆"
+          },
+          {
+            "label": "总运行时间",
+            "value": "25000小时"
+          },
+          {
+            "label": "稳定阶段",
+            "value": "调理后约22000小时"
+          },
+          {
+            "label": "稳定阶段衰减",
+            "value": "0.05%/千小时，约0.65mV/1000小时/单片"
+          },
+          {
+            "label": "控制方法",
+            "value": "在电解与燃料电池模式之间实施周期性极性反转"
+          }
+        ],
+        "what_happened": "Nature Communications发表了DynElectro、SolydEra、Aalborg University和DTU Energy相关团队的工业SOEC电堆耐久性研究。研究使用完整70片电堆连续运行25000小时，并通过在电解与燃料电池模式间周期性切换的运行控制抑制长期性能衰减。",
+        "why_it_matters": "SOEC商业化的核心障碍之一是长周期衰减与由此带来的堆更换成本。该结果不是单片短时实验，而是完整工业电堆的多年级运行数据，可作为评估竞品寿命声明、质保假设和氢气平准化成本模型的重要公开参照。",
+        "industry_significance": "研究表明，寿命提升不一定只依赖材料迭代，运行策略也可能显著改变衰减轨迹。若控制方法能在系统级保持净效率、产氢率和设备复杂度的合理平衡，可能降低堆更换频率并改善SOEC全生命周期经济性；论文结果仍不能直接等同于商业系统寿命或质保年限。",
+        "competitive_context": "与只公布额定功率或短期效率的SOEC资料相比，该研究的价值在于公开了完整电堆、长时运行和衰减率。现有证据仍是单一电堆与特定运行协议，跨电堆重复性、动态工况、系统辅机影响及批量制造一致性需要进一步核对。",
+        "follow_up": [
+          "跟踪同类70片电堆的重复试验数量和跨批次一致性",
+          "核对极性反转周期、能量损失及对系统产氢率的净影响",
+          "追踪DynElectro与SolydEra是否将该控制策略写入商业产品质保或性能保证",
+          "比较该衰减率与其他SOEC厂商在相同电流密度、温度和蒸汽利用率下的长期数据"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>70片工业SOEC电堆完成25000小时运行，调理后稳定阶段报告0.05%/千小时衰减。该结果为运行控制延寿提供了重要基准，但不能直接外推为批量商业系统寿命。</p>",
+      "source_map": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-78001-1",
+          "type": "同行评议原始论文",
+          "checked": "已核对标题、发布日期、电堆规模、运行时长、衰减率和极性反转方法",
+          "archive_note": "记录论文公开页面URL；GitHub Actions按公开可访问状态归档"
+        },
+        {
+          "url": "https://dynelectro.dk/news/soec-stack-durability-record-25000-hours",
+          "type": "项目方官方说明",
+          "checked": "用于交叉核对参与方、25000小时记录及稳定阶段数据",
+          "archive_note": "普通官网页面，仅交接URL和事实摘要"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Pusan National University / Institute of Process Engineering, Chinese Academy of Sciences",
+      "title": "CoFe2O4阴极经原位阴极活化后极化电阻下降75.9%，但长期与整电池验证仍缺失",
+      "original_title": "Reduced polarization resistance of CoFe2O4 cathodes via in-situ cathode activation for solid oxide fuel cells",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "Seohyun Park, Hao Wang, Oi Lun Li; Frontiers in Chemistry",
+      "source": "Frontiers in Chemistry",
+      "source_url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.2007035/full",
+      "why_relevant": "论文给出CoFe2O4尖晶石阴极通过原位电化学活化显著降低极化电阻的定量数据，可作为低成本阴极材料和活化工艺的早期技术基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "CoFe2O4阴极在-100mA/cm²累计180分钟阴极极化后，极化电阻由24.465降至5.885Ω·cm²；结果显示原位活化潜力，但仍停留在三电极实验且未验证长期稳定性。",
+        "key_facts": [
+          {
+            "label": "活化条件",
+            "value": "-100mA/cm²，分5、10、15、30、120分钟步骤，累计180分钟"
+          },
+          {
+            "label": "极化电阻",
+            "value": "24.465降至5.885Ω·cm²，下降75.9%"
+          },
+          {
+            "label": "DRT归一化积分面积",
+            "value": "15分钟后降至23.30%，180分钟后降至3.07%"
+          },
+          {
+            "label": "表观平均表面晶粒尺寸",
+            "value": "1.957降至1.052μm"
+          },
+          {
+            "label": "表面氧组分占比",
+            "value": "13.29%升至36.87%"
+          },
+          {
+            "label": "验证层级",
+            "value": "三电极阴极实验；论文未评估长期稳定性"
+          }
+        ],
+        "what_happened": "研究团队对SOFC用CoFe2O4尖晶石阴极施加分阶段阴极极化，并在每个阶段进行阻抗测试。实验观察到极化电阻、DRT响应、表面晶粒、晶格参数和表面氧环境同步变化，表明电化学活化不仅改变瞬时性能，也改变近表面结构。",
+        "why_it_matters": "阴极氧还原反应损失是中低温SOFC性能的重要约束。若原位活化能在可制造电极和完整电池中稳定复现，可能提供一种不依赖复杂成分设计的性能改善手段，并为尖晶石类低成本阴极材料增加工艺调节空间。",
+        "industry_significance": "现阶段证据支持的是实验室尺度的机理和性能变化，不能直接推导出堆级功率密度、寿命或成本优势。真正的行业价值取决于活化效果在长期运行、热循环、污染物暴露和大面积电池中的保持程度。",
+        "competitive_context": "该研究的亮点是显著的相对降阻和多种表征结果相互印证；局限是初始极化电阻较高、使用三电极结构且没有长期稳定性数据。与成熟钙钛矿阴极或商业电池体系的比较必须在相同温度、气氛、载量和几何条件下进行。",
+        "follow_up": [
+          "验证活化后极化电阻在数百至数千小时运行中的保持率",
+          "在完整单电池和大面积电池上复现功率密度与效率改善",
+          "核对活化对热循环、铬毒化和红氧循环耐受性的影响",
+          "在同温度和电极载量下与主流LSCF、LSM及其他尖晶石阴极进行对比"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>CoFe2O4阴极经累计180分钟阴极极化后，极化电阻下降75.9%。该结果值得作为阴极活化工艺基准跟踪，但当前仅为三电极实验，缺少长期与整电池验证。</p>",
+      "source_map": [
+        {
+          "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.2007035/full",
+          "type": "同行评议原始论文",
+          "checked": "已读取正文与公开PDF，核对实验条件、极化电阻、DRT、晶粒和表面氧数据",
+          "archive_note": "开放获取论文页面，由GitHub Actions归档"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.2007035/pdf",
+          "filename": "frontiers-fchem-2026-2007035.pdf",
+          "description": "Frontiers in Chemistry开放获取论文PDF"
+        }
+      ]
+    }
+  ]
+}
