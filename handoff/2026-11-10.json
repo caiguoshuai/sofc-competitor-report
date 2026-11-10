@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-10",
+  "summary": "已完成核查的来源未发现过去24小时可收录的高价值新增；补充2条近90天高价值基准：Dynelectro/SolydEra 250kW SOEC示范装置完成超过1000小时运行，以及JACS发表的混合离子导体阴极支撑SOC在CO2电解中实现1000小时、100cm²单电池和120A/200W的公开技术基准。巡检不完整：潍柴新闻列表、宁波索福人新闻列表及壹石通公司官网直连不可用，三环集团新闻列表可访问但未返回可读条目；已分别通过官方页面索引、潍柴招标栏目、上交所公告等公开官方来源补查，仍无法保证上述栏目新增页面的全量枚举。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Dynelectro / SolydEra / Syntholene Energy",
+      "title": "250kW SOEC示范装置完成逾1000小时运行，进入高负荷测试阶段",
+      "original_title": "Dynelectro’s 250kW SOEC Electrolyser Completes 1,000 Hours of Operation in Iceland",
+      "original_language": "en",
+      "published": "2026-10-06",
+      "author_or_org": "Dynelectro",
+      "source": "Dynelectro",
+      "source_url": "https://dynelectro.com/news/soec-hydrogen-production-iceland",
+      "why_relevant": "该项目提供了250kW级SOEC整机在地热耦合场景下的公开运行进展，覆盖电堆供应商、系统集成、调试周期、累计运行和下一阶段验证计划，可作为商业化示范项目基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Dynelectro的250kW SOEC装置在冰岛完成超过1000小时运行并转入高负荷测试，但效率、稳定性和商业经济性仍待计划中的独立第三方验证。",
+        "key_facts": [
+          {
+            "label": "装置规模",
+            "value": "250kW Dynamic Electrolyser Unit"
+          },
+          {
+            "label": "运行地点",
+            "value": "冰岛Húsavík的Syntholene Energy示范设施"
+          },
+          {
+            "label": "累计运行",
+            "value": "超过1000小时；第一阶段完成"
+          },
+          {
+            "label": "累计产氢",
+            "value": "自丹麦工厂验收测试首次产氢以来超过6吨"
+          },
+          {
+            "label": "调试节奏",
+            "value": "设备抵达冰岛后10天内完成调试并开始产氢"
+          },
+          {
+            "label": "核心电堆",
+            "value": "SolydEra G8X固体氧化物电堆"
+          },
+          {
+            "label": "项目阶段",
+            "value": "第二阶段将开展更高负荷、包括接近可用满功率的持续运行"
+          },
+          {
+            "label": "平台扩展目标",
+            "value": "由250kW验证系统扩展至20MW以上工业装置；该项为厂商设计目标而非已验证项目规模"
+          }
+        ],
+        "what_happened": "Dynelectro宣布，其集成SolydEra G8X电堆的250kW Dynamic Electrolyser Unit在Syntholene冰岛Húsavík示范设施完成第一阶段运行。装置与当地地热供热基础设施耦合，项目方称已运行超过1000小时；Syntholene此前披露第一阶段用于持续运行和收集SOEC、热耦合换热器及BOP的综合数据，随后进入高功率第二阶段。",
+        "why_it_matters": "SOEC项目经常只公开单电池效率或额定功率，该项目同时给出了250kW整机、真实场址、调试周期、累计运行和产氢量，能用于跟踪SolydEra电堆在电解模式的实际部署，以及Dynelectro动态电源控制和系统集成能力的商业化进度。",
+        "industry_significance": "如果后续独立验证确认高负荷效率、热集成收益和稳定性，该项目将为利用地热或工业余热降低SOEC用电需求提供更接近工程化的证据。现有公开数据主要来自参与方，尚未披露经第三方验证的电耗、氢气纯度随负荷变化、衰减率和可用率，因此不能据此认定已经达到商业化经济性。",
+        "competitive_context": "SolydEra在该项目中提供G8X电堆，Dynelectro负责系统集成、电力电子及Dynamic AC:DC控制，Syntholene负责地热与热集成。该分工体现了电堆供应商与独立系统集成商合作的路线；与垂直一体化SOEC厂商的成本、效率和交付能力比较，仍需同口径的第三方数据。",
+        "follow_up": [
+          "获取第二阶段在接近满负荷下的持续运行时长、可用率和衰减率",
+          "核对独立第三方验证机构、验证边界和最终报告发布时间",
+          "追踪系统电耗、蒸汽或地热输入、氢气产量与纯度的负荷曲线",
+          "核对G8X电堆在后续项目中的重复部署数量及商业订单",
+          "验证从250kW模块扩展至MW级和20MW以上项目的工程时间表"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Dynelectro的250kW SOEC装置在冰岛完成超过1000小时运行，并转入高负荷测试。该项目提供了整机级公开基准，但效率、衰减和经济性仍需独立验证。</p>",
+      "source_map": [
+        {
+          "url": "https://dynelectro.com/news/soec-hydrogen-production-iceland",
+          "type": "项目方官方新闻",
+          "checked": "已读取正文；核对装置规模、运行小时、累计产氢、调试周期、参与方、项目阶段和平台扩展表述",
+          "archive_note": "普通官网页面，仅交接URL、元数据和事实摘要，由GitHub Actions抓取公开页面证据"
+        },
+        {
+          "url": "https://syntholene.com/syntholene-completes-phase-one-of-effects-testing-at-iceland-demonstration-facility-advances-to-high-power-operations/",
+          "type": "场址运营方官方新闻",
+          "checked": "用于交叉核对第一阶段完成、第二阶段高功率运行、数据范围和拟独立验证计划",
+          "archive_note": "普通官网页面，仅交接URL和事实摘要"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "EPFL Laboratory of Inorganic Synthesis and Catalysis",
+      "title": "混合结构SOC兼顾强度与CO₂电解性能，100cm²单电池达到120A和200W",
+      "original_title": "Hybrid Solid Oxide Cell Enables Efficient and Robust High-Temperature CO2 Electrolysis",
+      "original_language": "en",
+      "published": "2026-11-04",
+      "author_or_org": "Wenchao Ma, Jiaming Tian, Jiyuan Wang, Xile Hu; Journal of the American Chemical Society",
+      "source": "Journal of the American Chemical Society / EPFL Infoscience",
+      "source_url": "https://infoscience.epfl.ch/entities/publication/69026a2c-a491-4edc-b493-5948d42a39a5",
+      "why_relevant": "论文用功能分层的混合离子导体架构同时提高机械强度和高温CO₂电解性能，并给出1000小时耐久性和100cm²放大结果，是SOEC电池结构与规模化的重要公开基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "EPFL团队的混合结构阴极支撑SOC在1.3V下实现最高2.5A/cm²，并完成1000小时与100cm²放大验证，但大面积电池仍暴露出阳极侧氧传质和Ni粗化/积碳问题。",
+        "key_facts": [
+          {
+            "label": "论文标识",
+            "value": "JACS 2026, 148(43), 47200-47207；DOI 10.1021/jacs.6c15391"
+          },
+          {
+            "label": "结构路线",
+            "value": "Ni-ScSZ支撑、Ni-SDC阴极、ScCeSZ电解质、LSCF-SDC阳极的混合结构阴极支撑电池"
+          },
+          {
+            "label": "机械强度",
+            "value": "1×2cm²电池断裂载荷7.3N"
+          },
+          {
+            "label": "CO₂电解电流密度",
+            "value": "1.3V时，800/700/600℃分别为2.5/1.1/0.36A/cm²"
+          },
+          {
+            "label": "能效",
+            "value": "800℃下电流密度至2.5A/cm²时仍不低于80%"
+          },
+          {
+            "label": "耐久性",
+            "value": "700℃、1.0A/cm²运行1000小时，电压由1.29V升至1.47V，长期衰减率0.18mV/h"
+          },
+          {
+            "label": "放大验证",
+            "value": "单电池面积100cm²，总电流最高120A、功率最高200W"
+          },
+          {
+            "label": "主要限制",
+            "value": "大面积电池阳极侧氧脱附与传质阻力上升；长期运行观察到Ni粗化和积碳"
+          }
+        ],
+        "what_happened": "研究团队把机械支撑、混合离子电子传导和电解质功能分配给不同氧离子导体，形成混合结构阴极支撑固体氧化物电池。论文比较了混合结构、单一结构阴极支撑和电解质支撑电池，在600至800℃开展CO₂制CO电解，并进行了1000小时运行和100cm²单电池放大。",
+        "why_it_matters": "阴极支撑SOEC在薄电解质带来的低电阻与共烧收缩、机械强度之间存在工程权衡。该研究给出了同一架构下的断裂载荷、电流密度、能效、寿命和放大数据，可用于材料与电池设计竞品比较，而不仅是单一峰值性能指标。",
+        "industry_significance": "结果说明通过功能分层使用商用氧化物材料，可能在不依赖全新材料体系的情况下改善CO₂电解的强度—活性权衡。100cm²和120A结果是向工程尺寸迈进的信号，但仍属于单电池研究；堆级密封、热管理、气体分配、循环工况和制造一致性尚未验证。",
+        "competitive_context": "论文报告在600至800℃范围内CO₂制CO活性为其对比文献先进水平的1.5至3.0倍，并实现100倍面积放大。该比较受样品结构、测试条件和文献基准影响，不能直接等同于对商业SOEC电堆或系统的领先结论。",
+        "follow_up": [
+          "追踪该100cm²结构是否进入多片电堆及其密封、热循环和气体分配结果",
+          "核对大面积电池相对小样的面积比功率、均匀性和制造良率",
+          "验证Ni粗化与积碳抑制措施对1000小时后衰减率的改善",
+          "跟踪阳极侧氧传质优化后的120A以上运行和能效数据",
+          "比较同等温度、电压和CO₂利用率下其他阴极支撑SOEC公开数据"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>混合结构阴极支撑SOC同时展示了7.3N断裂载荷、1000小时运行和100cm²放大能力，为CO₂电解电池结构提供了重要基准；当前仍需堆级验证和解决大面积氧传质、Ni粗化与积碳问题。</p>",
+      "source_map": [
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.6c15391",
+          "type": "同行评议原始论文",
+          "checked": "已核对摘要、正文公开内容、期刊卷期、结构设计、性能、寿命、放大结果及限制",
+          "archive_note": "记录出版商页面URL；公开访问状态由GitHub Actions按实际页面处理"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/entities/publication/69026a2c-a491-4edc-b493-5948d42a39a5",
+          "type": "作者机构开放获取记录",
+          "checked": "用于核对作者、日期、摘要、DOI、开放获取状态和公开PDF信息",
+          "archive_note": "EPFL公开记录页面及其公开下载文件由GitHub Actions归档"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://infoscience.epfl.ch/bitstreams/ece31d95-adb0-4bd5-b101-121f1f5eb1e8/download",
+          "filename": "jacs-2026-hybrid-solid-oxide-cell-co2-electrolysis.pdf",
+          "description": "EPFL Infoscience公开的论文作者版本PDF（页面标示开放获取、CC BY）"
+        }
+      ]
+    }
+  ]
+}
