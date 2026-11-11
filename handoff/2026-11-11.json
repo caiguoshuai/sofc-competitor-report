@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-11",
+  "summary": "过去24小时新增1条高价值情报：FuelCell Energy将参与美国国家实验室主导的三年期StabilityMax项目，在康涅狄格州建设面向AI数据中心动态负荷的燃料电池、储能、电力电子和控制联合测试平台；补充1条近90天重要基准：三星重工与日本森村SOFC签署合作备忘录，计划到2028年共同开发面向船舶和数据中心的SOFC，由三星重工负责大容量产品工程、系统集成与商业化，森村供应电池和电堆。巡检不完整：三环集团官网新闻列表经公开检索和浏览器补查仍未返回可读条目，无法保证窗口内新增页面的全量枚举；壹石通公司官网新闻栏目未能定位到可读列表，已用上交所官方公告栏目补查，但无法保证公司官网新闻全量覆盖。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "FuelCell Energy",
+      "title": "FuelCell Energy将建设AI数据中心燃料电池混合供电测试平台",
+      "original_title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
+      "original_language": "en",
+      "published": "2026-11-10 07:30 ET",
+      "author_or_org": "FuelCell Energy, Inc.",
+      "source": "FuelCell Energy / GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399370/8041/en/fuelcell-energy-to-host-national-laboratory-supported-ai-data-center-power-testbed-in-connecticut-manufacturing-facility.html",
+      "why_relevant": "该项目把燃料电池、储能、电力电子和控制置于真实AI数据中心动态负荷模型下联合验证，直接关系到现场燃料电池发电能否从稳定基荷扩展到快速波动的算力负荷场景。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "FuelCell Energy将借助国家实验室的负荷建模与经济性分析验证燃料电池混合供电架构，但公告尚未披露测试平台功率、预算、效率或商业部署客户。",
+        "key_facts": [
+          {
+            "label": "项目名称",
+            "value": "StabilityMax"
+          },
+          {
+            "label": "项目周期",
+            "value": "三年"
+          },
+          {
+            "label": "牵头单位",
+            "value": "美国能源部National Laboratory of the Rockies（NLR）"
+          },
+          {
+            "label": "参与单位",
+            "value": "FuelCell Energy、NLR、Argonne National Laboratory（ANL）"
+          },
+          {
+            "label": "测试地点",
+            "value": "FuelCell Energy位于美国康涅狄格州的设施"
+          },
+          {
+            "label": "验证对象",
+            "value": "燃料电池、储能、先进控制与电力电子的集成架构"
+          },
+          {
+            "label": "NLR任务",
+            "value": "建立AI数据中心动态负荷曲线与仿真模型"
+          },
+          {
+            "label": "ANL任务",
+            "value": "开展技术经济与生命周期分析"
+          },
+          {
+            "label": "未披露信息",
+            "value": "测试平台功率、项目预算、效率目标、客户和投运时间"
+          }
+        ],
+        "what_happened": "FuelCell Energy宣布参与由NLR牵头、ANL参与的三年期StabilityMax合作项目，并将在康涅狄格州建设燃料电池测试设施。项目拟用NLR建立的真实AI计算负荷曲线和仿真模型，评估燃料电池与储能、控制及电力电子协同运行的可靠性和响应能力；ANL将补充技术经济和生命周期分析。",
+        "why_it_matters": "AI数据中心负荷会随芯片和任务快速波动，单纯依赖连续稳定输出的现场发电设备可能需要储能与功率变换系统协同。该测试平台有望形成可用于系统选型和控制策略设计的公开或客户级验证经验，是观察FuelCell Energy切入数据中心现场供电市场的重要信号。",
+        "industry_significance": "若项目后续证明燃料电池混合架构能够在限制电网冲击的同时跟随动态负荷，将强化燃料电池作为AI数据中心现场电源的工程可信度，并为SOFC厂商的储能配置、变流器容量和控制策略提供竞品参照。现阶段公告没有给出功率、效率、排放、成本或运行数据，因此不能据此判断其相对SOFC方案的技术或经济优势。",
+        "competitive_context": "FuelCell Energy此前已宣布与Siemens探索分层数据中心供电架构，本项目进一步引入国家实验室负荷建模和ANL经济性分析。公告未说明本次测试采用的具体燃料电池型号或电化学路线，故不宜与Bloom、Ceres等SOFC方案直接作性能比较。",
+        "follow_up": [
+          "核对StabilityMax的资金来源、项目预算和正式起止日期",
+          "追踪测试设施的额定功率、燃料电池型号、储能容量和电力电子拓扑",
+          "获取动态负荷跟踪速度、效率、可用率和对电网冲击的验证结果",
+          "关注ANL技术经济与生命周期分析是否公开及其系统边界",
+          "核对项目是否形成具体数据中心客户试点或商业订单"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>FuelCell Energy将参与三年期StabilityMax项目，以国家实验室建立的AI数据中心动态负荷模型验证燃料电池、储能、电力电子和控制的联合架构；项目规模、效率目标和客户尚未披露。</p>",
+      "source_map": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/10/3399370/8041/en/fuelcell-energy-to-host-national-laboratory-supported-ai-data-center-power-testbed-in-connecticut-manufacturing-facility.html",
+          "type": "公司发布的一手新闻稿",
+          "checked": "已读取正文；核对发布时间、项目周期、参与方、各方任务、测试地点和未披露事项",
+          "archive_note": "普通公开网页，仅交接URL、元数据和事实摘要，由GitHub Actions抓取页面证据"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Samsung Heavy Industries / Morimura SOFC Technology",
+      "title": "三星重工与森村SOFC联合开发船舶及数据中心大容量系统，目标2028年商业化",
+      "original_title": "삼성重, 친환경 발전 `SOFC` 개발 추진",
+      "original_language": "ko",
+      "published": "2026-11-09",
+      "author_or_org": "Samsung Heavy Industries",
+      "source": "Samsung Heavy Industries Newsroom",
+      "source_url": "https://www.samsungshi.com/Ko/Notice_news_view.aspx?no=252",
+      "why_relevant": "该合作把船舶工程与浮式数据中心需求同SOFC电池、电堆供应结合，并明确到2028年的联合开发与商业化目标，是海上和算力场景的潜在新系统集成竞争者。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "三星重工负责大容量SOFC工程、系统集成和商业化，森村负责电池与电堆，双方计划到2028年形成可用于船舶及数据中心的方案，但尚无功率、效率、样机或订单数据。",
+        "key_facts": [
+          {
+            "label": "合作形式",
+            "value": "SOFC开发与商业化谅解备忘录"
+          },
+          {
+            "label": "签署地点",
+            "value": "三星重工板桥R&D中心"
+          },
+          {
+            "label": "目标时间",
+            "value": "到2028年开展共同开发并推进商业化"
+          },
+          {
+            "label": "目标场景",
+            "value": "商船、数据中心及三星重工推进的浮式数据中心"
+          },
+          {
+            "label": "三星重工分工",
+            "value": "大容量SOFC产品工程、系统集成与商业化"
+          },
+          {
+            "label": "森村分工",
+            "value": "供应SOFC电池和电堆"
+          },
+          {
+            "label": "燃料适应性表述",
+            "value": "官方称SOFC可使用氢气或LNG等燃料"
+          },
+          {
+            "label": "未披露信息",
+            "value": "额定功率、效率、开发预算、样机节点、认证计划和商业订单"
+          }
+        ],
+        "what_happened": "三星重工宣布与日本森村SOFC Technology签署谅解备忘录，计划共同开发并商业化可用于船舶和数据中心的SOFC。按照公告分工，三星重工承担大容量产品工程、系统集成和商业化，森村提供电池与电堆；三星重工还提出将该技术用于商船电动化及其正在推进的浮式数据中心业务。",
+        "why_it_matters": "船舶和浮式数据中心都要求高功率密度、长期可靠、燃料与热管理适应性以及海事认证。三星重工拥有船舶与海工集成能力，森村补足电化学核心部件，这种分工可能缩短从电堆到海上系统的工程路径，并形成区别于陆上固定式SOFC厂商的应用入口。",
+        "industry_significance": "该合作表明SOFC正在从陆上分布式发电向船舶主辅动力和海上算力基础设施延伸。若后续出现MW级样机、船级社认可和实船运行，可能扩大SOFC在LNG过渡燃料条件下的市场空间；目前仅为MOU和研发计划，不能视为已经完成产品化或获得订单。",
+        "competitive_context": "三星重工此前已为50MW浮式数据中心取得ABS和LR原则性认可，并推进电力系统合作；本次MOU为其浮式数据中心补充SOFC供电方向。公开来源没有给出森村电堆规格，也没有同Bloom、Ceres、Elcogen或其他船用SOFC方案的同口径数据，暂不能判断竞争性能。",
+        "follow_up": [
+          "追踪首台样机的额定功率、模块数量、燃料方案和热管理架构",
+          "核对2028目标是完成开发、取得认证还是实现商业交付",
+          "关注ABS、DNV、LR或韩国船级社的认证与实船示范计划",
+          "核对森村电池和电堆的量产能力、规格及供应链来源",
+          "追踪三星重工浮式数据中心项目是否将SOFC纳入具体订单或客户方案"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>三星重工与森村SOFC按“系统集成与商业化—电池和电堆供应”分工，目标到2028年开发船舶及数据中心方案；现阶段仍是MOU，缺少功率、效率、样机和订单数据。</p>",
+      "source_map": [
+        {
+          "url": "https://www.samsungshi.com/Ko/Notice_news_view.aspx?no=252",
+          "type": "合作方官方新闻稿",
+          "checked": "已读取韩文正文；核对发布日期、合作目标、2028时间节点、应用场景、双方分工和技术边界",
+          "archive_note": "普通公开网页，仅交接URL、元数据和事实摘要，由GitHub Actions抓取页面证据"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
