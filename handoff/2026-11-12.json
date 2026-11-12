@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-12",
+  "summary": "今日收录1条高价值基准资料：BloombergNEF/Bloomberg Philanthropies于11月11日发布数据中心电力与并网政策报告，量化了燃料电池等现场供电技术的成本及美国项目排放锁定风险；固定信源逐页核查未发现窗口内其他高价值新增。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "BloombergNEF / Bloomberg Philanthropies",
+      "title": "BNEF量化数据中心现场供电竞争：燃料电池模型边际成本最低，但平准化成本高于燃气机组",
+      "original_title": "Powering the Data Center Boom: How Grid Policy Can Deliver Clean Power Faster",
+      "original_language": "en",
+      "published": "2026-11-11",
+      "author_or_org": "BloombergNEF / Bloomberg Philanthropies",
+      "source": "BloombergNEF公开报告",
+      "source_url": "https://assets.bbhub.io/professional/sites/44/BNEF-BP-Powering-the-Data-Center-Boom-How-Grid-Policy-Can-Deliver-Clean-Power-Faster.pdf",
+      "why_relevant": "报告在统一假设下比较数据中心现场供电技术，直接给出燃料电池LCOE与边际成本，并量化美国数据中心现场燃气项目的排放锁定风险，是SOFC数据中心竞争定位的重要成本基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "BNEF模型显示燃料电池在数据中心现场供电方案中边际成本最低，但其139.8美元/兆瓦时的平准化成本高于燃气发动机和燃气轮机，SOFC竞争力仍取决于资本开支、部署速度与可靠性价值能否抵消初始成本差距。",
+        "key_facts": [
+          {
+            "label": "需求基准",
+            "value": "BNEF基准情景预计全球数据中心用电量由2026年至2030年翻倍，到2035年接近四倍、达到2,354TWh，占全球用电量7%。"
+          },
+          {
+            "label": "成本假设",
+            "value": "以500MW IT负荷、PUE 1.2、99.9%可靠性、天然气3.97美元/MMBtu、无碳价为统一模型条件。"
+          },
+          {
+            "label": "燃料电池LCOE",
+            "value": "139.8美元/MWh；燃气发动机103.1美元/MWh、开式循环燃气轮机106.0美元/MWh、联合循环燃气轮机109.5美元/MWh。"
+          },
+          {
+            "label": "燃料电池边际成本",
+            "value": "21.5美元/MWh，为报告列出的四类现场燃气发电技术中最低；联合循环27.8美元/MWh、开式循环40.0美元/MWh、燃气发动机43.2美元/MWh。"
+          },
+          {
+            "label": "排放情景",
+            "value": "若美国已宣布的数据中心现场燃气电站全部建成，按60%容量因子估算年排放345MtCO2e，比电网供电情景高152MtCO2e（54%）。"
+          },
+          {
+            "label": "数据时点",
+            "value": "报告于2026年11月11日发布；美国已宣布现场燃气发电容量统计截至2026年10月5日。"
+          }
+        ],
+        "what_happened": "BloombergNEF与Bloomberg Philanthropies发布数据中心电力政策报告，分析并网延迟推动现场燃气发电作为过渡方案的趋势，并在统一假设下对燃气发动机、开式循环与联合循环燃气轮机、燃料电池的成本进行比较。报告同时量化了美国已宣布现场燃气项目全部落地时的潜在排放。",
+        "why_it_matters": "这是少见的、面向大规模数据中心且把燃料电池纳入同一口径比较的公开成本框架，可作为监测Bloom等SOFC厂商数据中心方案时的外部基准。其结果将竞争焦点从单纯运行燃料成本转向设备资本开支、融资、交付周期、可用率和并网替代价值。",
+        "industry_significance": "在该报告假设下，燃料电池的低边际成本没有转化为最低LCOE，说明SOFC若要扩大数据中心现场供电份额，需要进一步压低设备与安装成本，或以模块化部署、低本地污染物、较高效率和可用率形成可验证的系统价值。该结论仅适用于BNEF设定的500MW场景、气价与可靠性条件，不能外推为所有项目成本。",
+        "competitive_context": "报告没有对单一SOFC厂商或产品作背书，也未按厂商披露设备价格；其价值在于为燃料电池与燃气轮机、燃气发动机的竞争提供统一模型基准。对Bloom等厂商的后续核对，应把公开项目报价和交付条件映射到同一口径后再比较。",
+        "follow_up": [
+          "跟踪BNEF后续版本是否更新燃料电池资本开支、寿命、堆栈更换和容量因子假设。",
+          "核对美国已宣布现场燃气项目中燃料电池项目的具体MW、投运时间与最终融资状态。",
+          "持续收集Bloom及其他SOFC厂商在500MW级数据中心场景下的可比CAPEX、LCOE、交付周期和可用率证据。",
+          "跟踪政策是否对过渡型现场燃气资产设置退役、并网切换或碳排约束，以判断五至七年过渡期后的锁定风险。"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>BNEF统一模型显示燃料电池边际成本最低，但139.8美元/MWh的LCOE高于燃气发动机与燃气轮机。该公开基准提示SOFC在数据中心市场的核心竞争变量仍是资本开支、部署周期、可靠性与系统集成价值；数值仅适用于报告假设，不应外推为所有项目成本。</p>",
+      "source_map": [
+        {
+          "url": "https://assets.bbhub.io/professional/sites/44/BNEF-BP-Powering-the-Data-Center-Boom-How-Grid-Policy-Can-Deliver-Clean-Power-Faster.pdf",
+          "source_type": "primary_public_report_pdf",
+          "verified": "已核对公开PDF标题、发布日期、执行摘要、成本表、排放情景及数据时点。",
+          "archive_note": "由GitHub Actions按公开下载URL保存PDF及可见证据；handoff不包含完整受版权保护正文。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://assets.bbhub.io/professional/sites/44/BNEF-BP-Powering-the-Data-Center-Boom-How-Grid-Policy-Can-Deliver-Clean-Power-Faster.pdf",
+          "filename": "BNEF-BP-Powering-the-Data-Center-Boom-2026-11-11.pdf",
+          "description": "BloombergNEF/Bloomberg Philanthropies公开下载报告PDF"
+        }
+      ]
+    }
+  ]
+}
+
