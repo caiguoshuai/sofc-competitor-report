@@ -1,0 +1,310 @@
+{
+  "date": "2026-11-17",
+  "summary": "今日新增1条重大情报：Ceres签署欧洲Endura SOFC制造许可，合作方规划约200 MW产能并面向数据中心、公共事业和工业市场；另补充3条近90日重要基准资料（Hadean 200–300 kW管式SOE示范、25,000小时70-cell SOEC堆耐久性论文、国家能源局SOFC/SOEC系统标准计划）。巡检不完整：三环集团官网无法按发布时间完整逐页枚举；宁波索福人新官网新闻未显示发布时间、旧官网列表停留在2025年；壹石通官网两次访问失败，已以上交所/巨潮资讯官方披露补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Ceres Power",
+      "title": "Ceres签署欧洲Endura SOFC制造许可，合作方规划约200 MW产能",
+      "original_title": "Ceres signs European SOFC manufacturing licence",
+      "original_language": "en",
+      "published": "2026-11-16",
+      "author_or_org": "Ceres Power Holdings plc",
+      "source": "Ceres官方公告 / RNS",
+      "source_url": "https://ceres.tech/newsroom/news-and-insights/ceres-signs-european-sofc-manufacturing-licence/",
+      "why_relevant": "窗口内重大新增：Ceres把Endura SOFC授权模式扩展至欧洲制造伙伴，并把数据中心列为明确目标市场。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Ceres以非独家许可切入欧洲本地制造，合作方规划约200 MW产能，显示其SOFC授权模式正直接瞄准数据中心等大功率现场供能市场。",
+        "key_facts": [
+          {
+            "label": "许可范围",
+            "value": "在欧洲、中东和非洲（EMEA）制造Ceres Endura SOFC的非独家许可；如在2035年前行使约定权利，可扩展至全球。"
+          },
+          {
+            "label": "规划产能",
+            "value": "合作方计划建设专用设施，目标产能约200 MW。"
+          },
+          {
+            "label": "应用市场",
+            "value": "数据中心、公共事业和工业市场。"
+          },
+          {
+            "label": "合作方",
+            "value": "一家私营欧洲能源技术合作伙伴；应合作方要求，身份暂未披露。"
+          },
+          {
+            "label": "收入模式",
+            "value": "前期许可费、持续工程服务收入，以及商业生产开始后的特许权使用费。"
+          },
+          {
+            "label": "业绩指引",
+            "value": "Ceres预计2026财年收入约6,000万英镑，其中包含本合同相关收入。"
+          }
+        ],
+        "what_happened": "Ceres与一家未具名的欧洲能源技术企业签署Endura SOFC制造许可。该合作方拟建设约200 MW专用产能，产品计划服务数据中心、公共事业和工业客户。许可当前覆盖EMEA，并保留在2035年前按约定条件扩展全球权利的选项。",
+        "why_it_matters": "这不是单一设备销售，而是Ceres以技术许可、工程服务和量产后特许权使用费复制产能的商业化动作。数据中心被明确列为目标市场，说明欧洲本地制造伙伴希望参与电网受限场景下的现场发电机会。",
+        "industry_significance": "若规划设施按期落地，约200 MW的新产能可扩大欧洲SOFC系统供给并强化本地化交付能力；但公告仅说明规划目标，尚未披露选址、资本开支、投产时间、认证和订单，不能把规划产能视为已建成或已售出。",
+        "competitive_context": "Ceres继续采用轻资产授权模式扩大制造网络，与其向Doosan等伙伴输出技术的路径一致。此次合作的差异在于公告直接点名数据中心市场，并设置约200 MW专用产能目标；在合作方身份和产品上市计划披露前，无法核对其与Bloom、Doosan或其他欧洲SOFC供应商的实际交付竞争力。",
+        "follow_up": [
+          "合作方身份、制造设施选址、资本开支和投产时间",
+          "Endura产品认证、额定功率、效率、启动时间与数据中心可用性指标",
+          "首批客户、订单规模和商业生产开始时间",
+          "2035年前全球许可扩展权是否被行使",
+          "Ceres实际确认的许可费、工程服务收入和特许权使用费节奏"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Ceres通过欧洲制造许可扩展Endura SOFC本地产能，合作方规划约200 MW并明确瞄准数据中心。该产能仍属规划，合作方身份、投产时间和订单尚未披露。</p>",
+      "source_map": [
+        {
+          "url": "https://ceres.tech/newsroom/news-and-insights/ceres-signs-european-sofc-manufacturing-licence/",
+          "type": "官方新闻正文",
+          "verified": true,
+          "archive_note": "由GitHub Actions保存网页、正文、图片、MHTML和截图。"
+        },
+        {
+          "url": "https://www.ceres.tech/media/t4tpv0jc/ceres-signs-european-sofc-manufacturing-licence.pdf",
+          "type": "官方RNS PDF",
+          "verified": true,
+          "archive_note": "官网公开下载文件，由GitHub Actions保存原文件。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://www.ceres.tech/media/t4tpv0jc/ceres-signs-european-sofc-manufacturing-licence.pdf",
+          "filename": "Ceres-European-SOFC-manufacturing-licence-2026-11-16.pdf",
+          "description": "Ceres官方RNS公告PDF"
+        }
+      ]
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Hadean Energy",
+      "title": "Hadean获ARENA 1,500万澳元资助，将管式SOE放大至200–300 kW工业示范",
+      "original_title": "Australian hydrogen technology backed for steelmaking pilot",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "Australian Renewable Energy Agency (ARENA)",
+      "source": "ARENA官方新闻与项目页",
+      "source_url": "https://arena.gov.au/news/australian-hydrogen-technology-backed-for-steelmaking-pilot/",
+      "why_relevant": "近90日重要基准：本土管式SOE从约1 kW走向200–300 kW工业示范，资金、技术成熟度和时间表均已由官方披露。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Hadean获得1,500万澳元ARENA资助，将管式SOE由约1 kW放大到200–300 kW工业示范，目标利用工业余热降低制氢用电。",
+        "key_facts": [
+          {
+            "label": "项目总投资",
+            "value": "3,000万澳元。"
+          },
+          {
+            "label": "ARENA资助",
+            "value": "1,500万澳元。"
+          },
+          {
+            "label": "示范规模",
+            "value": "200–300 kW，计划在维多利亚州工业场景部署。"
+          },
+          {
+            "label": "放大路径",
+            "value": "从约1 kW原型放大，技术成熟度目标由TRL 6提升至TRL 9。"
+          },
+          {
+            "label": "项目周期",
+            "value": "项目起始日期为2026年1月7日，计划于2030年8月31日结束。"
+          },
+          {
+            "label": "效率主张",
+            "value": "在利用工业过程热时，Hadean称其技术可比常规低温电解减少最多30%的用电。"
+          },
+          {
+            "label": "系统合作方",
+            "value": "Amarna Energy负责系统平衡部件设计。"
+          }
+        ],
+        "what_happened": "ARENA宣布支持Hadean Energy实施管式固体氧化物电解工业示范。项目将把CSIRO衍生技术从约1 kW放大到200–300 kW，并在维多利亚州验证与钢铁等高温工业过程热的耦合。该技术还可通过共电解生产合成气。",
+        "why_it_matters": "该项目给出了明确的公共资金、规模、成熟度和截止时间，是评估澳大利亚SOEC从实验室走向工业现场的可追踪基准。工业余热利用和合成气能力使其不只针对纯氢，也可能切入钢铁、化工和合成燃料。",
+        "industry_significance": "若工业示范验证其最多30%的用电下降主张，SOEC在有稳定高温余热的场景可能获得更好的制氢经济性；目前这一数值仍是项目方技术主张，尚缺示范运行中的kWh/kg、可用率、衰减和全生命周期成本数据。",
+        "competitive_context": "项目处于从约1 kW向数百千瓦放大的阶段，规模低于已公开的兆瓦级SOEC示范，但其管式结构、工业余热耦合和澳大利亚本地制造路线具有差异化。现阶段不宜用项目目标直接比较商业化成本或可靠性。",
+        "follow_up": [
+          "示范场址和最终额定功率确认",
+          "投运节点、连续运行时长、可用率和堆衰减数据",
+          "实测电耗、蒸汽和余热条件以及氢气纯度",
+          "Amarna Energy系统平衡部件设计和供应链本地化比例",
+          "钢铁客户的后续采购或兆瓦级扩产计划"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Hadean正把管式SOE从约1 kW放大到200–300 kW工业示范。ARENA资助和TRL 6至9目标提高了项目可跟踪性，但节电主张仍需现场数据验证。</p>",
+      "source_map": [
+        {
+          "url": "https://arena.gov.au/news/australian-hydrogen-technology-backed-for-steelmaking-pilot/",
+          "type": "ARENA官方新闻",
+          "verified": true,
+          "archive_note": "近90日基准；由GitHub Actions归档公开页面。"
+        },
+        {
+          "url": "https://arena.gov.au/projects/hadean-energy-solid-oxide-electrolyser-pilot-for-low-emissions-metals/",
+          "type": "ARENA官方项目页",
+          "verified": true,
+          "archive_note": "用于核对项目预算、周期、规模和成熟度目标。"
+        },
+        {
+          "url": "https://www.csiro.au/en/news/All/News/2026/November/Breakthrough-Australian-tech-turning-waste-heat-into-cleaner-hydrogen-wins-ARENA-backing",
+          "type": "CSIRO官方新闻",
+          "verified": true,
+          "archive_note": "用于核对技术来源、余热利用和共电解能力。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "DTU等研究团队",
+      "title": "25,000小时70-cell SOEC堆运行纪录：AC:DC周期反转将衰减稳定在0.05%/千小时",
+      "original_title": "25,000 h operation of a 70-cell solid oxide electrolysis stack under AC:DC operation",
+      "original_language": "en",
+      "published": "2026-09-24",
+      "author_or_org": "Vasileios Bilalis et al. / Nature Communications",
+      "source": "Nature Communications论文页面",
+      "source_url": "https://www.nature.com/articles/s41467-026-78001-1",
+      "why_relevant": "近90日重要技术基准：在完整70-cell SOEC堆上给出25,000小时运行和长期稳定衰减数据。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "70-cell SOEC堆完成25,000小时蒸汽电解测试，经过调理后22,000小时平均衰减稳定在0.05%/千小时，为周期极性反转抑制长期衰减提供了堆级证据。",
+        "key_facts": [
+          {
+            "label": "堆规模",
+            "value": "70-cell SOEC stack。"
+          },
+          {
+            "label": "运行时长",
+            "value": "25,000小时蒸汽电解运行。"
+          },
+          {
+            "label": "运行策略",
+            "value": "AC:DC运行，即在电解模式与燃料电池模式之间周期性反转极性。"
+          },
+          {
+            "label": "稳定阶段",
+            "value": "调理后持续22,000小时。"
+          },
+          {
+            "label": "平均衰减",
+            "value": "0.05%/千小时，等效为每个电池0.65 mV/千小时。"
+          },
+          {
+            "label": "DOI",
+            "value": "10.1038/s41467-026-78001-1"
+          }
+        ],
+        "what_happened": "研究团队在70-cell完整SOEC堆上进行25,000小时蒸汽电解，并周期性切换至燃料电池模式。论文报告，完成初始调理后，堆在后续22,000小时内维持较低且稳定的平均衰减。",
+        "why_it_matters": "SOEC商业化的核心约束之一是长期耐久性。该研究把极性反转策略从单电池层面推进到多电池堆和多年尺度，为评价可逆运行是否能减缓电极退化提供了可量化基准。",
+        "industry_significance": "0.05%/千小时的稳定衰减对延长堆寿命具有积极意义，但实验条件、热循环、气体组成、负荷波动和系统平衡部件与实际工业现场并不完全等同；不能据此直接推导商业系统保修期或制氢成本。",
+        "competitive_context": "公开SOEC路线通常强调效率或兆瓦级规模，该论文更突出长周期堆级耐久性。其价值在于为不同堆设计和运行策略提供衰减对照，而不是证明该70-cell堆已达到量产或工程化系统要求。",
+        "follow_up": [
+          "相同策略在更大功率和更大电池数量堆上的复现",
+          "极性反转频率对效率、产氢量和辅助能耗的影响",
+          "动态负荷、启停和热循环条件下的衰减表现",
+          "失效后分析对电极、互连体和密封退化机理的量化",
+          "工业示范采用该运行策略的控制复杂度和经济性"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>70-cell SOEC堆的25,000小时测试为AC:DC周期极性反转抑制长期衰减提供了堆级证据，但仍需在更大功率和动态工业工况下验证。</p>",
+      "source_map": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-78001-1",
+          "type": "期刊论文页面",
+          "verified": true,
+          "archive_note": "近90日基准；仅记录元数据、关键事实和分析，由GitHub Actions归档公开页面。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "国家能源局",
+      "title": "国家能源局立项SOFC热电联供与SOEC系统技术规范，计划2028年完成",
+      "original_title": "国家能源局综合司关于下达2026年能源领域行业标准制修订计划及外文版翻译计划的通知",
+      "original_language": "zh",
+      "published": "2026-09-22",
+      "author_or_org": "国家能源局综合司",
+      "source": "国家能源局官方通知及项目计划表",
+      "source_url": "https://www.nea.gov.cn/20260922/80504e4223fe473195bf7e2eac21dede/c.html",
+      "why_relevant": "近90日重要政策基准：SOFC热电联供系统和SOEC系统首次形成可追踪的行业技术规范立项，目标2028年完成。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "国家能源局将SOFC热电联供系统和SOEC系统技术规范纳入2026年行业标准计划，计划2028年完成，行业正进入系统架构、核心子系统和集成要求的规范化阶段。",
+        "key_facts": [
+          {
+            "label": "SOFC项目编号",
+            "value": "能源20260336。"
+          },
+          {
+            "label": "SOFC标准名称",
+            "value": "《固体氧化物燃料电池热电联供系统 技术规范》。"
+          },
+          {
+            "label": "SOFC范围",
+            "value": "覆盖SOFC发电单元、热管理、燃料处理/重整和控制等。"
+          },
+          {
+            "label": "SOEC项目编号",
+            "value": "能源20260337。"
+          },
+          {
+            "label": "SOEC标准名称",
+            "value": "《固体氧化物电解池 系统 技术规范》。"
+          },
+          {
+            "label": "SOEC范围",
+            "value": "覆盖系统设计、架构、核心子系统以及集成与制造。"
+          },
+          {
+            "label": "计划完成时间",
+            "value": "两项均计划于2028年完成。"
+          },
+          {
+            "label": "管理与技术委员会",
+            "value": "中国电器工业协会归口管理，能源行业高温燃料电池标准化技术委员会（NEA/TC34）负责技术归口。"
+          }
+        ],
+        "what_happened": "国家能源局下达2026年能源领域行业标准计划，其中包含SOFC热电联供系统技术规范和SOEC系统技术规范两项新项目。计划表明确了项目编号、标准范围、归口机构、起草单位和2028年完成节点。",
+        "why_it_matters": "标准项目把关注点从单电池或电堆扩展到系统设计、燃料处理、热管理、控制和集成制造，为后续产品验收、项目招标、测试评价和跨厂商接口一致性提供潜在基础。",
+        "industry_significance": "行业标准立项表明国内SOFC/SOEC系统工程化正在形成统一技术语言，可能降低项目方采购和验收的不确定性；但目前只是制修订计划，不是已发布、已实施或强制性标准，最终条款仍可能调整。",
+        "competitive_context": "参与起草和标准讨论的企业及机构将更早接触系统边界和测试要求。计划表列示SOFC项目由中国石化工程建设有限公司等牵头、SOEC项目由陕西氢能燃动动力科技有限公司等牵头，但仅凭牵头身份不能推断其市场份额或技术领先性。",
+        "follow_up": [
+          "两项标准征求意见稿、技术条款和测试方法发布",
+          "起草单位名单变化及更多设备厂商参与情况",
+          "额定效率、寿命、启停、热利用率和安全指标是否纳入",
+          "标准是否覆盖数据中心、分布式能源和工业制氢典型场景",
+          "2028年前后的正式发布、实施日期及与现行国家标准衔接"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>SOFC热电联供和SOEC系统技术规范进入行业标准计划，标志着国内规范化工作向系统层面推进；两项目前仍处于立项阶段，不能视为已生效标准。</p>",
+      "source_map": [
+        {
+          "url": "https://www.nea.gov.cn/20260922/80504e4223fe473195bf7e2eac21dede/c.html",
+          "type": "国家能源局官方通知",
+          "verified": true,
+          "archive_note": "近90日基准；由GitHub Actions归档通知页面。"
+        },
+        {
+          "url": "https://www.nea.gov.cn/20260922/80504e4223fe473195bf7e2eac21dede/78deace77d114dea9c32dd7125fc7eb6.pdf",
+          "type": "官方项目计划表PDF",
+          "verified": true,
+          "archive_note": "官网公开下载文件，由GitHub Actions保存原文件。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://www.nea.gov.cn/20260922/80504e4223fe473195bf7e2eac21dede/78deace77d114dea9c32dd7125fc7eb6.pdf",
+          "filename": "NEA-2026-energy-standard-plan-SOFC-SOEC.pdf",
+          "description": "国家能源局2026年能源领域行业标准制修订计划官方PDF，含能源20260336和能源20260337。"
+        }
+      ]
+    }
+  ]
+}
