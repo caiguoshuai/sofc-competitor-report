@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-18",
+  "summary": "今日新增1条高价值材料与核心部件情报：Chalmers发布SOEC金属互连体耐久性综述解读，指出高温双气氛腐蚀、铬氧化层增长与挥发、氢/蒸汽侧腐蚀及量产成本是关键约束；另补充1条近90日重要基准资料：KIMM 20 kW SOEC氢气循环系统累计运行超过3,000小时，系统电耗41.4 kWh/kgH2、LHV电效率超过80%。巡检不完整：三环集团官网无法按发布时间完整逐页枚举；宁波索福人新官网新闻未显示发布时间、旧官网列表长期未更新；壹石通官网两次访问失败，已以上交所/巨潮资讯官方披露补查。",
+  "items": [
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "Chalmers University of Technology等研究团队",
+      "title": "SOEC金属互连体耐久性综述：材料选择必须匹配温度、气氛与量产成本",
+      "original_title": "Energy-efficient hydrogen production requires durable, tailored materials",
+      "original_language": "en",
+      "published": "2026-11-17 09:30（来源页面当地时间）",
+      "author_or_org": "Susanne Nilsson Lindh / Chalmers University of Technology",
+      "source": "Chalmers官方科研新闻及Progress in Materials Science综述",
+      "source_url": "https://www.chalmers.se/en/current/news/k-energy-efficient-hydrogen-production-requires-durable-tailored-materials/",
+      "why_relevant": "窗口内官方新增：系统梳理SOEC金属互连体在氧侧、氢/蒸汽侧和双气氛条件下的退化机制，并直接关联材料、涂层和规模化制造。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "SOEC互连体不存在适用于所有工况的单一最优材料，合金与涂层必须围绕温度、氧/氢蒸汽气氛、双气氛腐蚀和量产成本协同设计。",
+        "key_facts": [
+          {
+            "label": "核心部件",
+            "value": "金属互连体负责连接堆内单电池，并隔离氢气侧与氧气侧。"
+          },
+          {
+            "label": "主要退化机制",
+            "value": "铬氧化层增长、铬挥发、失控氧化，以及高温双气氛暴露导致的腐蚀。"
+          },
+          {
+            "label": "SOEC特有条件",
+            "value": "高蒸汽含量、与SOFC相反的电流方向和双气氛暴露，使部分SOFC经验不能直接照搬。"
+          },
+          {
+            "label": "知识缺口",
+            "value": "氧侧腐蚀相对成熟；低温氢/蒸汽侧腐蚀、氢诱导腐蚀和双气氛退化仍需进一步研究。"
+          },
+          {
+            "label": "产业反馈",
+            "value": "综述撰写过程中获得三家欧洲SOEC制造商的互连体专家反馈。"
+          },
+          {
+            "label": "论文信息",
+            "value": "Progress in Materials Science综述，2026年10月29日在线发表，DOI 10.1016/j.pmatsci.2026.101872。"
+          }
+        ],
+        "what_happened": "Chalmers在11月17日发布科研解读，介绍由Gebze Technical University、Alfa Laval和Chalmers研究人员共同完成的SOEC金属互连体综述。论文比较氧侧、氢/蒸汽侧及双气氛退化，评估合金设计和涂层策略，并明确哪些SOFC经验可迁移到SOEC、哪些必须针对电解工况修正。",
+        "why_it_matters": "互连体同时承担导电、气体隔离和堆结构连接功能，其腐蚀会提高电阻、缩短堆寿命，并可能通过铬挥发污染电极。对供应链监测而言，该综述把材料选择、保护涂层、制造成本和真实堆工况放在同一框架内，有助于判断互连体厂商的技术路线是否具备工程可扩展性。",
+        "industry_significance": "研究表明材料性能不能脱离工况和制造经济性评价。面向吉瓦级SOEC部署，互连体将需要以百万级数量制造，低成本合金、可规模化涂层和稳定质量控制可能成为堆成本与寿命的共同瓶颈；综述本身不提供某一材料在所有工况下领先的结论。",
+        "competitive_context": "传统互连体方案多借鉴SOFC长期数据，但SOEC的高蒸汽、反向电流和双气氛环境会改变腐蚀行为。能够提供SOEC专用合金/涂层组合并给出氢侧与双气氛长期数据的供应商，可能比仅有SOFC验证的方案更具竞争力；当前来源未披露三家制造商身份，也未给出可直接比较的成本或寿命排名。",
+        "follow_up": [
+          "论文后续是否公开不同合金和涂层的统一寿命/面积比电阻对比数据",
+          "MoreH2项目对氢诱导腐蚀、低温蒸汽侧腐蚀和双气氛效应的实验结果",
+          "三家欧洲SOEC制造商是否披露互连体材料、涂层工艺和供应商",
+          "保护涂层在冲压、焊接和大批量制造后的缺陷率与单位成本",
+          "SOEC堆长期运行中铬挥发、电极污染和接触电阻的在线监测方法"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>SOEC互连体需要针对温度、氧/氢蒸汽气氛、双气氛腐蚀和量产成本联合优化；不能简单把SOFC材料经验直接移植到电解工况。</p>",
+      "source_map": [
+        {
+          "url": "https://www.chalmers.se/en/current/news/k-energy-efficient-hydrogen-production-requires-durable-tailored-materials/",
+          "type": "Chalmers官方科研新闻",
+          "verified": true,
+          "archive_note": "窗口内新增页面；由GitHub Actions保存网页、正文、图片、MHTML和截图。"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0079642526002197",
+          "type": "Progress in Materials Science论文页面",
+          "verified": true,
+          "archive_note": "用于核对论文题名、作者、在线日期、DOI、退化机制与研究范围。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Korea Institute of Machinery and Materials (KIMM)",
+      "title": "KIMM 20 kW SOEC氢气循环系统累计运行超3,000小时，系统电耗41.4 kWh/kgH2",
+      "original_title": "A 20 kW solid oxide electrolysis cell system with hydrogen recirculation: operational performance and thermodynamic evaluation",
+      "original_language": "en",
+      "published": "2026-11-15",
+      "author_or_org": "Anh Duc Nguyen, Jin Young Park, Yonggyun Bae, Dong Keun Lee, Young Sang Kim / KIMM等",
+      "source": "Energy Conversion and Management论文页面及Dongguk University研究成果页",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0196890426009763",
+      "why_relevant": "近90日重要基准：提供20 kW系统级、氢气循环、超过3,000小时运行及能量/火用损失的实测数据，仓库未检索到该DOI。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "KIMM的20 kW SOEC系统在两个实验阶段累计运行超过3,000小时，LHV电效率保持在80%以上，并量化了热箱保温对系统电耗与火用效率的影响。",
+        "key_facts": [
+          {
+            "label": "系统规模",
+            "value": "20 kW SOEC系统，采用氢气循环。"
+          },
+          {
+            "label": "运行时长",
+            "value": "两个实验阶段累计超过3,000小时；期间发生外部停电并更换堆模块，不能表述为连续无中断运行。"
+          },
+          {
+            "label": "运行温度",
+            "value": "堆温维持在730–750°C。"
+          },
+          {
+            "label": "蒸汽转化率",
+            "value": "32%–35%。"
+          },
+          {
+            "label": "系统电效率",
+            "value": "LHV口径超过80%，系统电耗41.4 kWh/kgH2。"
+          },
+          {
+            "label": "电堆电耗",
+            "value": "35.9 kWh/kgH2。"
+          },
+          {
+            "label": "产氢量",
+            "value": "约6.2 Nm³/h。"
+          },
+          {
+            "label": "保温优化效果",
+            "value": "热箱保温改进使总热损失下降5.86%，系统效率提高1.42个百分点。"
+          },
+          {
+            "label": "火用效率",
+            "value": "由第一阶段76.67%提高至第二阶段78.03%。"
+          }
+        ],
+        "what_happened": "KIMM开发并与外部工业承包商制造了一套20 kW SOEC氢气循环系统，研究团队基于两个阶段超过3,000小时的实测数据建立能量和火用平衡。第二阶段在外部停电和堆模块更换后加强歧管及高温BOP区域保温，并调整蒸汽转化率与堆温，以接近热中性运行。",
+        "why_it_matters": "公开SOEC论文常停留在单电池或短时堆测试，该研究给出了20 kW系统级电耗、产氢、热损失和火用损失分布。数据表明，除电堆性能外，热箱保温、炉加热器和未回收潜热会显著影响系统效率，是从电堆放大到商业装备时必须追踪的BOP指标。",
+        "industry_significance": "41.4 kWh/kgH2和超过80%的LHV电效率为数十千瓦级SOEC提供了实测基准。论文显示主要火用损失集中在电堆和炉加热器，优化热集成与辅助加热可能继续降低电耗；但系统经历停电、堆更换和工况调整，尚不能据此推断整机多年连续可用率或商业保修寿命。",
+        "competitive_context": "该系统规模低于已公开的百千瓦至兆瓦级示范，但运行数据比仅披露额定效率的项目更完整。与工业示范比较时，应同时核对热源条件、蒸汽转化率、氢气循环能耗、堆更换和BOP边界；外部承包商和堆供应商受合同保密未披露，暂无法判断具体供应链竞争关系。",
+        "follow_up": [
+          "两个实验阶段各自的运行时长、停机次数和电堆衰减率",
+          "外部停电后更换堆模块的具体原因及失效分析",
+          "氢气循环压缩/引射方案及其辅助功耗",
+          "放大到百千瓦或兆瓦级后的热箱、炉加热器和潜热回收设计",
+          "工业承包商、堆供应商及后续示范项目是否公开",
+          "在动态可再生电力输入和频繁启停下的效率与耐久性"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>KIMM 20 kW SOEC系统给出了超过3,000小时的系统级运行与热损失基准，证明BOP保温和热集成可直接改善电耗；但测试包含外部停电、堆更换和工况调整。</p>",
+      "source_map": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0196890426009763",
+          "type": "Energy Conversion and Management论文页面",
+          "verified": true,
+          "archive_note": "近90日基准；用于核对系统规模、时长、效率、电耗、热损失和实验阶段。"
+        },
+        {
+          "url": "https://pure.dongguk.edu/en/publications/a-20-kw-solid-oxide-electrolysis-cell-system-with-hydrogen-recirc/",
+          "type": "Dongguk University研究成果页",
+          "verified": true,
+          "archive_note": "用于交叉核对作者、期刊、发表日期、DOI和火用分析结果。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
