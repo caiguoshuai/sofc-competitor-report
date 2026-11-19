@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-19",
+  "summary": "今日新增1条SOEC商业化融资情报：Syntholene拟开展最高350万美元非经纪私募，资金用于首个商业化生产基地的规划、工程、设计、许可申请和pre-FEED；另补充1条近90日重要技术基准：Dynelectro 250 kW动态SOEC在冰岛地热耦合场景的第三方审查覆盖约2520小时，系统电耗38.60 kWh/kgH2、LHV电效率86%，未检出电堆衰减。巡检不完整：三环集团官网无法按发布时间完整逐页枚举，已用巨潮资讯补查；宁波索福人新旧官网无法完整读取带发布时间的新闻列表；壹石通官网初次访问及2次恢复重试均不可访问，已用上交所/巨潮资讯补查。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Syntholene Energy Corp.",
+      "title": "Syntholene拟融资最高350万美元，推进首个商业化SOEC合成燃料基地前期工程",
+      "original_title": "Syntholene Energy Corp. Announces $3.5 Million Strategic Private Placement Led by Director and Co-Founder Canon Bryan",
+      "original_language": "en",
+      "published": "2026-11-18 08:00 EST（北京时间2026-11-18 21:00）",
+      "author_or_org": "Syntholene Energy Corp.",
+      "source": "Syntholene官方新闻稿",
+      "source_url": "https://syntholene.com/syntholene-energy-corp-announces-3-5-million-strategic-private-placement-led-by-director-and-co-founder-canon-bryan/",
+      "why_relevant": "窗口内新增：融资用途明确指向首个商业化生产基地的规划、许可和pre-FEED，反映地热耦合SOEC合成燃料路线由示范验证转向商业项目前期开发。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Syntholene拟以最高350万美元内部主导融资，把冰岛SOEC示范后的工作重心推进至首个商业化合成燃料基地的许可与pre-FEED阶段。",
+        "key_facts": [
+          {
+            "label": "融资规模",
+            "value": "非经纪私募，募集总额最高350万美元。"
+          },
+          {
+            "label": "发行价格",
+            "value": "每单位0.25美元。"
+          },
+          {
+            "label": "单位构成",
+            "value": "每单位包含1股普通股和0.5份普通股认购权证；每份完整权证可在发行后1年内以0.30美元认购1股。"
+          },
+          {
+            "label": "资金用途",
+            "value": "首个商业化生产基地的规划、工程、设计、许可申请、pre-FEED准备，以及一般营运资金。"
+          },
+          {
+            "label": "预计交割",
+            "value": "预计于2026年11月30日前后完成，仍取决于包括TSX Venture Exchange批准在内的监管审批。"
+          },
+          {
+            "label": "领投安排",
+            "value": "由董事兼联合创始人Canon Bryan牵头；公司预计其他内部人士也可能参与，最终参与程度尚未确定。"
+          }
+        ],
+        "what_happened": "Syntholene宣布拟开展最高350万美元的非经纪私募。公司表示，融资所得将用于首个商业化生产基地的规划、工程、设计、许可申请和pre-FEED准备，并补充营运资金。公告把此次融资与冰岛地热耦合SOEC示范完成性能验证后的商业化推进直接联系起来。",
+        "why_it_matters": "相比单纯补充流动性，资金用途已经落到商业项目开发的可验证环节：场址工程、许可和pre-FEED。对SOEC竞品监测而言，这意味着Syntholene正尝试把地热热源与高温电解结合的示范路线转化为首个商业化合成航空燃料生产足迹。",
+        "industry_significance": "该融资有助于验证SOEC与稳定低碳热源耦合后进入合成燃料项目开发的路径，但350万美元只覆盖前期工程和营运资金，公告没有披露商业基地规模、选址、总资本开支、最终投资决定或已签署设备采购订单，不能据此认定项目已开工或融资闭合。",
+        "competitive_context": "Syntholene的差异化重点是地热热源与SOEC耦合并面向合成燃料，而非单独销售电解槽。此次内部主导融资把技术验证和项目开发连接起来，但在商业基地规模、电价/热价、产能、长期购销协议和完整融资结构披露前，尚无法与其他SOEC制氢或eSAF项目直接比较经济性。",
+        "follow_up": [
+          "私募是否于预计日期完成、实际募集金额及内部人士最终认购比例",
+          "首个商业化生产基地的选址、额定产能、SOEC装机规模和总资本开支",
+          "pre-FEED完成时间、许可申请受理和最终投资决定节点",
+          "电解槽/电堆供应商、地热热源协议和系统集成合作方",
+          "eSAF长期购销协议、单位产品能耗和计划投产时间"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Syntholene拟以最高350万美元融资推进首个商业化SOEC合成燃料基地的许可与pre-FEED；目前仍是项目前期开发，未披露建设规模、总投资或最终投资决定。</p>",
+      "source_map": [
+        {
+          "url": "https://syntholene.com/syntholene-energy-corp-announces-3-5-million-strategic-private-placement-led-by-director-and-co-founder-canon-bryan/",
+          "type": "公司官方新闻稿",
+          "verified": true,
+          "archive_note": "用于核对融资规模、证券条款、资金用途、预计交割时间和审批条件；由GitHub Actions保存网页证据。"
+        },
+        {
+          "url": "https://syntholene.com/news-media/",
+          "type": "公司官方新闻列表",
+          "verified": true,
+          "archive_note": "用于核对发布日期及该页面在公司官方新闻序列中的位置。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Dynelectro / Syntholene Energy Corp.",
+      "title": "Dynelectro 250 kW SOEC实地审查：系统电耗38.60 kWh/kgH2，约2520小时未检出堆衰减",
+      "original_title": "Dynelectro’s SOEC Unit in Iceland delivers 86% LHV electrical efficiency at System Level with no stack degradation measurable, 3rd-party review confirms",
+      "original_language": "en",
+      "published": "2026-11-17（来源仅显示日期）",
+      "author_or_org": "Dynelectro ApS",
+      "source": "Dynelectro官方新闻稿",
+      "source_url": "https://dynelectro.dk/news/press-release-dynelectros-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms",
+      "why_relevant": "近90日重要基准且仓库未收录该实地审查：给出250 kW整机在真实地热耦合场景中的系统级电耗、热耗、辅助负荷和约2520小时耐久性数据。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "第三方审查显示Dynelectro 250 kW动态SOEC在冰岛实地运行约2520小时，系统电耗38.60 kWh/kgH2、LHV电效率86%，审查期内未检出电堆衰减。",
+        "key_facts": [
+          {
+            "label": "系统规模",
+            "value": "单模块250 kW Dynamic Electrolyser Unit（DEU）。"
+          },
+          {
+            "label": "应用场景",
+            "value": "冰岛Húsavík的Syntholene eSAF生产设施，系统与地热热源集成。"
+          },
+          {
+            "label": "审查范围",
+            "value": "Imperial College London的Prof. Nigel Brandon审查约2520小时运行数据。"
+          },
+          {
+            "label": "系统电耗",
+            "value": "38.60 kWh/kgH2，包含电堆和辅助负荷，对应系统级86% LHV电效率。"
+          },
+          {
+            "label": "电堆电耗",
+            "value": "34.90 kWh/kgH2；辅助负荷占系统用电不足10%。"
+          },
+          {
+            "label": "热耗",
+            "value": "约8 kWh/kgH2；地热提供系统总能耗的18%。"
+          },
+          {
+            "label": "耐久性",
+            "value": "审查称电堆电压数据未检出衰减，换热器未发现积污或性能损失。"
+          },
+          {
+            "label": "核心配置",
+            "value": "热箱包含10个SolydEra G8X固体氧化物电堆，并采用Dynelectro专有Dynamic AC:DC控制。"
+          },
+          {
+            "label": "放大计划",
+            "value": "250 kW模块拟作为未来5 MW动态电解装置的重复单元；公司称首个MW级装置计划于2027年春季运行。"
+          }
+        ],
+        "what_happened": "Dynelectro披露对其250 kW动态SOEC在Syntholene冰岛设施运行数据的第三方技术审查。该装置把低温蒸汽和地热热源耦合，审查覆盖从调试到高负荷运行的约2520小时，并报告系统级电耗、堆级电耗、辅助负荷、热耗和未检出衰减的结果。",
+        "why_it_matters": "公开SOEC资料常只给出电堆效率或短期额定值；该项目提供了真实场址、完整系统边界和数千小时运行数据。38.60 kWh/kgH2的系统电耗和不足10%的辅助负荷，为评估高温电解与外部热源耦合的工程收益提供了可追踪基准。",
+        "industry_significance": "若在更长时段和更高负荷下复现，地热或工业余热可降低SOEC电力需求，并改善e-fuel项目的能耗结构。当前“未检出衰减”仅适用于约2520小时审查窗口，且审查由场址所有者委托；不能等同于多年寿命、可用率保证或商业保修。",
+        "competitive_context": "该项目把经过长期堆级验证的AC:DC运行策略应用到250 kW整机和真实场址，形成从材料/电堆耐久性到系统能耗的连续证据。其竞争力仍需通过MW级装置的负荷跟踪、启停、维护频率、产氢成本和长期衰减验证。",
+        "follow_up": [
+          "运行继续提高负荷后的累计小时数、可用率和电堆衰减率",
+          "2027年春季首个MW级装置是否按期投运及实际规模",
+          "不同地热温度或工业余热条件下的系统电耗和热耗",
+          "Dynamic AC:DC控制对效率、功率电子成本和电堆寿命的长期影响",
+          "SolydEra G8X电堆更换周期、维护成本和商业质保条款",
+          "Syntholene商业eSAF基地是否采用同一250 kW重复模块架构"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>250 kW SOEC在冰岛地热耦合实地运行中给出38.60 kWh/kgH2系统电耗和约2520小时未检出堆衰减的基准；仍需更长周期及MW级运行验证。</p>",
+      "source_map": [
+        {
+          "url": "https://dynelectro.dk/news/press-release-dynelectros-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms",
+          "type": "公司官方技术新闻稿",
+          "verified": true,
+          "archive_note": "用于核对250 kW规模、2520小时审查、系统/堆电耗、热耗、地热占比、配置和放大计划；由GitHub Actions保存网页证据。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-026-78001-1",
+          "type": "同行评议论文页面",
+          "verified": true,
+          "archive_note": "用于核对新闻稿引用的25,000小时70-cell堆AC:DC耐久性研究；该论文已在既往日报收录，本条仅作技术背景，不重复归档正文。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
