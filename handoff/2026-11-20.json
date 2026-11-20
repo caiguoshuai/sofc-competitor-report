@@ -17,13 +17,34 @@
       "ai_analysis": {
         "one_line": "壹石通把SOC系统示范和系统级产品优化写入2027年度行动方案，表明该业务仍处于持续研发和场景验证阶段。",
         "key_facts": [
-          {"label": "战略定位", "value": "固体氧化物电池（SOC）业务被列为公司深度战略布局方向之一"},
-          {"label": "2027年SOC动作", "value": "加强SOC系统多场景示范应用和数据采集，持续优化系统级产品"},
-          {"label": "2026年前三季度营收", "value": "6.592817亿元，同比增长51.63%"},
-          {"label": "2026年前三季度归母净利润", "value": "2245.97万元，实现扭亏；第三季度归母净利润1072.77万元，同比增长193.39%"},
-          {"label": "2026年前三季度研发投入", "value": "5984.74万元，同比增长19.85%"},
-          {"label": "2027年度经营目标", "value": "营业收入较2026年增长不低于20%，研发投入较2026年增长不低于15%，并改善经营性现金流"},
-          {"label": "未披露事项", "value": "公告未披露SOC产能、系统功率、订单、客户、示范地点、资本开支或商业化时间表"}
+          {
+            "label": "战略定位",
+            "value": "固体氧化物电池（SOC）业务被列为公司深度战略布局方向之一"
+          },
+          {
+            "label": "2027年SOC动作",
+            "value": "加强SOC系统多场景示范应用和数据采集，持续优化系统级产品"
+          },
+          {
+            "label": "2026年前三季度营收",
+            "value": "6.592817亿元，同比增长51.63%"
+          },
+          {
+            "label": "2026年前三季度归母净利润",
+            "value": "2245.97万元，实现扭亏；第三季度归母净利润1072.77万元，同比增长193.39%"
+          },
+          {
+            "label": "2026年前三季度研发投入",
+            "value": "5984.74万元，同比增长19.85%"
+          },
+          {
+            "label": "2027年度经营目标",
+            "value": "营业收入较2026年增长不低于20%，研发投入较2026年增长不低于15%，并改善经营性现金流"
+          },
+          {
+            "label": "未披露事项",
+            "value": "公告未披露SOC产能、系统功率、订单、客户、示范地点、资本开支或商业化时间表"
+          }
         ],
         "what_happened": "壹石通发布2027年度“提质增效重回报”2.0行动方案。公告回顾公司2025年亏损与合成高纯石英砂、固体氧化物燃料电池等项目研发投入增加有关，并在2027年任务中明确继续推进SOC系统的多场景示范、运行数据采集和系统级产品优化。",
         "why_it_matters": "这不是单一技术宣传，而是上市公司年度经营行动方案中的正式表述，可用于判断SOC业务在其资源配置中的持续性。多场景示范和数据采集说明后续竞争焦点将落在系统可靠性、场景适配和可复制运行数据，而不只是材料或单电池性能。",
@@ -38,12 +59,24 @@
       },
       "analysis_zh_html": "<p><strong>结论：</strong>壹石通把SOC系统多场景示范、数据采集和系统级产品优化列入2027年度行动方案，但公告未披露产能、系统功率、订单或商业化时间表。</p>",
       "source_map": [
-        {"url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-20/688733_20261120_47II.pdf", "role": "主来源", "note": "已核对公告正文中的SOC战略定位、经营数据、研发投入、2027目标与SOC行动"},
-        {"url": "https://www.cninfo.com.cn/", "role": "发布时间补充核对", "note": "巨潮资讯公告索引显示披露时间为2026-11-19 16:00"}
+        {
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-20/688733_20261120_47II.pdf",
+          "role": "主来源",
+          "note": "已核对公告正文中的SOC战略定位、经营数据、研发投入、2027目标与SOC行动"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/",
+          "role": "发布时间补充核对",
+          "note": "巨潮资讯公告索引显示披露时间为2026-11-19 16:00"
+        }
       ],
       "images": [],
       "documents": [
-        {"url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-20/688733_20261120_47II.pdf", "filename": "壹石通2027年度提质增效重回报2.0行动方案.pdf", "description": "上交所公开下载的公司公告原文件"}
+        {
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-20/688733_20261120_47II.pdf",
+          "filename": "壹石通2027年度提质增效重回报2.0行动方案.pdf",
+          "description": "上交所公开下载的公司公告原文件"
+        }
       ]
     },
     {
@@ -61,13 +94,34 @@
       "ai_analysis": {
         "one_line": "100 MW SOEC模型显示光热储能供热可把评估场址的LCOH从6.13降至5.88美元/千克氢，但作者认为4.1±2.9个百分点的优势在该场址并不具有决定性。",
         "key_facts": [
-          {"label": "建模规模", "value": "100 MW SOEC制氢厂"},
-          {"label": "耦合能源", "value": "光热（CST）+热储能（TES）供热，并配置专用光伏和风电"},
-          {"label": "混合方案LCOH", "value": "5.88美元/千克氢"},
-          {"label": "电加热基准LCOH", "value": "6.13美元/千克氢"},
-          {"label": "相对差异", "value": "光热储能方案降低4.1±2.9个百分点；作者判断在所评估场址不具经济决定性"},
-          {"label": "场址风电容量因子", "value": "30.9%"},
-          {"label": "敏感性结论", "value": "光热储能优势在风电容量因子较低、光伏占主导的场址更大；单项装机成本±40%变化下LCOH排序保持稳定"}
+          {
+            "label": "建模规模",
+            "value": "100 MW SOEC制氢厂"
+          },
+          {
+            "label": "耦合能源",
+            "value": "光热（CST）+热储能（TES）供热，并配置专用光伏和风电"
+          },
+          {
+            "label": "混合方案LCOH",
+            "value": "5.88美元/千克氢"
+          },
+          {
+            "label": "电加热基准LCOH",
+            "value": "6.13美元/千克氢"
+          },
+          {
+            "label": "相对差异",
+            "value": "光热储能方案降低4.1±2.9个百分点；作者判断在所评估场址不具经济决定性"
+          },
+          {
+            "label": "场址风电容量因子",
+            "value": "30.9%"
+          },
+          {
+            "label": "敏感性结论",
+            "value": "光热储能优势在风电容量因子较低、光伏占主导的场址更大；单项装机成本±40%变化下LCOH排序保持稳定"
+          }
         ],
         "what_happened": "作者建立并优化了100 MW SOEC制氢系统的技术经济模型，比较CST+TES供热与电加热基准，并显式考察风资源对热集成价值的影响。该论文为开放获取文章，来源页面仅标注2026年11月20日，未给出时分。",
         "why_it_matters": "SOEC商业项目的核心优势之一是利用外部热源减少电耗。该研究把这一优势转换为LCOH差异，并指出优势高度依赖风光资源组合，为项目选址、热源配置和竞争路线评估提供了可复核参数。",
@@ -82,7 +136,11 @@
       },
       "analysis_zh_html": "<p><strong>结论：</strong>100 MW SOEC技术经济模型显示，光热储能供热在评估场址将LCOH从6.13降至5.88美元/千克氢，但其优势受风光资源结构影响，且不是实证项目成本。</p>",
       "source_map": [
-        {"url": "https://doi.org/10.1016/j.ijhydene.2026.158180", "role": "主来源", "note": "已核对出版社页面元数据、摘要和Highlights；页面仅显示日期，无时分"}
+        {
+          "url": "https://doi.org/10.1016/j.ijhydene.2026.158180",
+          "role": "主来源",
+          "note": "已核对出版社页面元数据、摘要和Highlights；页面仅显示日期，无时分"
+        }
       ],
       "images": [],
       "documents": []
@@ -90,7 +148,7 @@
     {
       "category": "03_SOEC与电解制氢",
       "company": "Dynelectro",
-      "title": "Dynelectro冰岛250 kW SOEC示范披露2520小时系统级运行基准",
+      "title": "Dynelectro冰岛250 kW SOEC示范：713小时高负荷阶段平均电耗38.60 kWh/kg H₂",
       "original_title": "Dynelectro's SOEC Unit in Iceland delivers 86% LHV electrical efficiency at System Level with no stack degradation measurable, 3rd-party review confirms",
       "original_language": "en",
       "published": "2026-11-18（Energy Cluster Denmark页面显示；正文新闻稿日期为2026-11-17）",
@@ -100,35 +158,79 @@
       "why_relevant": "该近90天基准给出250 kW工业场址SOEC的系统级电耗、热耗、运行时长、堆供应商和后续放大路线，是评估SOEC商业化效率与耐久性的高价值实证数据。",
       "archive_status": "待GitHub Actions归档",
       "ai_analysis": {
-        "one_line": "Dynelectro在冰岛250 kW SOEC示范中披露2520小时平均系统电耗38.60 kWh/kg H₂和86% LHV电效率，第三方审阅称期间未检测到堆退化，但仍需更长周期与高负荷数据验证。",
+        "one_line": "据项目方披露，冰岛250 kW SOEC示范在第二阶段713小时高负荷运行中，电堆及SOEC辅助用电平均为38.60 kWh/kg H₂（约86% LHV电效率，不含蒸汽制备和地热循环）。2,520是包含调试和停机的逐小时记录数，不是该电耗的统计时长。",
         "key_facts": [
-          {"label": "系统规模", "value": "单模块250 kW Dynamic SOEC Electrolyser Unit（DEU）"},
-          {"label": "地点与场景", "value": "冰岛Húsavík，Syntholene Energy eSAF示范设施，耦合地热供热"},
-          {"label": "审阅数据周期", "value": "约2520小时，从调试到高负荷运行"},
-          {"label": "系统级电耗", "value": "平均38.60 kWh/kg H₂，对应86% LHV电效率"},
-          {"label": "堆电耗与辅助负荷", "value": "堆电耗34.90 kWh/kg H₂；辅助负荷约占系统电耗不足10%"},
-          {"label": "热耗", "value": "约8 kWh/kg H₂；电热合计约46.5 kWh/kg H₂；地热约提供系统总能耗的18%"},
-          {"label": "堆与系统构成", "value": "热箱集成10个SolydEra G8X固体氧化物堆，Dynelectro提供系统集成、电力电子和AC:DC控制"},
-          {"label": "退化结论边界", "value": "第三方审阅在该2520小时窗口内未检测到堆电压退化；不等同于全寿命零退化"},
-          {"label": "放大计划", "value": "250 kW模块拟作为未来5 MW动态电解平台的重复单元；公司称首个MW级装置计划于2027年春季运行"}
+          {
+            "label": "系统规模",
+            "value": "单模块250 kW Dynamic SOEC Electrolyser Unit（DEU）"
+          },
+          {
+            "label": "地点与场景",
+            "value": "冰岛Húsavík，Syntholene Energy eSAF示范设施，耦合地热供热"
+          },
+          {
+            "label": "审阅数据周期",
+            "value": "全试验涵盖2,520条小时记录（含调试和停机）；选定负荷运行合计1,478小时，最长连续选定负荷运行795小时"
+          },
+          {
+            "label": "系统级电耗",
+            "value": "第二阶段713小时高负荷平均38.60 kWh/kg H₂，对应约86% LHV电效率；不含蒸汽制备、地热循环及热输入"
+          },
+          {
+            "label": "堆电耗与辅助负荷",
+            "value": "同一高负荷阶段堆电耗34.90 kWh/kg H₂；供应商称辅助用电占比不足10%"
+          },
+          {
+            "label": "热耗",
+            "value": "约8 kWh/kg H₂；电热合计约46.5 kWh/kg H₂；地热约提供系统总能耗的18%（供应商口径，热输入不计入上述LHV电效率）"
+          },
+          {
+            "label": "堆与系统构成",
+            "value": "热箱集成10个SolydEra G8X固体氧化物堆，Dynelectro提供系统集成、电力电子和AC:DC控制；项目方另以第二阶段732小时观测中的9个活跃堆统计电压稳定性"
+          },
+          {
+            "label": "退化结论边界",
+            "value": "审阅在可用堆电压数据中未检测到退化，不等同于全寿命零退化；产氢量按净电流、假设100%法拉第效率估算，非独立流量实测"
+          },
+          {
+            "label": "放大计划",
+            "value": "250 kW模块拟作为未来5 MW动态电解平台的重复单元；公司称首个MW级装置计划于2027年春季运行"
+          }
         ],
-        "what_happened": "Energy Cluster Denmark转载Dynelectro新闻稿，披露Syntholene委托帝国理工学院Nigel Brandon教授审阅冰岛示范装置约2520小时运行数据。装置为250 kW SOEC模块，服务eSAF项目并利用地热供热。页面给出系统和堆电耗、热耗、辅助负荷及运行稳定性数据。",
+        "what_happened": "Energy Cluster Denmark转载Dynelectro新闻稿。Syntholene委托Nigel Brandon教授审阅冰岛示范装置数据。全试验有2,520条逐小时记录，包含调试及停机；报告电耗取第二阶段713小时高负荷数据。装置为250 kW SOEC模块，服务eSAF项目并利用地热供热。",
         "why_it_matters": "公开的系统级、而非仅堆级电耗，以及辅助负荷和热耗拆分，是SOEC项目可融资性和跨路线比较所需的关键数据。真实工业场址、第三方审阅和明确堆供应商，使该案例比实验室单电池效率更具竞争情报价值。",
-        "industry_significance": "如果后续在接近满负荷、更多启停和更长运行周期中维持相近效率和低退化，AC:DC控制与低温蒸汽/地热耦合可增强SOEC在eSAF和工业制氢场景的商业吸引力。目前证据只覆盖约2520小时，尚不足以确认全寿命成本和长期可用率。",
-        "competitive_context": "该系统采用SolydEra G8X堆，与Dynelectro的电力电子和AC:DC运行策略结合。相关Nature Communications论文在70片全堆上报告25000小时试验，并在初始调理后22000小时内实现平均0.05%/1000小时电压退化率，为现场2520小时结果提供技术背景，但两组试验条件和系统边界不同，不能直接等同。",
+        "industry_significance": "如果后续在接近满负荷、更多启停和更长运行周期中维持相近效率和低退化，AC:DC控制与低温蒸汽/地热耦合可增强SOEC在eSAF和工业制氢场景的商业吸引力。现有数据显示的是一次试验的有限运行窗口，尚不足以确认全寿命成本和长期可用率。",
+        "competitive_context": "该系统采用SolydEra G8X堆，与Dynelectro的电力电子和AC:DC运行策略结合。相关Nature Communications论文在70片全堆上报告25000小时试验，并在初始调理后22000小时内实现平均0.05%/1000小时电压退化率，为冰岛现场试验结果提供技术背景，但两组试验条件和系统边界不同，不能直接等同。",
         "follow_up": [
           "跟踪高负荷阶段的产氢量、容量因子、可用率、启停次数和维护记录",
           "核对第三方完整审阅报告及系统边界、计量方法和不确定度",
           "关注2027年春季首个MW级装置是否按期投运及其客户、规模和验收指标",
           "跟踪SolydEra G8X堆在更多工业场址的寿命、替换周期和成本",
-          "比较38.60 kWh/kg H₂系统电耗是否包含全部厂用电和蒸汽制备边界"
+          "跨项目比较时统一厂用电和蒸汽制备边界；38.60 kWh/kg H₂明确不含蒸汽制备及地热循环"
         ]
       },
-      "analysis_zh_html": "<p><strong>结论：</strong>冰岛250 kW SOEC示范提供了2520小时系统级效率和能耗拆分数据；“未检测到退化”仅适用于本次审阅窗口，仍需长期高负荷数据。</p>",
+      "analysis_zh_html": "<p><strong>结论：</strong>冰岛250 kW SOEC示范在第二阶段713小时高负荷运行中，电堆及辅助设备平均电耗为38.60 kWh/kg H₂，不含蒸汽制备及地热循环。2,520是含调试与停机的小时记录数；“未检测到退化”仅适用于审阅的堆电压数据。<a href=\"https://www.nasdaq.com/press-release/independent-review-syntholene-facility-confirms-world-class-proof-performance\">项目方披露及统计口径</a></p>",
       "source_map": [
-        {"url": "https://energycluster.dk/en/members/news/dynelectro-s-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms", "role": "主来源", "note": "已核对转载新闻稿正文中的250 kW、2520小时、电耗、热耗、地热占比、G8X堆和放大计划"},
-        {"url": "https://dynelectro.dk/news", "role": "官方栏目核对", "note": "Dynelectro官方新闻列表显示2026-11-17该条目；详情页当前返回404"},
-        {"url": "https://doi.org/10.1038/s41467-026-78001-1", "role": "技术背景", "note": "开放获取论文记录70片堆25000小时试验及稳定阶段退化率，作为AC:DC耐久性背景，不与现场2520小时结果混同"}
+        {
+          "url": "https://energycluster.dk/en/members/news/dynelectro-s-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms",
+          "role": "主来源",
+          "note": "供应商披露250 kW装置、热耗、G8X堆和放大计划；运行窗口及能耗边界采用项目方的详细披露"
+        },
+        {
+          "url": "https://dynelectro.dk/news",
+          "role": "官方栏目核对",
+          "note": "Dynelectro官方新闻列表显示2026-11-17该条目；详情页当前返回404"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41467-026-78001-1",
+          "role": "技术背景",
+          "note": "开放获取论文记录70片堆25000小时试验及稳定阶段退化率，作为AC:DC耐久性背景，不与冰岛现场试验结果混同"
+        },
+        {
+          "url": "https://www.nasdaq.com/press-release/independent-review-syntholene-facility-confirms-world-class-proof-performance",
+          "role": "项目方补充披露",
+          "note": "核实713小时高负荷电耗窗口、2,520条记录及蒸汽制备和地热循环排除项"
+        }
       ],
       "images": [],
       "documents": []
