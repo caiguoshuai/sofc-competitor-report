@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-21",
+  "summary": "新增1条跨技术路线固定式发电竞品情报：PowerCell公布美国SEK 4.4亿、27 MW装机/20 MW额定输出的PEM燃料电池项目订单；补充近90天基准1条：FuelCell Energy参与三年StabilityMax AI数据中心电源测试平台。两者均非已证实的SOFC/SOEC系统订单。巡检不完整：Ceres Regulatory News动态列表、三环集团新闻列表、宁波索福人新闻列表未能完整读取；壹石通官网无法访问，以上交所披露补查。已读取的其他固定来源及当期全网搜索未见更多可核实的高价值新增。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "PowerCell Group",
+      "title": "PowerCell获美国约4.4亿瑞典克朗PEM燃料电池订单，27 MW装机支持长时绿氢储能回发电",
+      "original_title": "PowerCell receives SEK 440 million order for utility-scale green hydrogen power generation installation in the US",
+      "original_language": "en",
+      "published": "2026-11-20（官方仅标日期，时分未披露）",
+      "author_or_org": "PowerCell Group",
+      "source": "PowerCell Group官方新闻稿",
+      "source_url": "https://powercellgroup.com/press-releases/powercell-receives-sek-440-million-order-for-utility-scale-green-hydrogen-power-generation-installation-in-the-us/",
+      "why_relevant": "PEM而非SOFC，但已披露公用事业级固定式燃料电池订单金额、装机和额定输出，可作为SOFC分布式发电与长时储能商业应用的跨路线基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "PowerCell取得价值4.4亿瑞典克朗的美国固定式PEM燃料电池订单，配置27 MW装机与20 MW额定输出，显示氢储能回发电已出现较大规模商业采购案例。",
+        "key_facts": [
+          {"label": "订单金额", "value": "SEK 440 million（4.4亿瑞典克朗）"},
+          {"label": "燃料电池装机容量", "value": "27 MW"},
+          {"label": "额定输出功率", "value": "20 MW"},
+          {"label": "交付周期", "value": "18–24个月"},
+          {"label": "项目地点及客户", "value": "美国南部；美国电力合作社，公告未披露名称"},
+          {"label": "技术路线及平台", "value": "PEM燃料电池；模块化PowerPod 3000，整合PS190系统、电力变换、冷却和控制"},
+          {"label": "运行场景", "value": "光伏余电制绿氢并长时储存，在夜间、低日照或额外用电需求时发电"}
+        ],
+        "what_happened": "2026年11月20日，PowerCell披露其美国子公司与一家美国电力合作社签署固定式燃料电池供货和集成协议。公司在项目约定范围内负责把客户储存的绿氢转化为电力，并计划在投运前进一步签订服务等级协议。",
+        "why_it_matters": "此次是有订单金额、系统功率和交付周期的商业合同披露，相比无约束力合作备忘录更有可追踪性。项目明确针对可再生能源波动和长时储能，可与SOFC在固定式供电上的产品定位比较。",
+        "industry_significance": "跨技术路线推断：若订单顺利交付，可能验证以绿氢为季节或长周期缓冲、通过燃料电池可调度发电的应用经济性，但本公告没有披露绿氢制取成本、往返效率、储氢容量、系统CAPEX或实际运营数据。不能把该PEM项目当作SOFC/SOEC装机。",
+        "competitive_context": "PowerCell选择PEM路线、容器化模块集成和能源编排控制；其价值主张偏动态供电和绿氢回发电，与持续高利用率的SOFC现场供电存在场景重叠，但未提供同工况效率或总拥有成本数据，无法得出优劣结论。",
+        "follow_up": [
+          "追踪客户及项目具体地点是否公开，以及合同执行里程碑",
+          "核对18–24个月交付周期中的设备验收、投运日期及实际输出功率",
+          "关注服务等级协议、储氢规模、全链路效率及水回收的实测数据"
+        ]
+      },
+      "analysis_zh_html": "<p>PowerCell披露美国公用事业级PEM燃料电池订单：SEK 4.4亿，27 MW装机、20 MW额定输出，预计18–24个月交付。属于SOFC固定式发电的跨技术路线对照，不是SOFC订单。</p>",
+      "source_map": [
+        {"url": "https://powercellgroup.com/press-releases/powercell-receives-sek-440-million-order-for-utility-scale-green-hydrogen-power-generation-installation-in-the-us/", "role": "官方原始新闻稿，核对订单、容量、交付及技术路线", "verified": true}
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "FuelCell Energy",
+      "title": "FuelCell Energy参与三年StabilityMax项目，将建设面向AI数据中心的燃料电池混合供电测试平台",
+      "original_title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
+      "original_language": "en",
+      "published": "2026-11-10（近90天基准资料，非本日增量）",
+      "author_or_org": "FuelCell Energy, Inc.",
+      "source": "FuelCell Energy官方投资者新闻稿",
+      "source_url": "https://investor.fce.com/press-releases/press-release-details/2026/FuelCell-Energy-to-Host-National-Laboratory-Supported-AI-Data-Center-Power-Testbed-in-Connecticut-Manufacturing-Facility/default.aspx",
+      "why_relevant": "美国国家实验室参与的AI数据中心动态负载与燃料电池集成供电验证计划，可为SOFC数据中心应用的控制和响应需求提供技术与商业基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "FuelCell Energy参与为期三年的StabilityMax项目，将在康涅狄格州建设AI数据中心燃料电池与储能、控制、电力电子协同的测试设施。",
+        "key_facts": [
+          {"label": "项目名称", "value": "StabilityMax"},
+          {"label": "周期", "value": "三年"},
+          {"label": "牵头机构", "value": "美国能源部National Laboratory of the Rockies（NLR）"},
+          {"label": "参与机构", "value": "FuelCell Energy、Argonne National Laboratory（ANL）"},
+          {"label": "测试设施", "value": "FuelCell Energy在美国康涅狄格州建设燃料电池测试设施"},
+          {"label": "验证内容", "value": "燃料电池、储能、先进控制和电力电子协同应对AI数据中心动态负载"},
+          {"label": "关键未披露指标", "value": "测试平台功率、预算、实测结果及具体电堆化学体系未在该公告明确给出"}
+        ],
+        "what_happened": "FuelCell Energy于2026年11月10日宣布参与NLR牵头、ANL参与的StabilityMax协作项目。NLR将构建数据中心负载曲线和模拟模型；ANL开展技术经济和生命周期分析；FuelCell Energy建设集成供电测试设施。",
+        "why_it_matters": "AI算力负载变化快，项目把设备性能评价拓展到控制响应、储能协同和电力电子集成，为燃料电池在数据中心场景的系统级适配提供公开验证方向。",
+        "industry_significance": "推断：该研究或帮助明确SOFC等燃料电池与电池储能协同承担基荷和快速功率波动的边界条件。公告目前只确认测试计划，不代表已经证明该方案的成本或可靠性优势。",
+        "competitive_context": "这是FuelCell Energy面向数据中心的系统验证项目，属于2026年11月10日的近90天背景基准；官方没有在该条新闻中明确电堆化学体系，不能凭厂商惯用路线把项目认定为SOFC。",
+        "follow_up": [
+          "关注测试平台装机规模与电堆类型的正式披露",
+          "跟踪AI数据中心负载阶跃响应、储能容量和系统稳定性实测",
+          "跟踪ANL技术经济分析及三年项目阶段成果"
+        ]
+      },
+      "analysis_zh_html": "<p>FuelCell Energy于2026年11月10日宣布参加三年StabilityMax项目，验证燃料电池、储能与电力电子协同支持AI数据中心动态负载。属近90天基准，而非当日新增；公告未明确电堆类型和平台功率。</p>",
+      "source_map": [
+        {"url": "https://investor.fce.com/press-releases/press-release-details/2026/FuelCell-Energy-to-Host-National-Laboratory-Supported-AI-Data-Center-Power-Testbed-in-Connecticut-Manufacturing-Facility/default.aspx", "role": "官方原始新闻稿，核对三年计划、合作机构、测试内容及未披露限制", "verified": true}
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
