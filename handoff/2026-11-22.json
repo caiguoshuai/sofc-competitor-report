@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-22",
+  "summary": "收录1条近90天重要基准：Elcogen与上海氢晨签署中国首批兆瓦级SOC项目供货协议；过去24小时已完成核查的固定来源及全网增量搜索未发现应收录的高价值新增。巡检不完整：三环集团官网新闻页无法读取可枚举的时间排序列表；宁波索福人新闻页仅返回不可读基础页、详情页连续3次超时；壹石通官网连续3次无法访问，已用上交所公告及可靠公开索引补查。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "Elcogen / 上海氢晨新能源科技有限公司（Shanghai HyEnergy）",
+      "title": "Elcogen与上海氢晨签署中国首批兆瓦级SOC项目供货协议",
+      "original_title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China",
+      "original_language": "en",
+      "published": "2026-09-15（近90天重要基准，非本日增量）",
+      "author_or_org": "Elcogen",
+      "source": "Elcogen官方新闻稿",
+      "source_url": "https://elcogen.com/elcogen-and-shanghai-hyenergy-advance-collaboration-on-commercial-deployment-of-solid-oxide-cell-technologies-in-china/",
+      "why_relevant": "双方已从合作框架推进到中国首批兆瓦级SOC项目供货协议，并以200 kW SOEC项目为既有工程基础，直接反映海外电池/电堆供应商与国内系统集成商的商业化协同。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "Elcogen与上海氢晨已签署中国首批兆瓦级SOC项目供货协议，合作由技术交流进入大规模示范项目供货阶段。",
+        "key_facts": [
+          {
+            "label": "协议进展",
+            "value": "双方已签署中国首批兆瓦级项目的供货协议"
+          },
+          {
+            "label": "项目状态",
+            "value": "正在共同推进多个大规模示范项目"
+          },
+          {
+            "label": "技术分工",
+            "value": "Elcogen供应固体氧化物电池、电堆和电堆模块；上海氢晨负责电堆模块、系统工程、集成及产业化能力"
+          },
+          {
+            "label": "目标平台",
+            "value": "标准化、可规模化的固体氧化物模块平台"
+          },
+          {
+            "label": "目标应用",
+            "value": "绿氢生产、热电联产和储能"
+          },
+          {
+            "label": "既有工程基准",
+            "value": "上海氢晨已完成中国一项200 kW SOEC系统项目"
+          },
+          {
+            "label": "未披露事项",
+            "value": "新闻稿未披露项目数量、单项目功率、合同金额、客户、地点、交付时间及验收指标"
+          }
+        ],
+        "what_happened": "Elcogen披露，其与上海氢晨在2026年3月签署合作备忘录、6月开展总部技术交流后，已为中国首批兆瓦级SOC项目签署供货协议，并继续推进多个大型示范项目。合作覆盖SOEC与SOFC，计划形成可重复、可规模化的模块平台。",
+        "why_it_matters": "该进展从非约束性的合作框架进入有供货协议和兆瓦级项目方向的商业阶段，比一般技术交流更能反映供应链绑定和项目落地意图；同时明确了海外核心部件供应与国内系统工程集成的分工。",
+        "industry_significance": "若首批项目按计划交付并形成运行数据，将为中国兆瓦级SOEC/SOFC模块化部署提供重要样板，也可能拉动电池、电堆模块、热管理和系统集成需求。现有披露没有合同金额、交付日期或性能验收数据，尚不能据此判断项目经济性、规模化交付能力或最终商业成功。",
+        "competitive_context": "Elcogen采用部件供应和技术支持模式，由上海氢晨完成国内系统集成与产业化；这一模式与Ceres的授权生态、以及由系统厂商自主集成核心堆栈的路线形成可比观察点。具体成本、效率、寿命和国产化比例尚未披露，不能进行定量优劣比较。",
+        "follow_up": [
+          "跟踪首批兆瓦级项目的客户、地点、单项目功率和交付时间",
+          "核对供货协议的合同金额、约束性条款以及电池、电堆和模块的实际供货范围",
+          "关注项目验收时披露的制氢电耗、发电效率、运行小时数、退化率和启停性能",
+          "跟踪标准化模块平台的规格、国产化比例及后续复制订单",
+          "确认既有200 kW SOEC项目的运行数据和第三方验收结果"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Elcogen与上海氢晨已为中国首批兆瓦级SOC项目签署供货协议，合作由技术框架进入大规模示范供货阶段；但合同金额、项目数量、交付时间和验收性能尚未披露。</p>",
+      "source_map": [
+        {
+          "url": "https://elcogen.com/elcogen-and-shanghai-hyenergy-advance-collaboration-on-commercial-deployment-of-solid-oxide-cell-technologies-in-china/",
+          "role": "主来源",
+          "note": "已核对发布日期、兆瓦级项目供货协议、双方分工、目标应用、200 kW SOEC既有项目和披露边界"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
