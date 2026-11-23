@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-23",
+  "summary": "收录1条官方项目库日期级更新/近90天重要基准：AVL List牵头的1 MW金属支撑固体氧化物高温电解槽项目仍在执行，目标将TRL从6提升至8、耐久性翻倍并面向系列化生产。过去24小时已完成核查的固定来源及全网增量搜索未发现其他应收录的高价值新增。巡检不完整：三环集团官网新闻页连续3次无可读时间排序列表；宁波索福人新闻页连续3次仅返回空壳或超时；壹石通官网连续3次不可访问，已用上交所公告及可靠公开索引补查。",
+  "items": [
+    {
+      "category": "03_SOEC与电解制氢",
+      "company": "AVL List GmbH",
+      "title": "FFG项目库更新：AVL推进1 MW金属支撑SOEC，目标TRL由6提升至8",
+      "original_title": "SO-MSC Electrolyzer",
+      "original_language": "de",
+      "published": "2026-11-22（来源仅标注日期，视为窗口候选；项目期2022-2029）",
+      "author_or_org": "Austrian Research Promotion Agency（FFG）",
+      "source": "FFG官方项目数据库",
+      "source_url": "https://projekte.ffg.at/projekt/9ebe433e-f36b-1410-85fb-00d3c07d99bb",
+      "why_relevant": "官方项目库确认AVL正在开发面向系列化生产的1 MW金属支撑高温SOEC，并给出TRL、耐久性和项目周期目标，是评估欧洲MW级SOEC技术路线与产业化节奏的重要基准。",
+      "archive_status": "待GitHub Actions归档",
+      "ai_analysis": {
+        "one_line": "AVL的1 MW金属支撑高温SOEC项目仍在执行，目标到2029年将TRL从6提升至8、耐久性翻倍并完成面向系列化生产的开发。",
+        "key_facts": [
+          {
+            "label": "项目规模",
+            "value": "1 MW高温固体氧化物电解槽"
+          },
+          {
+            "label": "技术路线",
+            "value": "金属支撑电池（metal-supported cells, MSC）"
+          },
+          {
+            "label": "项目状态",
+            "value": "进行中（laufend）"
+          },
+          {
+            "label": "项目周期",
+            "value": "2022年10月1日至2029年12月31日，共87个月"
+          },
+          {
+            "label": "牵头企业",
+            "value": "AVL List GmbH"
+          },
+          {
+            "label": "成熟度目标",
+            "value": "TRL由6提升至8（项目目标，非已实现结果）"
+          },
+          {
+            "label": "耐久性目标",
+            "value": "耐久性翻倍（项目目标，非已实现结果）"
+          },
+          {
+            "label": "产业化方向",
+            "value": "面向系列化生产准备"
+          },
+          {
+            "label": "未披露事项",
+            "value": "未披露实测效率、制氢电耗、成本、运行小时数、退化率、首个工业部署地点或验收数据"
+          }
+        ],
+        "what_happened": "FFG官方项目数据库在2026年11月22日日期级快照中列示SO-MSC Electrolyzer项目仍处于执行状态。项目由AVL List GmbH参与，开发1 MW金属支撑电池高温固体氧化物电解槽，并计划为系列化生产做准备；项目周期从2022年10月延续至2029年12月。",
+        "why_it_matters": "该项目同时给出兆瓦级系统、金属支撑电池和产业化准备三项关键信号，可用于持续跟踪欧洲SOEC从中试成熟度向工业化部署推进的节奏，并为电池结构、系统放大和制造路线的竞品比较提供明确基准。",
+        "industry_significance": "若项目目标按计划实现，金属支撑路线将为兆瓦级SOEC提供一种区别于常见陶瓷支撑结构的规模化选择，并可能改善耐久性与制造成本。但当前来源仅说明项目目标与状态，没有提供验证数据，因此不能判断效率、寿命、成本或商业竞争力已经达到预期。",
+        "competitive_context": "项目以1 MW、TRL 6至8和系列化生产准备为观察基准，适合与其他兆瓦级SOEC示范项目在功率、退化率、制造良率和交付节奏上持续对比。现有披露不足以对AVL与Ceres、Elcogen、Topsoe等路线作定量优劣判断。",
+        "follow_up": [
+          "跟踪首个工业部署伙伴、项目地点及FID阶段启动时间",
+          "核对1 MW系统的制氢电耗、蒸汽条件、动态响应和年运行小时数",
+          "关注金属支撑电池的退化率、热循环寿命、制造良率和堆级放大结果",
+          "跟踪TRL 8验收节点、第三方测试报告及系列化生产线规划",
+          "核对项目预算、公共资助金额、订单或商业示范合同"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>FFG官方项目库确认，AVL的1 MW金属支撑高温SOEC项目仍在执行，目标到2029年将TRL由6提升至8、耐久性翻倍并为系列化生产做准备；上述均为项目目标，来源未披露实测效率、成本或寿命数据。</p>",
+      "source_map": [
+        {
+          "url": "https://projekte.ffg.at/projekt/9ebe433e-f36b-1410-85fb-00d3c07d99bb",
+          "role": "主来源",
+          "note": "已核对项目状态、规模、技术路线、周期、参与方及TRL/耐久性/系列化生产目标"
+        },
+        {
+          "url": "https://projekte.ffg.at/projekt/9ebe433e-f36b-1410-85fb-00d3c07d99bb/pdf",
+          "role": "公开下载文件",
+          "note": "FFG项目数据库PDF快照，标注“Stand 22.11.2026”；供GitHub Actions保存原文件"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://projekte.ffg.at/projekt/9ebe433e-f36b-1410-85fb-00d3c07d99bb/pdf",
+          "filename": "FFG_SO-MSC_Electrolyzer_2026-11-22.pdf",
+          "description": "FFG官方项目数据库PDF快照"
+        }
+      ]
+    }
+  ]
+}
