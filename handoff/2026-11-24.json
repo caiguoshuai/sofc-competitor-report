@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-24",
+  "summary": "核心窗口内未发现达到收录阈值的重大新增；补充3条近90天高价值基准资料：Ceres与Centrica建立面向英国及欧洲多吉瓦级现场电源机会的合作，Delta与Centrica拟在12个月内建设英国SOFC示范并在3至5年内推进MW级方案，NTT DATA与Bloom Energy签署覆盖多个全球数据中心项目的900 MW现场电源协议。巡检不完整：三环集团官网为动态页面且未能完整枚举带发布时间的更新；宁波索福人新闻列表未返回可读正文及可靠发布时间；壹石通官网连续访问失败，已以上交所和巨潮资讯官方披露补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Ceres Power / Centrica",
+      "title": "Ceres与Centrica合作推进英国及欧洲多吉瓦级现场SOFC电源机会",
+      "original_title": "Centrica and Ceres sign strategic partnership to bring multi-GW on-site fuel cell power to the UK and Europe",
+      "original_language": "en",
+      "published": "2026-11-18（来源仅显示日期，无时分）",
+      "author_or_org": "Centrica plc / Ceres Power Holdings plc",
+      "source": "Centrica官方新闻稿",
+      "source_url": "https://www.centrica.com/media-centre/news/2026/centrica-and-ceres-sign-strategic-partnership-to-bring-multi-gw-on-site-fuel-cell-power-to-the-uk-and-europe/",
+      "why_relevant": "合作把Ceres固体氧化物技术与Centrica的能源供应、交易和服务能力结合，直接面向数据中心、AI算力中心及工业现场电源市场，并提出多吉瓦级机会。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Ceres获得Centrica这一英国能源服务渠道伙伴，合作目标是开发英国及欧洲多吉瓦级现场电源机会，但官方来源未披露已签客户、确定容量或部署时间表。",
+        "key_facts": [
+          {
+            "label": "市场范围",
+            "value": "英国及欧洲的商业和工业客户"
+          },
+          {
+            "label": "目标机会",
+            "value": "支持多吉瓦级、现场、独立于电网的电力需求；该表述不是已承诺订单容量"
+          },
+          {
+            "label": "应用场景",
+            "value": "数据中心、AI算力中心、先进制造、物流及配送中心等"
+          },
+          {
+            "label": "当前燃料与演进路径",
+            "value": "SOFC当前可使用天然气，并给出向沼气和氢气演进的路径；来源称技术适合与碳捕集结合"
+          },
+          {
+            "label": "Ceres职责",
+            "value": "支持项目开发、安装调试、远程监控、预测性维护和退役回收等全生命周期环节"
+          },
+          {
+            "label": "SOEC延伸",
+            "value": "Centrica还在探索将Ceres SOEC与其先进模块化反应堆计划结合，用于核能制绿色氢"
+          },
+          {
+            "label": "未披露事项",
+            "value": "未披露约束性采购量、客户、站点、首个项目规模、价格或投运时间"
+          }
+        ],
+        "what_happened": "Centrica与Ceres宣布合作，拟把Centrica的能源供应、交易、合同与服务能力，同Ceres的SOFC/SOEC技术及全球制造伙伴生态结合，为英国和欧洲提供可快速部署的现场电源。Ceres将参与从项目开发到运维和回收的全生命周期支持。",
+        "why_it_matters": "Ceres采用授权和制造伙伴模式，商业化速度取决于渠道、项目开发和服务能力。Centrica能够补齐客户获取、燃料供应、能源合同和现场服务环节，使Ceres技术从设备授权进一步接近可融资、可运维的能源服务方案。",
+        "industry_significance": "该合作说明欧洲电网接入延迟正推动数据中心和高耗能工业寻找现场SOFC。若后续形成标准化合同和可复制项目，可能扩大SOFC在英国及欧洲的可服务市场；但多吉瓦是市场机会表述，现阶段不能视为订单或在建容量。",
+        "competitive_context": "同一批近90天基准中，Bloom与NTT DATA披露了900 MW协议和2027年初始发货节点；Ceres与Centrica强调多吉瓦机会及能源服务模式，但没有给出确定部署容量。两者分别代表量化项目协议与渠道/服务平台合作，不能直接按容量等同比较。",
+        "follow_up": [
+          "追踪首个客户、站点、项目容量、燃料来源和投运时间",
+          "核对合作是否形成约束性设备采购、最低量承诺或长期能源服务合同",
+          "关注Centrica如何在电力交易、燃气供应和灵活性市场中整合SOFC资产",
+          "追踪SOEC与先进模块化反应堆耦合是否进入工程设计或示范阶段"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Ceres通过Centrica获得面向英国及欧洲数据中心和工业现场电源的能源服务渠道；多吉瓦为目标市场机会，官方尚未披露约束性订单、确定容量或部署时间表。</p>",
+      "source_map": [
+        {
+          "url": "https://www.centrica.com/media-centre/news/2026/centrica-and-ceres-sign-strategic-partnership-to-bring-multi-gw-on-site-fuel-cell-power-to-the-uk-and-europe/",
+          "role": "primary_official_source",
+          "note": "核对合作范围、应用场景、燃料路径、Ceres服务职责和SOEC延伸；未复制完整正文"
+        },
+        {
+          "url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+          "role": "competitive_context",
+          "note": "用于核对与Bloom量化部署协议的差异；不把多吉瓦机会表述视为已签容量"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Delta Electronics / Centrica / Ceres Power",
+      "title": "Delta与Centrica拟在英国建设SOFC示范并推进MW级离网电源",
+      "original_title": "Delta and Centrica launch scalable off-grid fuel cell power solution",
+      "original_language": "en",
+      "published": "2026-11-19（来源仅显示日期，无时分）",
+      "author_or_org": "Centrica plc / Delta Electronics, Inc.",
+      "source": "Centrica官方新闻稿",
+      "source_url": "https://www.centrica.com/media-centre/news/2026/delta-and-centrica-launch-scalable-off-grid-fuel-cell-power-solution/",
+      "why_relevant": "该合作为Ceres授权技术提供了明确的欧洲示范与MW级产品化路径，并披露60%电效率、12个月示范窗口和3至5年商业化目标。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Delta与Centrica计划在12个月内建立英国SOFC示范站，并以3至5年实现MW级快速部署方案为目标，给出了Ceres授权技术进入欧洲数据中心现场电源市场的阶段性路线。",
+        "key_facts": [
+          {
+            "label": "技术来源",
+            "value": "Delta SOFC采用Ceres授权的固体氧化物技术"
+          },
+          {
+            "label": "首个里程碑",
+            "value": "计划在英国于未来12个月内建立示范站"
+          },
+          {
+            "label": "中期目标",
+            "value": "未来3至5年交付MW级、可快速部署的天然气发电方案"
+          },
+          {
+            "label": "电效率",
+            "value": "官方称使用天然气时电效率达到60%"
+          },
+          {
+            "label": "官方对比基准",
+            "value": "新闻稿称现场及备用发电常用的开式循环燃气轮机电效率为35%至42%"
+          },
+          {
+            "label": "目标市场",
+            "value": "英国和欧洲的数据中心及其他高耗能行业"
+          },
+          {
+            "label": "未披露事项",
+            "value": "未披露示范站地点、容量、客户、设备数量、资本开支或约束性采购量"
+          }
+        ],
+        "what_happened": "Centrica与Delta宣布建立基础设施合作，以SOFC作为英国及欧洲离网现场电源的首发技术。双方给出从英国示范站到MW级天然气发电方案的时间路线，并由Centrica负责能源系统与市场能力、Delta提供制造和电力电子能力。",
+        "why_it_matters": "Ceres的授权模式需要制造伙伴把电池技术转化为标准化设备，再由能源服务商完成项目开发和客户交付。Delta与Centrica的分工把技术授权、规模制造、数据中心基础设施和能源服务连接起来，是判断Ceres生态能否形成商业部署的重要验证点。",
+        "industry_significance": "60%电效率与较短部署周期若能在示范站得到第三方验证，将强化SOFC相对小型燃气轮机在受限电网市场的竞争力。现有数据来自合作方新闻稿，尚无示范运行、可用率、排放、全寿命成本或第三方验收结果。",
+        "competitive_context": "该方案的12个月示范与3至5年MW级目标仍早于规模交付阶段；Bloom与NTT DATA已披露900 MW协议和2027年发货节点。Delta/Ceres路线的竞争重点将是示范站能否按期运行、60%效率能否在系统边界下复现，以及设备和能源服务成本。",
+        "follow_up": [
+          "追踪英国示范站的地点、额定功率、客户、许可和开工时间",
+          "核对60%电效率的口径、负荷点、燃料低位/高位热值及辅助功耗边界",
+          "关注MW级产品的模块尺寸、单位资本成本、维护周期和保修条件",
+          "追踪Delta是否披露Ceres授权产线、产能和欧洲设备订单"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Delta与Centrica给出英国SOFC示范和MW级产品化路线，但地点、容量和客户仍未披露；60%电效率需要后续示范数据验证。</p>",
+      "source_map": [
+        {
+          "url": "https://www.centrica.com/media-centre/news/2026/delta-and-centrica-launch-scalable-off-grid-fuel-cell-power-solution/",
+          "role": "primary_official_source",
+          "note": "核对合作方、Ceres授权关系、示范与商业化时间表、效率及应用场景；未复制完整正文"
+        },
+        {
+          "url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+          "role": "competitive_context",
+          "note": "用于比较已披露量化项目与仍处示范路线阶段的差异"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy / NTT DATA",
+      "title": "NTT DATA与Bloom签署全球数据中心900 MW现场电源协议",
+      "original_title": "NTT DATA Announces Agreement with Bloom Energy for 900 MW of Onsite Power Generation Across Multiple Data Center Projects",
+      "original_language": "en",
+      "published": "2026-11-05",
+      "author_or_org": "NTT DATA / Bloom Energy",
+      "source": "Bloom Energy官方新闻稿",
+      "source_url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+      "why_relevant": "900 MW量化协议直接把Bloom SOFC用于全球多个数据中心项目的主电源，是AI算力现场供电商业化规模的重要基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "NTT DATA计划在全球多个数据中心项目部署900 MW Bloom现场燃料电池，初始发货自2027年开始；这是Bloom披露的最大国际项目，但实际部署量和时间仍受前瞻性风险约束。",
+        "key_facts": [
+          {
+            "label": "协议规模",
+            "value": "900 MW现场电源，覆盖全球多个数据中心项目"
+          },
+          {
+            "label": "应用角色",
+            "value": "作为数据中心主电源，支持新增容量和AI基础设施需求"
+          },
+          {
+            "label": "初始发货",
+            "value": "计划自2027年开始"
+          },
+          {
+            "label": "项目地位",
+            "value": "Bloom官方称其为公司迄今最大国际项目"
+          },
+          {
+            "label": "扩展方向",
+            "value": "合作设计为可扩展至NTT DATA全球数据中心组合，并达到吉瓦级"
+          },
+          {
+            "label": "部署特征",
+            "value": "模块化、可分阶段扩展；官方称无燃烧、低本地空气排放、低用水和低噪声"
+          },
+          {
+            "label": "风险边界",
+            "value": "新闻稿将部署MW数、扩展、发货起始时间及区域支持效果列为前瞻性陈述，实际结果可能不同"
+          }
+        ],
+        "what_happened": "NTT DATA与Bloom Energy宣布一项覆盖多个全球数据中心项目的900 MW现场电源协议。NTT Global Data Centers计划用Bloom燃料电池作为主电源，初始发货预计从2027年开始，后续可随数据中心建设分阶段扩展。",
+        "why_it_matters": "该协议把SOFC从单站或百MW级机会推进到接近吉瓦级的全球数据中心组合，直接验证电网接入瓶颈下的“time-to-power”价值。对竞争情报而言，发货节奏、站点许可、实际投运容量和收入确认将是判断协议兑现度的关键。",
+        "industry_significance": "若900 MW按计划部署，SOFC将成为大型全球数据中心运营商的主电源组成部分，并可能带动制造产能、天然气接入、运维和供应链扩张。当前来源是协议公告而非已投运项目，不能把900 MW全部视为已安装或已验收容量。",
+        "competitive_context": "与Ceres–Centrica的多吉瓦市场合作和Delta–Centrica的示范路线相比，本协议给出了明确容量与2027年初始发货节点，商业确定性信息更具体；但来源未披露站点、单站规模、价格、合同期限或最低采购义务，仍需后续文件验证。",
+        "follow_up": [
+          "追踪首批项目地点、单站规模、许可、天然气供应和并网/离网架构",
+          "核对2027年初始发货是否按期发生及累计确认收入",
+          "关注Bloom为900 MW需求扩充制造产能、供应商和服务网络的计划",
+          "追踪协议是否披露合同价值、最低采购义务、取消条款和项目融资安排"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>NTT DATA与Bloom披露900 MW全球数据中心现场电源协议并计划2027年开始发货；900 MW是协议规模，不是已安装容量。</p>",
+      "source_map": [
+        {
+          "url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+          "role": "primary_official_source",
+          "note": "核对协议规模、应用角色、初始发货、项目地位、部署特征及前瞻性风险；未复制完整正文"
+        },
+        {
+          "url": "https://www.centrica.com/media-centre/news/2026/centrica-and-ceres-sign-strategic-partnership-to-bring-multi-gw-on-site-fuel-cell-power-to-the-uk-and-europe/",
+          "role": "competitive_context",
+          "note": "用于区分量化部署协议与多吉瓦市场机会合作"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
