@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-29",
+  "summary": "过去24小时核心窗口内未发现新的高价值情报；补充2条近90天重要基准资料：Doosan Fuel Cell披露与内浦绿色能源签订480亿韩元、为期10年的燃料电池系统长期维护合同，但公示未说明燃料电池技术路线；美国DOE/NETL当前SOFC项目页面将天然气SOFC-燃气轮机混合系统定位为数据中心专用分布式电源方向，并提出25–50 kW现场示范。巡检不完整：Bloom Resources/Events、Ceres Events和Mitsubishi Power Events未显示页面发布或更新时间；Doosan Fuel Cell部分IR资料未显示日期且DART原始公示页面两次读取失败；宁波索福人公开新闻索引仍停留在2025年9月；壹石通官网新闻入口无法有效枚举，已用上交所公告索引补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Doosan Fuel Cell Co., Ltd. / Naepo Green Energy Co., Ltd.",
+      "title": "Doosan Fuel Cell签订480亿韩元、为期10年的燃料电池系统长期维护合同",
+      "original_title": "단일판매ㆍ공급계약체결",
+      "original_language": "ko-KR",
+      "published": "2026-11-27 09:55:29（韩国时间；监管披露时间，作为近90天基准补充）",
+      "author_or_org": "Doosan Fuel Cell Co., Ltd. / 韩国金融监督院DART",
+      "source": "韩国金融监督院DART公示及公开监管镜像",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800155",
+      "why_relevant": "十年期运维合同提供了Doosan燃料电池系统存量项目服务收入和全生命周期商业模式的量化样本；公示未说明电池类型，不能认定为SOFC合同。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Doosan Fuel Cell获得480亿韩元、为期10年的燃料电池电站长期维护合同，强化其服务收入可见性，但披露未说明PAFC、SOFC或其他技术路线。",
+        "key_facts": [
+          {
+            "label": "合同金额",
+            "value": "48,000,000,000韩元，不含增值税"
+          },
+          {
+            "label": "营收占比",
+            "value": "相当于公示所列2025年合并营收454,800,000,000韩元的10.55%"
+          },
+          {
+            "label": "合同对方",
+            "value": "Naepo Green Energy Co., Ltd.（内浦绿色能源）"
+          },
+          {
+            "label": "合同内容",
+            "value": "Doosan提供主设备的燃料电池发电站之长期维护服务（LTSA）"
+          },
+          {
+            "label": "合同周期",
+            "value": "2026-11-26至2036-11-30；公示说明结束日为服务开始后10年"
+          },
+          {
+            "label": "付款条件",
+            "value": "无合同金或预付款；服务费按季度支付"
+          },
+          {
+            "label": "供应地区",
+            "value": "韩国国内"
+          },
+          {
+            "label": "技术路线限制",
+            "value": "公示只写“燃料电池系统”，未披露电池类型、装机功率或设备数量"
+          }
+        ],
+        "what_happened": "Doosan Fuel Cell于11月27日披露，与内浦绿色能源签订燃料电池系统长期维护合同，服务对象为Doosan提供主设备的燃料电池发电站。合同自2026年11月26日起执行，期限10年，合同额480亿韩元。",
+        "why_it_matters": "该合同不是一次性设备销售，而是覆盖十年的运维服务，可用于观察Doosan如何把已交付燃料电池电站转化为持续服务收入。合同总额相当于其披露口径最近年度营收的10.55%，具有较高商业重要性。",
+        "industry_significance": "长期维护合同反映燃料电池电站商业化竞争不仅取决于设备价格和效率，也取决于可用率保障、备件、检修和长期服务能力。由于公示未披露电池类型及电站容量，其对SOFC业务的直接贡献目前无法确认。",
+        "competitive_context": "Doosan同时经营PAFC与SOFC产品，本次公示没有给出型号或技术路线，因此不能与其2026年SOFC电堆出口合同合并计算，也不能据480亿韩元倒推出SOFC装机规模。",
+        "follow_up": [
+          "核对内浦绿色能源项目的燃料电池技术路线、装机容量和投运时间",
+          "追踪合同金额、服务开始日或期限是否发生修订",
+          "关注Doosan后续是否披露LTSA收入确认、可用率或服务毛利",
+          "比较Doosan PAFC与SOFC项目的运维周期、备件模式和服务收入结构"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Doosan取得480亿韩元、为期10年的燃料电池电站LTSA，展示了持续服务收入模式；来源未披露技术路线，不能将其认定为SOFC订单。</p>",
+      "source_map": [
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800155",
+          "source_type": "primary_regulatory_filing",
+          "verified_at": "2026-11-29T08:33:34+08:00",
+          "note": "DART回执号20261127800155；本次研究工具两次读取失败，GitHub Actions继续尝试浏览器归档官方页面。"
+        },
+        {
+          "url": "https://invest.kiwoom.com/inv/disclosure_detail?code=01&date=2026.11.27&keyword=%EB%91%90%EC%82%B0%ED%93%A8%EC%96%BC%EC%85%80&seq=00118302&stockCode=&tp=&type=02",
+          "source_type": "regulatory_filing_mirror",
+          "verified_at": "2026-11-29T08:33:34+08:00",
+          "note": "逐项读取并核对合同金额、营收占比、对方、周期、付款条件、供应地区和公示备注。"
+        },
+        {
+          "url": "https://koreadisclosures.com/archive/company/01412725",
+          "source_type": "regulatory_index_cross_check",
+          "verified_at": "2026-11-29T08:33:34+08:00",
+          "note": "以相同DART回执号交叉核对披露主体、日期和公示类型。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "美国能源部国家能源技术实验室（DOE/NETL）",
+      "title": "DOE/NETL将SOFC-燃气轮机混合系统纳入数据中心专用电源路线，规划25–50 kW现场示范",
+      "original_title": "Solid Oxide Fuel Cell (SOFC) Program",
+      "original_language": "en",
+      "published": "官网当前页面未标注发布时间；2026-11-29核验，作为近90天基准资料补充",
+      "author_or_org": "U.S. Department of Energy / National Energy Technology Laboratory",
+      "source": "DOE/NETL官方网站",
+      "source_url": "https://netl.doe.gov/centers-of-excellence/oil-gas/power-fuels-chemicals/fuel-cells",
+      "why_relevant": "官方项目页面明确把天然气SOFC-燃气轮机混合系统与高可靠数据中心现场供电相连接，并披露现场示范功率范围和研发重点。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "DOE/NETL正在把天然气SOFC-燃气轮机混合系统定位为高可靠数据中心分布式电源，并规划25–50 kW现场示范，但页面未给出时间表、承包方或预算。",
+        "key_facts": [
+          {
+            "label": "示范规模",
+            "value": "规划25–50 kW天然气SOFC嵌入式燃气轮机现场示范"
+          },
+          {
+            "label": "目标场景",
+            "value": "高可靠Super Intelligence数据中心专用分布式电源"
+          },
+          {
+            "label": "效率区间",
+            "value": "官网称SOFC典型电效率为50%–60% LHV，SOFC-GT混合系统为60%–80% LHV"
+          },
+          {
+            "label": "燃料",
+            "value": "重点路线为天然气，也讨论生物气和煤基合成气的燃料灵活性"
+          },
+          {
+            "label": "控制方向",
+            "value": "利用SI/ML控制管理SOFC与燃气轮机集成的稳定性、效率和部件保护"
+          },
+          {
+            "label": "关键工程变量",
+            "value": "温度和压力、燃气轮机转速、燃料利用率、电流、热管理、总电阻、两类设备尺寸匹配及阴极过量空气流量"
+          },
+          {
+            "label": "披露缺口",
+            "value": "未披露示范地点、启动时间、项目预算、承包方或具体设备型号"
+          }
+        ],
+        "what_happened": "DOE/NETL当前SOFC项目页面将SOFC嵌入式燃气轮机列为面向高功率、低成本分布式发电的重点技术，并明确提出面向高可靠数据中心的25–50 kW天然气SOFC-GT现场示范。页面同时列出效率目标、控制策略和关键集成变量。",
+        "why_it_matters": "这是美国官方研发机构把SOFC与数据中心电力缺口直接连接的项目路线信号。虽然示范规模较小，但其目标是验证混合系统稳定控制和部件保护，为后续更高功率部署降低工程风险。",
+        "industry_significance": "SOFC-GT利用SOFC高温尾气驱动燃气轮机，理论上可提高系统效率和功率密度，适合持续负荷场景。对数据中心而言，该路线可能与纯SOFC模块、传统燃气轮机及混合微电竞争；实际商业价值仍取决于可靠性、动态响应、成本和维护复杂度。",
+        "competitive_context": "Bloom等商业厂商主要以模块化SOFC直接提供现场电力，NETL路线进一步引入燃气轮机以回收高温能量。官网给出的60%–80% LHV为项目路线范围，不是本次25–50 kW示范已实现的实测结果。",
+        "follow_up": [
+          "追踪25–50 kW现场示范的项目编号、承包方、地点、预算和启动时间",
+          "核对示范系统的实测净效率、功率密度、启停时间和负荷跟随能力",
+          "关注SI/ML控制策略的公开算法、传感器配置和安全边界",
+          "比较混合SOFC-GT与纯SOFC数据中心方案的资本开支、维护周期和可用率"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>DOE/NETL把SOFC-GT混合系统明确纳入数据中心现场电源研发路线，并规划25–50 kW示范；效率区间属于项目路线描述，尚非该示范的实测成果。</p>",
+      "source_map": [
+        {
+          "url": "https://netl.doe.gov/centers-of-excellence/oil-gas/power-fuels-chemicals/fuel-cells",
+          "source_type": "government_official_program_page",
+          "verified_at": "2026-11-29T08:33:34+08:00",
+          "note": "读取当前可见正文，核对示范功率、目标场景、效率区间、燃料范围、控制方向和工程变量；页面未标注发布时间。"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
