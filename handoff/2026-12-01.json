@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-01",
+  "summary": "今日重点：据Reuters基于Bloomberg对得州空气质量许可申请的报道，SpaceX拟在得州Starbase大型AI数据中心使用Bloom Energy燃料电池，申请披露的计划发电容量约4.3GW；该项目仍处许可申请阶段，SpaceX与Bloom Energy尚未公开确认商业合同。另收录两篇2026年11月30日刊载的SOFC研究，分别涉及平板/扁管结构热循环应力差异和520°C低温SOFC单相三重导电电解质。巡检不完整：Bloom Energy Resources未提供可靠发布/更新时间；三环集团、宁波索福人、壹石通官网无法完整枚举所有带可靠时间的新建或更新页面，已通过官方公告栏目或可靠公开索引补查。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Bloom Energy / SpaceX",
+      "title": "SpaceX在得州许可申请中拟为Starbase AI数据中心配置约4.3GW Bloom燃料电池",
+      "original_title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+      "original_language": "en",
+      "published": "2026-12-01T06:32:00+08:00",
+      "author_or_org": "Reuters；原始线索来自Bloomberg对得州空气质量许可申请的报道",
+      "source": "Reuters基于Bloomberg对Texas Commission on Environmental Quality许可申请的报道",
+      "source_url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+      "why_relevant": "约4.3GW若获批并实际部署，将显著扩大SOFC在AI数据中心自备电源中的单体项目规模，但目前仅能确认许可申请披露与媒体报道，不能视为已签订单或已建成容量。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "SpaceX的得州许可申请据报道列出约4.3GW Bloom燃料电池用于Starbase AI数据中心，但项目仍处申请阶段且双方未确认合同，当前应按重大潜在项目而非确定订单跟踪。",
+        "key_facts": [
+          {
+            "label": "计划发电容量",
+            "value": "约4.3GW"
+          },
+          {
+            "label": "应用场景",
+            "value": "得州Starbase大型AI数据中心供电"
+          },
+          {
+            "label": "许可申请日期",
+            "value": "2026年11月13日"
+          },
+          {
+            "label": "申报主体",
+            "value": "SpaceX"
+          },
+          {
+            "label": "设备供应商",
+            "value": "许可申请据报道列出Bloom Energy燃料电池"
+          },
+          {
+            "label": "项目用途",
+            "value": "申请称数据中心将用于训练SpaceX规划中的Starmind轨道数据中心卫星网络AI模型"
+          },
+          {
+            "label": "项目状态",
+            "value": "空气质量许可申请阶段；SpaceX与Bloom Energy未回应Reuters置评请求"
+          }
+        ],
+        "what_happened": "Reuters于2026年11月30日22:32 UTC报道，Bloomberg查阅的一份得州空气质量许可申请显示，SpaceX拟在Starbase的大型AI数据中心使用Bloom Energy燃料电池，计划安装发电容量约4.3GW。申请日期为11月13日，并称该数据中心将训练SpaceX规划中的Starmind轨道数据中心卫星网络AI模型。Reuters同时指出，SpaceX和Bloom Energy未立即回应置评请求。",
+        "why_it_matters": "4.3GW远超现有多数公开SOFC数据中心项目，若最终取得许可、签约并分期落地，将成为Bloom产能、供应链和现场部署能力的重大压力测试，也会强化SOFC作为绕开电网接入瓶颈的AI基础设施电源路线。对竞品监测而言，后续任何合同、设备采购、工厂扩产或项目分期信息都可能改变全球SOFC需求预期。",
+        "industry_significance": "该申请说明超大规模AI项目正在把燃料电池纳入吉瓦级现场供电方案评估。不过空气质量许可申请不等同于建设许可全部完成、商业合同生效、融资落实或设备投产；公开信息也未披露交付节奏、设备数量、系统效率、气源、资本开支和碳排放处置。因此4.3GW应视为申报的计划容量，而非已实现装机。",
+        "competitive_context": "Bloom与NTT DATA于2026年11月公开的协议规模为900MW，初始交付计划从2027年开始。按公开名义容量计算，SpaceX申请中的约4.3GW约为900MW的4.8倍，但两者状态不同：NTT DATA为公开协议，SpaceX事项目前仅见许可申请与媒体报道，不能直接等同比较订单确定性。",
+        "follow_up": [
+          "获取并核对TCEQ完整申请附件、设备清单、排放计算和审查状态",
+          "追踪SpaceX或Bloom Energy是否确认合同、采购规模及商业条款",
+          "追踪4.3GW是否分期建设，以及首期容量、开工和投运时间",
+          "核对天然气供应、碳排放方案、并网或离网架构及备用电源配置",
+          "追踪Bloom制造产能、关键部件供应商和交付周期是否因此调整"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>SpaceX许可申请据报道列出约4.3GW Bloom燃料电池用于Starbase AI数据中心。该规模具有重大行业意义，但目前仍是监管申请与媒体披露，双方未确认商业合同，不能按确定订单或已建成装机统计。</p>",
+      "source_map": [
+        {
+          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+          "role": "fresh_event_evidence",
+          "note": "核对报道时间、约4.3GW计划容量、11月13日许可申请、Starbase AI数据中心用途、Starmind用途及双方未回应置评；未复制完整正文"
+        },
+        {
+          "url": "https://www.nttdata.com/en-gb/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+          "role": "competitive_baseline",
+          "note": "用于核对Bloom与NTT DATA公开的900MW协议及2027年开始初始交付的既有基准"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Journal of Power Sources研究团队",
+      "title": "热循环模型显示平板SOFC在特定工况下第一主应力比扁管结构高约26.2%",
+      "original_title": "Influence of temperature and thermal cycling on thermal stresses in solid oxide fuel cells",
+      "original_language": "en",
+      "published": "2026-11-30",
+      "author_or_org": "Fuxing Miao, Yuxing Hu, Qi Xu, Chengtian Wang；Journal of Power Sources",
+      "source": "Elsevier ScienceDirect期刊页面与DOI元数据",
+      "source_url": "https://doi.org/10.1016/j.jpowsour.2026.241191",
+      "why_relevant": "论文对平板与扁管SOFC在热循环中的应力响应给出量化比较，可为启停策略、结构选择和热管理设计提供可跟踪的技术基准。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "热-化学-力耦合模型表明，扁管SOFC在多次热循环中表现出更稳定的第一主应力，而平板结构在700°C、5°C/min工况下第一主应力约高26.2%。",
+        "key_facts": [
+          {
+            "label": "研究对象",
+            "value": "平板SOFC与扁管SOFC"
+          },
+          {
+            "label": "模型方法",
+            "value": "热-化学-力耦合有限元模型"
+          },
+          {
+            "label": "升温速率范围",
+            "value": "10–60°C/min"
+          },
+          {
+            "label": "应力波动比较",
+            "value": "在10–60°C/min范围内，平板SOFC的升温速率应力波动高约7%"
+          },
+          {
+            "label": "结构差异",
+            "value": "在700°C、5°C/min条件下，平板SOFC第一主应力比扁管结构高约26.2%"
+          },
+          {
+            "label": "多循环表现",
+            "value": "扁管SOFC在多次循环中保持较稳定的第一主应力"
+          },
+          {
+            "label": "论文信息",
+            "value": "Journal of Power Sources 693 (2026), Article 241191；DOI 10.1016/j.jpowsour.2026.241191"
+          }
+        ],
+        "what_happened": "研究团队建立了平板和扁管SOFC的热-化学-力耦合有限元模型，用于比较瞬态升温和多次热循环对电池内部热应力分布的影响。期刊页面给出的研究要点显示，扁管结构在多循环下应力更稳定，平板结构在特定温度和升温速率下承受更高第一主应力。",
+        "why_it_matters": "SOFC启停和负荷变化中的温度梯度会导致电解质裂纹或断裂。该研究提供了结构层面的量化差异，可用于竞品电堆几何结构、热管理策略、允许升温速率和启停耐久性分析。",
+        "industry_significance": "结果支持扁管结构可能具有更好的热冲击容忍度，但公开摘要未给出实验寿命验证、材料体系、几何尺度和制造成本的完整对比，因此不能仅凭模型结果断言扁管路线在商业系统中全面优于平板路线。",
+        "competitive_context": "平板结构通常有利于功率密度和规模制造，管式或扁管结构则常以热机械稳健性见长。该论文为这一工程权衡提供了新的定量模型证据，但尚不足以直接对应具体厂商电堆寿命或系统可用率。",
+        "follow_up": [
+          "获取全文核对材料参数、边界条件、几何尺寸和网格敏感性",
+          "确认模型是否经热循环实验、裂纹统计或失效样品验证",
+          "跟踪不同升温速率下的最大允许温差和安全启停曲线",
+          "比较模型结论与主流平板、扁管和管式商业电堆的实测退化率"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>模型结果显示扁管SOFC在热循环应力稳定性方面具有潜在优势；但公开信息主要是数值模拟结果，仍需全文参数和实验验证才能用于厂商路线优劣判断。</p>",
+      "source_map": [
+        {
+          "url": "https://doi.org/10.1016/j.jpowsour.2026.241191",
+          "role": "primary_paper_metadata",
+          "note": "核对论文标题、作者、期刊、DOI、刊载日期及公开摘要和Highlights中的量化结果；未保存或复制受版权保护全文"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "Journal of Power Sources研究团队",
+      "title": "Fe/Co比例调控的BFCS8单相电解质在520°C实现0.142S/cm离子电导率和708mW/cm²峰值功率密度",
+      "original_title": "Suppressing electronic conduction in triple-conducting perovskite BaFe0.8Co0.1Sc0.1O3-δ electrolyte for high-performance LT-SOFCs via Fe/Co ratio tuning",
+      "original_language": "en",
+      "published": "2026-11-30",
+      "author_or_org": "Jiayao Zhang, Yuchang Li, Zhengyu Hu, Yunjuan He, Yuzheng Lu, Ligang Wang；Journal of Power Sources",
+      "source": "Elsevier ScienceDirect期刊页面与DOI元数据",
+      "source_url": "https://doi.org/10.1016/j.jpowsour.2026.241211",
+      "why_relevant": "该研究给出低温SOFC单相三重导电钙钛矿电解质在520°C下的电导率、功率密度和开路电压数据，直接关联低温化路线的材料选择和电子泄漏控制。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "通过提高Fe/Co比例抑制电子导电，BFCS8单相电解质在520°C实现0.142S/cm总双离子电导率、708mW/cm²峰值功率密度和1.018V开路电压。",
+        "key_facts": [
+          {
+            "label": "材料体系",
+            "value": "BaFe0.8Co0.1Sc0.1O3-δ（BFCS8）单相三重导电钙钛矿"
+          },
+          {
+            "label": "测试温度",
+            "value": "520°C"
+          },
+          {
+            "label": "总双离子电导率",
+            "value": "0.142S/cm（O²⁻/H⁺）"
+          },
+          {
+            "label": "估算质子电导率",
+            "value": "0.092S/cm，采用BZCY阻挡层估算"
+          },
+          {
+            "label": "峰值功率密度",
+            "value": "708mW/cm²"
+          },
+          {
+            "label": "开路电压",
+            "value": "1.018V"
+          },
+          {
+            "label": "论文信息",
+            "value": "Journal of Power Sources 693 (2026), Article 241211；DOI 10.1016/j.jpowsour.2026.241211"
+          }
+        ],
+        "what_happened": "研究团队设计了BaFe_xCo_0.9-xSc_0.1O3-δ系列单相三重导电钙钛矿，通过系统调节Fe/Co比例降低电子电导、扩大带隙并改善电极界面势差。公开摘要显示，最优BFCS8在520°C下取得较高离子电导率和电池功率密度。",
+        "why_it_matters": "低温SOFC材料需要兼顾快速离子传输和低电子泄漏。该工作显示通过单相成分调控即可获得较高性能，潜在上可减少对双相异质结构的依赖，为电解质粉体配方、烧结工艺和低温电堆开发提供候选路线。",
+        "industry_significance": "若单相BFCS8在长期运行、热循环和实际燃料条件下保持稳定，可能简化低温SOFC电解质制造并降低界面复杂度。但公开数据尚未覆盖寿命、红氧循环、CO2/水汽耐受性、机械强度、规模化烧结窗口和材料成本，因此目前属于高潜力实验室指标。",
+        "competitive_context": "低温SOFC路线普遍在离子电导、电子泄漏和电极兼容性之间权衡。BFCS8的708mW/cm²与1.018V开路电压说明电子导电得到一定抑制，但不同论文的电池结构、面积、燃料、测试方法和稳定性条件不同，不能据此直接排名商业材料路线。",
+        "follow_up": [
+          "获取全文核对有效电池面积、燃料与空气流量、厚度及电极配置",
+          "追踪500小时以上稳定性、热循环和红氧循环数据",
+          "核对BFCS8与电极、封接材料及互连体的化学相容性",
+          "评估粉体合成、烧结温度、Sc用量和规模化制造成本",
+          "关注独立团队复现和大面积电池验证"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>BFCS8通过Fe/Co比例调控在520°C获得较高离子电导率和峰值功率密度，显示单相低温SOFC电解质潜力；商业价值仍取决于长期稳定性、兼容性和制造成本验证。</p>",
+      "source_map": [
+        {
+          "url": "https://doi.org/10.1016/j.jpowsour.2026.241211",
+          "role": "primary_paper_metadata",
+          "note": "核对论文标题、作者、期刊、DOI、刊载日期，以及公开摘要和Highlights中的电导率、功率密度、开路电压等指标；未保存或复制受版权保护全文"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
