@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "summary": "核心窗口内固定信源与全网增量搜索未发现高价值新增；补充1条近90日重要基准：韩国HD Hydrogen获韩国国民成长基金及民间投资者合计4,000亿韩元投资，用于SOFC/SOEC电池片与电堆生产基地、系统技术开发和运营。巡检不完整：Elcogen News & Insights直连页面连续两次无法打开，已用当日官方页面索引补查，索引显示最新内容为2026-11-02，未发现窗口内新增。",
+  "items": [
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "HD Hydrogen（HD하이드로젠）",
+      "title": "HD Hydrogen获4,000亿韩元联合投资，推进SOFC/SOEC电池片与电堆量产",
+      "original_title": "HD하이드로젠, 국민성장펀드 수소분야 1호 기업 선정",
+      "original_language": "ko",
+      "published": "2026-11-30",
+      "author_or_org": "HD Hydrogen；韩国金融委员会",
+      "source": "HD Hydrogen Newsroom；Financial Services Commission, Republic of Korea",
+      "source_url": "https://hdhydrogen.com/kr/news-room/view?detailsKey=72&f=1&listRowSize=9&pageIndex=1&pageRowSize=10&q=",
+      "why_relevant": "国家政策资金与民间资本共同支持SOFC/SOEC核心部件本土量产，明确披露100MW年产能目标和2030年97.8%部件本土化路线，直接影响韩国固体氧化物产业链竞争格局。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "HD Hydrogen获得4,000亿韩元直接投资支持，计划把基于Convion技术的SOFC/SOEC业务从系统开发推进到100MW级电池片与电堆本土量产。",
+        "key_facts": [
+          {
+            "label": "投资规模",
+            "value": "4,000亿韩元，其中先进战略产业基金2,000亿韩元、民间投资者2,000亿韩元"
+          },
+          {
+            "label": "资金用途",
+            "value": "建设SOFC电池片与电堆生产工厂、导入相关制造技术、开发系统技术并补充运营资金"
+          },
+          {
+            "label": "目标产能",
+            "value": "政策材料披露拟形成每年100MW电池片与电堆生产能力"
+          },
+          {
+            "label": "供应链目标",
+            "value": "部件本土化路线目标为2030年达到97.8%"
+          },
+          {
+            "label": "项目状态",
+            "value": "韩国国民成长基金管理审议委员会于2026-11-26批准；公司官网于2026-11-30发布"
+          },
+          {
+            "label": "技术基础",
+            "value": "HD Korea Shipbuilding & Offshore Engineering子公司；以2024年收购的芬兰Convion高温系统设计与控制技术为基础推进SOFC/SOEC商业化"
+          }
+        ],
+        "what_happened": "韩国金融委员会披露，国民成长基金批准对HD Hydrogen直接投资4,000亿韩元。HD Hydrogen官网确认，公司将分别从先进战略产业基金和民间投资者筹集2,000亿韩元，并计划通过第三方配售可赎回可转换优先股实施融资。资金将用于核心部件电池片与电堆工厂、系统技术开发及运营。金融委员会的项目材料进一步给出100MW年产能和2030年97.8%部件本土化目标。",
+        "why_it_matters": "该项目把政策资本、民间资本、海外高温系统技术和韩国制造能力组合到同一条量产路线中，监测价值不只在融资金额，更在于政府材料首次给出可持续核验的产能与本土化时间表，可用于后续跟踪工厂建设、设备导入、产线爬坡和供应商导入。",
+        "industry_significance": "如果100MW产能和本土化路线按计划落地，韩国固体氧化物产业链将新增一个覆盖SOFC发电与SOEC制氢的核心部件量产平台，并降低电池片、电堆对海外供应的依赖。金融委员会把AI数据中心用电增长列为行业增长背景，但来源没有披露本项目已取得具体数据中心订单，因此不能据此认定产能已有数据中心客户锁定。",
+        "competitive_context": "HD Hydrogen以HD Hyundai制造体系和Convion的高温系统设计、控制技术为基础推进商业化，竞争重点由单一系统集成延伸至电池片与电堆制造。政策材料称拟建设“亚洲最大规模”的SOFC电池片与电堆工厂，但该表述属于项目方/政策材料口径，尚需以后续厂房、设备和实际产量验证。",
+        "follow_up": [
+          "核对工厂选址、建设许可、设备采购与投产时间表",
+          "跟踪100MW年产能的分期建设、良率、爬坡进度和首批交付",
+          "核验2030年97.8%本土化率的计算口径及关键材料、设备供应商名单",
+          "观察HD250等系统是否取得数据中心、船舶或分布式发电的商业订单",
+          "跟踪RCPS发行完成、民间投资人构成及资金实际到位情况"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>HD Hydrogen获得4,000亿韩元联合投资，政策材料给出100MW年产能及2030年97.8%部件本土化目标，显示其正把SOFC/SOEC业务从系统开发推向核心部件量产。</p><p><strong>注意：</strong>“亚洲最大规模”属于项目材料口径，数据中心需求是行业背景，来源未披露已锁定的具体数据中心订单。</p>",
+      "source_map": [
+        {
+          "source": "HD Hydrogen Newsroom",
+          "url": "https://hdhydrogen.com/kr/news-room/view?detailsKey=72&f=1&listRowSize=9&pageIndex=1&pageRowSize=10&q=",
+          "verified": "2026-12-02",
+          "notes": "核对公司公告日期、4,000亿韩元融资结构、资金用途、公司成立与SOFC开发进展。"
+        },
+        {
+          "source": "Financial Services Commission, Republic of Korea",
+          "url": "https://fsc.go.kr/po010103/88265?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+          "verified": "2026-12-02",
+          "notes": "核对审批状态、100MW年产能目标、2030年97.8%本土化路线、Convion技术基础及供应链政策背景；页面提供公开PDF附件。"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://fsc.go.kr/comm/getFile?fileNo=2&fileTy=ATTACH&srvcId=BBSTY1&upperNo=88265",
+          "filename": "2026-11-27-FSC-National-Growth-Fund-HD-Hydrogen.pdf",
+          "description": "韩国金融委员会公开发布的国民成长基金支持项目材料，含HD Hydrogen SOFC/SOEC产能与本土化路线。"
+        }
+      ]
+    }
+  ]
+}
