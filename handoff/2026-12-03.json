@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "summary": "今日收录1条高价值供应链动态：Impact Coatings披露正与一家大型涂层服务商及一家亚洲大型SOFC制造商探讨SOFC涂层量产合作，但目前仅处于讨论阶段，合作方身份、产能、投资及订单金额均未披露。巡检不完整：壹石通官网初次访问及2次恢复重试均不可访问；三环集团官网与宁波索福人新闻页动态内容无法直接完整枚举，已通过监管披露、公司公开索引及可靠公开索引补充核查。",
+  "items": [
+    {
+      "category": "04_供应链材料与核心部件",
+      "company": "Impact Coatings AB",
+      "title": "Impact Coatings探讨与涂层服务商及亚洲SOFC厂商建立量产合作",
+      "original_title": "Impact Coatings Explores Collaboration with Major Coating Services Provider for SOFC",
+      "original_language": "en",
+      "published": "2026-12-02T14:10:00+01:00",
+      "author_or_org": "Impact Coatings AB",
+      "source": "Impact Coatings公司公告（MFN分发）",
+      "source_url": "https://www.mfn.se/a/impact-coatings/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc",
+      "why_relevant": "该动态直接涉及SOFC涂层的规模化生产能力、亚洲客户导入与本地化供应链，但尚未形成正式合作或订单。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Impact Coatings正在把SOFC涂层业务从客户评估推进到量产合作讨论，但在合作方、产能和订单未披露前只能视为供应链扩产信号，不能视为已落地项目。",
+        "key_facts": [
+          {
+            "label": "公告时间",
+            "value": "2026年12月2日14:10 CET（北京时间21:10）"
+          },
+          {
+            "label": "涉及企业",
+            "value": "Impact Coatings、一家未具名大型涂层服务商、一家未具名亚洲大型SOFC制造商"
+          },
+          {
+            "label": "当前状态",
+            "value": "三方已进行现场会谈，仍在探讨合作机会，公告未称已签署协议"
+          },
+          {
+            "label": "拟议合作模式",
+            "value": "由Impact Coatings提供涂层技术，结合潜在合作方的生产设施，共同向SOFC行业提供涂层服务并支持批量生产"
+          },
+          {
+            "label": "未披露信息",
+            "value": "合作方名称、生产地点、产能、投资额、订单金额、商业化时间表"
+          },
+          {
+            "label": "既有制造布局",
+            "value": "公司称现有生产设施位于瑞典林雪平和中国上海"
+          }
+        ],
+        "what_happened": "Impact Coatings披露，其正与一家大型涂层服务商讨论面向SOFC涂层批量生产的潜在合作；该讨论与公司同一家亚洲大型SOFC制造商的持续接洽相关，三方近期已举行现场会议。设想中的模式是把Impact Coatings的PVD涂层技术与合作方的生产设施和本地服务能力结合起来，共同提供SOFC涂层服务。",
+        "why_it_matters": "SOFC金属部件涂层需要经历客户验证并满足耐腐蚀、导电和寿命要求，量产能力及靠近客户的制造布局会影响导入速度和供应成本。该公告说明Impact Coatings正尝试通过外部产能与本地化布局扩大服务能力，并与亚洲SOFC制造商的评估流程衔接，因此值得作为核心部件供应链商业化进展持续跟踪。",
+        "industry_significance": "若后续形成正式协议并通过客户验证，这种“技术提供方+区域涂层产能”模式可能降低SOFC部件跨区域交付和扩产门槛，并加快亚洲制造商的供应链本地化。但公告未给出产能、产品规格、验证结果或订单，现阶段无法判断其对成本、良率或行业供给的实际影响。",
+        "competitive_context": "公司将本次讨论描述为其SOFC战略的延续，并称此前已有多家行业领先企业评估其技术。由于亚洲SOFC制造商和涂层服务商均未具名，不能据此判断其具体客户、技术路线或与其他涂层供应商的份额变化。",
+        "follow_up": [
+          "跟踪三方是否签署正式合作、技术许可、产能或供货协议",
+          "核对亚洲SOFC制造商与涂层服务商的身份、生产地点及规划产能",
+          "跟踪样品验证是否转化为量产资格、首批订单和收入确认",
+          "关注涂层对象、材料体系、耐久性指标、良率及单位成本等可验证技术和商业参数"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Impact Coatings正把SOFC涂层业务推进到量产合作讨论，但尚无正式协议、产能或订单披露。</p><p>拟议模式是结合其PVD涂层技术与合作方生产设施，并服务一家未具名亚洲大型SOFC制造商。后续应重点核对合作方身份、验证转量产、产能地点及商业条款。</p>",
+      "source_map": [
+        {
+          "url": "https://www.mfn.se/a/impact-coatings/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc",
+          "type": "company_release",
+          "note": "公司公告的英文分发页；核对公告时间、讨论状态、三方关系及拟议合作模式"
+        },
+        {
+          "url": "https://impactcoatings.com/press-release-tag/mfn-lang-en/",
+          "type": "official_company_archive",
+          "note": "Impact Coatings官网英文公告归档；核对原始公告正文及公司现有生产设施说明"
+        },
+        {
+          "url": "https://www.nasdaq.com/european-market-activity/news/company-news",
+          "type": "exchange_news_index",
+          "note": "Nasdaq Nordic公司新闻索引；核对2026-12-02 14:10发布记录"
+        },
+        {
+          "url": "https://storage.mfn.se/fa796f8d-0ba0-4fd9-822f-9a4b45f92809/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc.pdf",
+          "type": "public_pdf",
+          "note": "公司公开PDF公告；供GitHub Actions保存原文件"
+        }
+      ],
+      "images": [],
+      "documents": [
+        {
+          "url": "https://storage.mfn.se/fa796f8d-0ba0-4fd9-822f-9a4b45f92809/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc.pdf",
+          "filename": "Impact-Coatings-SOFC-collaboration-2026-12-02.pdf",
+          "description": "Impact Coatings公开发布的两页英文公告PDF"
+        }
+      ]
+    }
+  ]
+}
