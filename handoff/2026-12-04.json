@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-04",
+  "summary": "今日收录2条高价值情报：Noon Energy披露其10 MWh可逆固体氧化物电池已进入商业规模现场示范，下一阶段拟与1 MW光伏配套输出50 kW全天候稳定电力；Doosan Fuel Cell披露与Ansan Green Solution签署310亿韩元燃料电池系统供货合同，合同额相当于其2025年合并营收的6.82%，但披露未说明技术路线。Doosan公告时间为北京时间07:52，早于边界补查起点8分钟，本条按近90天重要基准补充，不计入过去24小时增量。固定信源巡检及全网增量搜索已完成。",
+  "items": [
+    {
+      "category": "05_论文专利政策趋势",
+      "company": "Noon Energy",
+      "title": "Noon Energy启动10 MWh商业规模可逆固体氧化物电池现场示范",
+      "original_title": "Noon Energy Deploys First Commercial Scale, 100+ Hour Energy Storage System for 10 MWh Behind-the-Meter Pilot",
+      "original_language": "en",
+      "published": "2026-12-02",
+      "author_or_org": "Noon Energy",
+      "source": "Noon Energy公司公告",
+      "source_url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
+      "why_relevant": "该项目把可逆固体氧化物电池推进至商业规模现场测试，并给出储能容量、配套光伏和稳定输出等可跟踪参数。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Noon Energy已将可逆固体氧化物电池推进到10 MWh商业规模示范，但当前仍处于长期运行与可靠性验证阶段，尚不能据此认定已实现商业化交付。",
+        "key_facts": [
+          {
+            "label": "项目状态",
+            "value": "第二个示范项目已进入长期现场运行；公司称其为首个商业规模安装示范"
+          },
+          {
+            "label": "储能容量",
+            "value": "10 MWh"
+          },
+          {
+            "label": "储能时长",
+            "value": "公司称100小时以上"
+          },
+          {
+            "label": "下一阶段配置",
+            "value": "计划接入1 MW光伏电站，提供50 kW的24/7/365稳定可再生电力"
+          },
+          {
+            "label": "技术路线",
+            "value": "采用电燃料化学的可逆固体氧化物电池系统"
+          },
+          {
+            "label": "地点",
+            "value": "美国加利福尼亚州East Palo Alto"
+          },
+          {
+            "label": "支持方",
+            "value": "Elemental Impact与California Energy Commission"
+          }
+        ],
+        "what_happened": "Noon Energy宣布其第二个100小时以上超长时储能示范已在East Palo Alto进入长期运行。该装置是可逆固体氧化物电池的商业规模现场安装，公司正在验证性能与可靠性；下一阶段将与1 MW光伏电站连接，目标是以10 MWh储能容量提供50 kW全天候稳定可再生电力。",
+        "why_it_matters": "可逆固体氧化物路线同时涉及电能转化、长时储能和燃料电池反向发电。本次披露给出了商业规模现场装置的容量、输出及下一阶段配置，能作为评估该路线从集成样机走向真实客户场景的重要里程碑。",
+        "industry_significance": "若长期测试验证了效率、寿命、切换稳定性和成本，该路线可能为数据中心、工商业园区及离网场景提供多日储能选项，并扩大固体氧化物技术在传统发电和制氢之外的应用边界。但公告未披露往返效率、循环寿命、系统成本、独立测试结果或商业合同，现阶段只能判断为示范进展。",
+        "competitive_context": "与面向连续发电的SOFC系统不同，Noon Energy把可逆固体氧化物电池定位为100小时以上超长时储能。该项目提供了10 MWh现场尺度，但缺少可与锂电、液流电池或其他可逆固体氧化物方案直接比较的效率、退化和成本数据。",
+        "follow_up": [
+          "跟踪与1 MW光伏的实际并网时间及50 kW连续输出验证结果",
+          "获取往返效率、充放电功率、循环次数、退化率和可用率数据",
+          "核对10 MWh示范的资本开支、运维成本及单位储能成本",
+          "跟踪现场测试是否转化为数据中心、工商业或公用事业订单"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Noon Energy已把可逆固体氧化物电池推进至10 MWh商业规模现场示范，但仍处于长期性能与可靠性验证阶段。</p><p>下一阶段拟接入1 MW光伏并提供50 kW全天候稳定电力；后续应重点核对效率、寿命、成本和订单转化。</p>",
+      "source_map": [
+        {
+          "url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
+          "type": "official_company_release",
+          "note": "核对项目状态、10 MWh容量、100小时以上时长、1 MW光伏和50 kW稳定输出；页面仅标2026-12-02，未显示时分"
+        },
+        {
+          "url": "https://www.noon.energy/news",
+          "type": "official_company_archive",
+          "note": "核对该公告位于公司新闻归档顶部"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "category": "02_海外SOFC系统厂商",
+      "company": "Doosan Fuel Cell Co., Ltd.",
+      "title": "Doosan Fuel Cell签署310亿韩元燃料电池系统供货合同",
+      "original_title": "단일판매ㆍ공급계약체결",
+      "original_language": "ko",
+      "published": "2026-12-03T08:52:30+09:00",
+      "author_or_org": "Doosan Fuel Cell Co., Ltd.",
+      "source": "韩国金融监督院DART监管披露",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800095",
+      "why_relevant": "量化订单反映Doosan Fuel Cell在韩国发电用燃料电池市场的项目转化，但公告未披露该系统是否采用SOFC路线。",
+      "archive_status": "pending_github_actions",
+      "ai_analysis": {
+        "one_line": "Doosan Fuel Cell获得310亿韩元国内燃料电池电站系统合同，金额相当于其2025年合并营收的6.82%，但技术路线和项目功率未披露，不能将其直接认定为SOFC订单。",
+        "key_facts": [
+          {
+            "label": "合同金额",
+            "value": "31,000,000,000韩元（不含增值税）"
+          },
+          {
+            "label": "营收占比",
+            "value": "相当于2025年K-IFRS合并营收454,800,000,000韩元的6.82%"
+          },
+          {
+            "label": "合同对方",
+            "value": "Ansan Green Solution Co., Ltd.（안산그린솔루션㈜）"
+          },
+          {
+            "label": "供货内容",
+            "value": "向韩国国内燃料电池电站供应燃料电池系统"
+          },
+          {
+            "label": "合同周期",
+            "value": "2026-12-02至2028-05-31"
+          },
+          {
+            "label": "付款条件",
+            "value": "预付款50%、进度款40%、尾款10%"
+          },
+          {
+            "label": "披露时间边界",
+            "value": "韩国时间2026-12-03 08:52:30，即北京时间07:52:30；早于边界补查起点8分钟，按近90天重要基准补充"
+          },
+          {
+            "label": "未披露信息",
+            "value": "项目功率、系统型号、PAFC或SOFC等技术路线、安装地点及预计收入确认节奏"
+          }
+        ],
+        "what_happened": "Doosan Fuel Cell向韩国监管系统披露，与Ansan Green Solution签署燃料电池系统供货合同，用于韩国国内燃料电池电站。合同额为310亿韩元，合同期至2028年5月31日，付款结构为50%预付款、40%进度款和10%尾款。",
+        "why_it_matters": "该合同给出了明确金额、客户、用途和执行期限，可用于跟踪Doosan Fuel Cell订单转化、现金回收和韩国发电用燃料电池市场需求。50%预付款也意味着合同生效后可能对营运资金形成前置支持，但实际收款与收入确认仍需后续财报核对。",
+        "industry_significance": "订单证明韩国燃料电池电站仍有系统采购需求，但监管公告未披露技术路线和功率，因此无法判断其对SOFC量产爬坡、单位千瓦价格或Ceres技术商业化的贡献。只有后续明确系统型号与装机规模，才能评估对SOFC竞争格局的具体影响。",
+        "competitive_context": "Doosan Fuel Cell同时经营多种燃料电池技术并推进SOFC业务。由于本次披露只写明“燃料电池系统”，不能与其SOFC堆出口或数据中心SOFC项目合并计算，也不能据此判断PAFC与SOFC订单结构发生变化。",
+        "follow_up": [
+          "核对项目系统型号、技术路线及装机功率",
+          "跟踪Ansan Green Solution项目许可、融资、开工和并网投运节点",
+          "在Doosan Fuel Cell后续财报中核对预付款到账及收入确认",
+          "关注合同金额或期限是否因项目进度调整"
+        ]
+      },
+      "analysis_zh_html": "<p><strong>结论：</strong>Doosan Fuel Cell获得310亿韩元燃料电池系统合同，但公告未披露技术路线，不能直接视为SOFC订单。</p><p>合同相当于2025年合并营收的6.82%，执行期至2028年5月；后续应核对系统型号、功率、项目进度和收入确认。</p>",
+      "source_map": [
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800095",
+          "type": "official_regulatory_filing",
+          "note": "DART原始披露；核对合同金额、营收占比、客户、用途、期限、付款条件及风险提示"
+        },
+        {
+          "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101",
+          "type": "official_company_news_archive",
+          "note": "核对公司媒体中心在固定窗口内无同主题新闻稿；监管披露未说明技术路线"
+        }
+      ],
+      "images": [],
+      "documents": []
+    }
+  ]
+}
